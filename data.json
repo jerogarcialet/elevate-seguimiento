@@ -2887,6 +2887,18 @@
           "titulo": "Baleares",
           "fecha": "2027-05-31",
           "hecho": false
+        },
+        {
+          "id": "h-mx1rxqov1l3h",
+          "titulo": "Aragón",
+          "fecha": "2026-12-24",
+          "hecho": false
+        },
+        {
+          "id": "h-mx1s2zozn3wt",
+          "titulo": "Castilla la Mancha",
+          "fecha": "",
+          "hecho": false
         }
       ],
       "tareas": [
@@ -2917,7 +2929,7 @@
           "titulo": "OK reunión, fechas cerradas",
           "owner": "Andrea y Jero",
           "prioridad": "alta",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "2026-11-23",
           "notas": "",
           "hito": "h-con-1",
@@ -2972,7 +2984,7 @@
           "titulo": "Seguimiento propuesta Valencia (GVA)",
           "owner": "Jero",
           "prioridad": "media",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "2026-11-23",
           "notas": "Escribir Vicent",
           "hito": "h-mwjdjwnu4s5b",
@@ -2994,7 +3006,7 @@
           "titulo": "Comunicación en RRSS lanzamiento formación",
           "owner": "Jero y Esther",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "2026-11-30",
           "notas": "",
           "hito": "h-con-1",
@@ -3050,7 +3062,7 @@
           "owner": "Andrea y Jero",
           "prioridad": "media",
           "estado": "pendiente",
-          "fecha": "2026-11-23",
+          "fecha": "2026-11-30",
           "notas": "",
           "hito": "h-mwjdlk60qxpl",
           "url": ""
@@ -3071,7 +3083,7 @@
           "titulo": "Andrea pte llamada de Ovi",
           "owner": "Andrea",
           "prioridad": "media",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "2026-11-18",
           "notas": "",
           "hito": "h-mwjdjwnu4s5b",
@@ -3137,11 +3149,93 @@
           "titulo": "Reunión con Jero: centro del profesorado (formación) · lunes 30/11 9:30",
           "owner": "Jero y Esther",
           "prioridad": "alta",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "2026-11-30",
           "notas": "",
           "hito": "",
           "url": ""
+        },
+        {
+          "id": "t-mx1ry91eiwh5",
+          "titulo": "Comunicado a través de Sara a Arancha (consejería formación)",
+          "owner": "Jero",
+          "prioridad": "media",
+          "estado": "hecha",
+          "fecha": "2026-11-27",
+          "notas": "",
+          "hito": "h-mx1rxqov1l3h",
+          "url": ""
+        },
+        {
+          "id": "t-mx1ryrv89z0p",
+          "titulo": "Esperar contacto mailing de Sara con Catedu ",
+          "owner": "Andrea y Jero",
+          "prioridad": "media",
+          "estado": "en curso",
+          "fecha": "2026-12-03",
+          "notas": "",
+          "hito": "h-mx1rxqov1l3h",
+          "url": " https://share.google/OL0Az3EZkL1JcBpLu"
+        },
+        {
+          "id": "t-mx1s09zmbp1j",
+          "titulo": "Push Sonia para comunicación mailing a los docentes",
+          "owner": "",
+          "prioridad": "media",
+          "estado": "hecha",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-con-1"
+        },
+        {
+          "id": "t-mx1s0ljulj6o",
+          "titulo": "Check Magdaleno si han comunicado mailing",
+          "owner": "Andrea y Jero",
+          "prioridad": "media",
+          "estado": "en curso",
+          "fecha": "2026-12-02",
+          "notas": "",
+          "hito": "h-con-1"
+        },
+        {
+          "id": "t-mx1s14mm199u",
+          "titulo": "Sonia tiene que poner reunión interna para alinear",
+          "owner": "",
+          "prioridad": "media",
+          "estado": "en curso",
+          "fecha": "2026-12-01",
+          "notas": "",
+          "hito": "h-mwjdjwnu4s5b"
+        },
+        {
+          "id": "t-mx1s1fccnvo9",
+          "titulo": "Reunión con equipo formación (Merche) para que tenga escalabilidad a miles de docentes la formación general",
+          "owner": "",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "2026-12-04",
+          "notas": "",
+          "hito": "h-mwjdjwnu4s5b"
+        },
+        {
+          "id": "t-mx1s2695xf3h",
+          "titulo": "Mandar enlaces de los registros de Teams de cada sesión de webinars (enero - mayo)",
+          "owner": "Andrea",
+          "prioridad": "media",
+          "estado": "en curso",
+          "fecha": "2026-12-03",
+          "notas": "",
+          "hito": "h-mwuiw1784wlo"
+        },
+        {
+          "id": "t-mx1s34od32h1",
+          "titulo": "Contactar 2 contactos para ver si quieren hacer algo de formación específica IA Copilot para profesorado",
+          "owner": "Andrea",
+          "prioridad": "media",
+          "estado": "en curso",
+          "fecha": "2026-12-01",
+          "notas": "",
+          "hito": "h-mx1s2zozn3wt"
         }
       ]
     },
@@ -4258,6 +4352,28 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-11-29T11:51:40.472Z",
+      "autor": "Andrea",
+      "cambios": [
+        "Formaciones MOOC Microsoft 365 para consejerías: nuevo hito \"Aragón\" (jue, 24 dic)",
+        "Formaciones MOOC Microsoft 365 para consejerías: nuevo hito \"Castilla la Mancha\"",
+        "Formaciones MOOC Microsoft 365 para consejerías: \"OK reunión, fechas cerradas\" en curso → hecha",
+        "Formaciones MOOC Microsoft 365 para consejerías: \"Seguimiento propuesta Valencia (GVA)\" en curso → hecha",
+        "Formaciones MOOC Microsoft 365 para consejerías: \"Comunicación en RRSS lanzamiento formación\" pendiente → hecha",
+        "Formaciones MOOC Microsoft 365 para consejerías: \"Reunión equipo Andalucía para convocatorias y contenidos\" fecha lun, 23 nov → lun, 30 nov",
+        "Formaciones MOOC Microsoft 365 para consejerías: \"Andrea pte llamada de Ovi\" en curso → hecha",
+        "Formaciones MOOC Microsoft 365 para consejerías: \"Reunión con Jero: centro del profesorado (formación) · lunes 30/11 9:30\" pendiente → hecha",
+        "Formaciones MOOC Microsoft 365 para consejerías: nueva tarea \"Comunicado a través de Sara a Arancha (consejería formación)\"",
+        "Formaciones MOOC Microsoft 365 para consejerías: nueva tarea \"Esperar contacto mailing de Sara con Catedu \"",
+        "Formaciones MOOC Microsoft 365 para consejerías: nueva tarea \"Push Sonia para comunicación mailing a los docentes\"",
+        "Formaciones MOOC Microsoft 365 para consejerías: nueva tarea \"Check Magdaleno si han comunicado mailing\"",
+        "Formaciones MOOC Microsoft 365 para consejerías: nueva tarea \"Sonia tiene que poner reunión interna para alinear\"",
+        "Formaciones MOOC Microsoft 365 para consejerías: nueva tarea \"Reunión con equipo formación (Merche) para que tenga escalabilidad a miles de docentes la formación general\"",
+        "Formaciones MOOC Microsoft 365 para consejerías: nueva tarea \"Mandar enlaces de los registros de Teams de cada sesión de webinars (enero - mayo)\"",
+        "Formaciones MOOC Microsoft 365 para consejerías: nueva tarea \"Contactar 2 contactos para ver si quieren hacer algo de formación específica IA Copilot para profesorado\""
+      ]
+    },
     {
       "fecha": "2026-11-27T14:16:48.788Z",
       "autor": "Esther",
@@ -5838,6 +5954,6 @@
       ]
     }
   ],
-  "actualizado": "2026-11-27T14:16:48.788Z",
-  "actualizadoPor": "Esther"
+  "actualizado": "2026-11-29T11:51:40.472Z",
+  "actualizadoPor": "Andrea"
 }
