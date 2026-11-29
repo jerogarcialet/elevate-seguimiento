@@ -4316,7 +4316,7 @@
       "nombre": "Microsoft IMPORTANTE",
       "descripcion": "",
       "color": "#4F6BED",
-      "owner": "",
+      "owner": "Esther",
       "prioridad": "media",
       "hitos": [],
       "tareas": [
@@ -4358,6 +4358,13 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-11-29T11:53:18.641Z",
+      "autor": "Andrea",
+      "cambios": [
+        "Microsoft IMPORTANTE: owner del bloque sin asignar → Esther"
+      ]
+    },
     {
       "fecha": "2026-11-29T11:53:02.685Z",
       "autor": "Andrea",
@@ -5967,6 +5974,6 @@
       ]
     }
   ],
-  "actualizado": "2026-11-29T11:53:02.685Z",
+  "actualizado": "2026-11-29T11:53:18.641Z",
   "actualizadoPor": "Andrea"
 }
