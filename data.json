@@ -3185,7 +3185,8 @@
           "estado": "hecha",
           "fecha": "",
           "notas": "",
-          "hito": "h-con-1"
+          "hito": "h-con-1",
+          "url": ""
         },
         {
           "id": "t-mx1s0ljulj6o",
@@ -3195,7 +3196,8 @@
           "estado": "en curso",
           "fecha": "2026-12-02",
           "notas": "",
-          "hito": "h-con-1"
+          "hito": "h-con-1",
+          "url": ""
         },
         {
           "id": "t-mx1s14mm199u",
@@ -3205,7 +3207,8 @@
           "estado": "en curso",
           "fecha": "2026-12-01",
           "notas": "",
-          "hito": "h-mwjdjwnu4s5b"
+          "hito": "h-mwjdjwnu4s5b",
+          "url": ""
         },
         {
           "id": "t-mx1s1fccnvo9",
@@ -3215,7 +3218,8 @@
           "estado": "pendiente",
           "fecha": "2026-12-04",
           "notas": "",
-          "hito": "h-mwjdjwnu4s5b"
+          "hito": "h-mwjdjwnu4s5b",
+          "url": ""
         },
         {
           "id": "t-mx1s2695xf3h",
@@ -3225,7 +3229,8 @@
           "estado": "en curso",
           "fecha": "2026-12-03",
           "notas": "",
-          "hito": "h-mwuiw1784wlo"
+          "hito": "h-mwuiw1784wlo",
+          "url": ""
         },
         {
           "id": "t-mx1s34od32h1",
@@ -3235,7 +3240,8 @@
           "estado": "en curso",
           "fecha": "2026-12-01",
           "notas": "",
-          "hito": "h-mx1s2zozn3wt"
+          "hito": "h-mx1s2zozn3wt",
+          "url": ""
         }
       ]
     },
@@ -4175,7 +4181,7 @@
       "nombre": "SIMO FINAL",
       "descripcion": "",
       "color": "#C239B3",
-      "owner": "",
+      "owner": "Todos",
       "prioridad": "media",
       "hitos": [
         {
@@ -4352,6 +4358,13 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-11-29T11:53:02.685Z",
+      "autor": "Andrea",
+      "cambios": [
+        "SIMO FINAL: owner del bloque sin asignar → Todos"
+      ]
+    },
     {
       "fecha": "2026-11-29T11:51:40.472Z",
       "autor": "Andrea",
@@ -5954,6 +5967,6 @@
       ]
     }
   ],
-  "actualizado": "2026-11-29T11:51:40.472Z",
+  "actualizado": "2026-11-29T11:53:02.685Z",
   "actualizadoPor": "Andrea"
 }
