@@ -4221,7 +4221,7 @@
       "nombre": "Articulate M365",
       "descripcion": "",
       "color": "#986F0B",
-      "owner": "",
+      "owner": "Jero y Esther",
       "prioridad": "media",
       "hitos": [
         {
@@ -4358,6 +4358,13 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-11-29T11:53:38.882Z",
+      "autor": "Andrea",
+      "cambios": [
+        "Articulate M365: owner del bloque sin asignar → Jero y Esther"
+      ]
+    },
     {
       "fecha": "2026-11-29T11:53:18.641Z",
       "autor": "Andrea",
@@ -5974,6 +5981,6 @@
       ]
     }
   ],
-  "actualizado": "2026-11-29T11:53:18.641Z",
+  "actualizado": "2026-11-29T11:53:38.882Z",
   "actualizadoPor": "Andrea"
 }
