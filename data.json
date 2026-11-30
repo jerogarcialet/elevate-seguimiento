@@ -431,9 +431,9 @@
           "titulo": "Anunciar el webinar en redes sociales.",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "2026-11-30",
-          "notas": "",
+          "notas": "30/11 webinar anunciado en redes",
           "hito": "h-mwjb7unrg2rr",
           "url": ""
         },
@@ -4359,6 +4359,14 @@
   "notas": [],
   "historial": [
     {
+      "fecha": "2026-11-30T09:30:07.224Z",
+      "autor": "Esther",
+      "cambios": [
+        "Webinars para la comunidad docente: \"Anunciar el webinar en redes sociales.\" pendiente → hecha",
+        "Webinars para la comunidad docente: \"Anunciar el webinar en redes sociales.\" notas editadas"
+      ]
+    },
+    {
       "fecha": "2026-11-29T11:53:38.882Z",
       "autor": "Andrea",
       "cambios": [
@@ -5981,6 +5989,6 @@
       ]
     }
   ],
-  "actualizado": "2026-11-29T11:53:38.882Z",
-  "actualizadoPor": "Andrea"
+  "actualizado": "2026-11-30T09:30:07.224Z",
+  "actualizadoPor": "Esther"
 }
