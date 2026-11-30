@@ -4617,6 +4617,16 @@
           "notas": "",
           "hito": "h-mwt8tt8klpr6",
           "url": ""
+        },
+        {
+          "id": "t-mx3bn0odu5ei",
+          "titulo": "Actualizar los vídeos de Articulate",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": ""
         }
       ]
     },
@@ -4645,22 +4655,11 @@
           "titulo": "Forms para que los profes presenten proyectos con IA (vídeo Microsoft, cole referente) y enviarlo a la BBDD de Experts filtrando por Madrid",
           "owner": "Esther",
           "prioridad": "alta",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "2026-11-27",
           "notas": "27/11 Forms creado en Microsoft Forms («Proyectos con IA en el aula · Microsoft Elevate for Educators», 18 preguntas). Falta la cabecera. Luego enviarlo a la BBDD manual de Experts filtrando por Madrid. Pedido por Andrea en Discord 26/11 (Sonia, Microsoft).",
           "hito": "",
           "url": "https://forms.cloud.microsoft/Pages/DesignPageV2.aspx?subpage=design&FormId=m3CwvOGXfEepjYC9PWdVGxLiZEeSiopLhfxZRjkcf3VUNTlVU1BHNEs0OUVOU1RSRDlGQUFLN05CRy4u&Token=9d5e7e93b0864d15ab04e8c1f7160205"
-        },
-        {
-          "id": "t-mwz1raatavxn",
-          "titulo": "Crear el banner (cabecera) del Forms de proyectos con IA en Figma",
-          "owner": "Esther",
-          "prioridad": "alta",
-          "estado": "pendiente",
-          "fecha": "2026-11-30",
-          "notas": "Estilo Elevate: fondo degradado oscuro, foto de profe con alumnado, título «Proyectos con IA en el aula» y logos. 1600×400 px, texto centrado-izquierda, PNG/JPG < 1 MB. Subir en Forms: Estilo > Personalizado.",
-          "hito": "",
-          "url": ""
         },
         {
           "id": "t-mx32kivodzxe",
@@ -4692,7 +4691,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "Encargo de Sonia: encuentro presencial o premios en feb-mar, Museo Reina Sofía, unas 50 personas, evento de reconocimiento para la Comunidad Microsoft. Jornada con microformaciones: 4 bloques de taller simultáneos (duración, contenidos y planteamiento). Ver con INTEF talleres y certificación de horas para garantizar la asistencia de profes. Catering lo paga Microsoft. Presupuesto de Founderz para la parte audiovisual. Nosotros: kit de dinamizadores y merchan (mejor bolsas MS, no mochilas). Contar con MEE Experts para contar experiencias. Buscar ediciones pasadas de los Microsoft Edu Days como referencia.",
-          "hito": ""
+          "hito": "",
+          "url": ""
         }
       ]
     },
@@ -4728,6 +4728,15 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-11-30T13:46:17.250Z",
+      "autor": "Esther",
+      "cambios": [
+        "Articulate M365: nueva tarea \"Actualizar los vídeos de Articulate\"",
+        "Otros - IMPORTANTE: \"Forms para que los profes presenten proyectos con IA (vídeo Microsoft, cole referente) y enviarlo a la BBDD de Experts filtrando por Madrid\" en curso → hecha",
+        "Otros - IMPORTANTE: tarea eliminada \"Crear el banner (cabecera) del Forms de proyectos con IA en Figma\""
+      ]
+    },
     {
       "fecha": "2026-11-30T13:40:28.659Z",
       "autor": "Esther",
@@ -6504,6 +6513,6 @@
       ]
     }
   ],
-  "actualizado": "2026-11-30T13:40:28.659Z",
+  "actualizado": "2026-11-30T13:46:17.250Z",
   "actualizadoPor": "Esther"
 }
