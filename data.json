@@ -3177,7 +3177,7 @@
           "titulo": "Configurar sesiones de formación",
           "owner": "Jero",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "2026-11-26",
           "notas": "",
           "hito": "h-con-1",
@@ -4617,17 +4617,6 @@
           "notas": "",
           "hito": "h-mwt8tt8klpr6",
           "url": ""
-        },
-        {
-          "id": "t-mwt910bxgif0",
-          "titulo": "",
-          "owner": "",
-          "prioridad": "media",
-          "estado": "pendiente",
-          "fecha": "",
-          "notas": "",
-          "hito": "h-mwt8tt8klpr6",
-          "url": ""
         }
       ]
     },
@@ -4683,22 +4672,64 @@
           "notas": "",
           "hito": "",
           "url": ""
+        },
+        {
+          "id": "t-mx39u5df63x8",
+          "titulo": "Mandar mail FEC para vídeo corp con IA",
+          "owner": "Andrea",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "2026-11-30",
+          "notas": "",
+          "hito": ""
         }
       ]
     },
     {
       "id": "b-mx3991pqua28",
-      "nombre": "Eventos Tour del Talento FPDG",
-      "descripcion": "",
+      "nombre": "Eventos Tour del Talento FPDGi",
+      "descripcion": "Jordi Estruga: jestruga@fprincesadegirona.org\nJuan Carlos Núñez: jcnunez@fprincesadegirona.org",
       "color": "#D13438",
-      "owner": "",
+      "owner": "Todos",
       "prioridad": "media",
-      "hitos": [],
-      "tareas": []
+      "hitos": [
+        {
+          "id": "h-mx39t2my98fe",
+          "titulo": "Coordinación con FPDGi",
+          "fecha": "2026-12-31",
+          "hecho": false
+        }
+      ],
+      "tareas": [
+        {
+          "id": "t-mx39skt4nvn9",
+          "titulo": "Reunión Jero y Andrea",
+          "owner": "Andrea y Jero",
+          "prioridad": "media",
+          "estado": "en curso",
+          "fecha": "2026-12-15",
+          "notas": "",
+          "hito": "h-mx39t2my98fe"
+        }
+      ]
     }
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-11-30T12:57:13.715Z",
+      "autor": "Andrea",
+      "cambios": [
+        "Formaciones MOOC Microsoft 365 para consejerías: \"Configurar sesiones de formación\" pendiente → hecha",
+        "Articulate M365: tarea eliminada \"(sin título)\"",
+        "Otros - IMPORTANTE: nueva tarea \"Mandar mail FEC para vídeo corp con IA\"",
+        "Bloque \"Eventos Tour del Talento FPDG\" renombrado a \"Eventos Tour del Talento FPDGi\"",
+        "Eventos Tour del Talento FPDGi: owner del bloque sin asignar → Todos",
+        "Eventos Tour del Talento FPDGi: descripción editada",
+        "Eventos Tour del Talento FPDGi: nuevo hito \"Coordinación con FPDGi\" (jue, 31 dic)",
+        "Eventos Tour del Talento FPDGi: nueva tarea \"Reunión Jero y Andrea\""
+      ]
+    },
     {
       "fecha": "2026-11-30T12:52:40.830Z",
       "autor": "Esther",
@@ -6447,6 +6478,6 @@
       ]
     }
   ],
-  "actualizado": "2026-11-30T12:52:40.830Z",
-  "actualizadoPor": "Esther"
+  "actualizado": "2026-11-30T12:57:13.715Z",
+  "actualizadoPor": "Andrea"
 }
