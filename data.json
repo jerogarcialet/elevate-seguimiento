@@ -3829,8 +3829,8 @@
           "owner": "Esther",
           "prioridad": "media",
           "estado": "en curso",
-          "fecha": "",
-          "notas": "Buscando profe. Aranzazu podría jueves o viernes por la mañana",
+          "fecha": "2026-12-18",
+          "notas": "30/11 escrito a Guiomar (CC Andrea, Jesús Garoz y Ricardo Quintanilla, responsables del taller): jueves o viernes por la mañana, todo en una mañana (4 grupos de 5.º y 6.º, 1 h cada uno), que nos digan la franja de inicio. Opciones: vie 11 o vie 18/12",
           "hito": "h-mwkgbm3yw7k3",
           "url": ""
         },
@@ -3841,7 +3841,7 @@
           "prioridad": "alta",
           "estado": "en curso",
           "fecha": "",
-          "notas": "Aranzazu si es Jueves o Viernes  de mañana",
+          "notas": "30/11 propuesto a Aranzazu vie 11 o vie 18/12 por la mañana (Colegio Jesús-María, C/ Doctor Fleming 1). Pedido presupuesto y que confirme experiencia con Minecraft Education",
           "hito": "h-mwkgbm3yw7k3",
           "url": ""
         },
@@ -4279,9 +4279,9 @@
           "titulo": "Taller AEPAE (lo realiza AEPAE)",
           "owner": "",
           "prioridad": "media",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "2026-11-27",
-          "notas": "",
+          "notas": "27/11 Verónica (AEPAE) fue al cole a dar la charla (lo confirmó Guiomar el 20/11)",
           "hito": "h-mwkgbm3yw7k3",
           "url": ""
         },
@@ -4347,7 +4347,7 @@
           "prioridad": "media",
           "estado": "en curso",
           "fecha": "",
-          "notas": "Aranzazu: posible para Burgos (jueves o viernes por la mañana) y Valladolid (solo jueves)",
+          "notas": "Aranzazu: posible para Burgos (jueves o viernes por la mañana) y Valladolid (solo jueves). 30/11 propuesto Burgos vie 11 o 18/12, esperando respuesta y presupuesto",
           "hito": "h-mwt0gt2hmtuf",
           "url": ""
         },
@@ -4403,7 +4403,8 @@
           "estado": "hecha",
           "fecha": "2026-11-30",
           "notas": "Enviado 30/11 a Iñaki Ibargoyen (iiv.docente@gmail.com), CC Andrea, Ismael y AEPAE, con el formulario. Cole solo de Infantil y Primaria, línea 1: piloto con 5.º y 6.º de Primaria",
-          "hito": "h-mx35c137exrj"
+          "hito": "h-mx35c137exrj",
+          "url": ""
         },
         {
           "id": "t-mx35c2kuylfx",
@@ -4413,7 +4414,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": "h-mx35c137exrj"
+          "hito": "h-mx35c137exrj",
+          "url": ""
         },
         {
           "id": "t-mx35c361y6p1",
@@ -4423,7 +4425,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": "h-mx35c137exrj"
+          "hito": "h-mx35c137exrj",
+          "url": ""
         },
         {
           "id": "t-mx35c3rxc0s1",
@@ -4433,7 +4436,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": "h-mx35c137exrj"
+          "hito": "h-mx35c137exrj",
+          "url": ""
         },
         {
           "id": "t-mx35c4d6nalu",
@@ -4443,7 +4447,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": "h-mx35c137exrj"
+          "hito": "h-mx35c137exrj",
+          "url": ""
         },
         {
           "id": "t-mx35c4ye4qi9",
@@ -4453,7 +4458,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": "h-mx35c137exrj"
+          "hito": "h-mx35c137exrj",
+          "url": ""
         },
         {
           "id": "t-mx35c5imt3xx",
@@ -4463,7 +4469,28 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": "h-mx35c137exrj"
+          "hito": "h-mx35c137exrj",
+          "url": ""
+        },
+        {
+          "id": "t-mx364ezglstf",
+          "titulo": "Confirmar con el cole Minecraft instalado en los Chromebooks y licencias",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "Preguntado a Guiomar 30/11. Ofrecida ayuda (llamada o Teams) para instalarlo",
+          "hito": "h-mwkgbm3yw7k3"
+        },
+        {
+          "id": "t-mx364fk79om9",
+          "titulo": "Recibir presupuesto de Aranzazu",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "Pedido 30/11",
+          "hito": "h-mwkgbm3yw7k3"
         }
       ]
     },
@@ -4660,6 +4687,20 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-11-30T11:11:56.460Z",
+      "autor": "Esther",
+      "cambios": [
+        "Pilotos Yasira - Minecraft: \"Concretar día del taller Minecraft\" fecha sin fecha → vie, 18 dic",
+        "Pilotos Yasira - Minecraft: \"Concretar día del taller Minecraft\" notas editadas",
+        "Pilotos Yasira - Minecraft: \"Asignar tallerista\" notas editadas",
+        "Pilotos Yasira - Minecraft: \"Taller AEPAE (lo realiza AEPAE)\" en curso → hecha",
+        "Pilotos Yasira - Minecraft: \"Taller AEPAE (lo realiza AEPAE)\" notas editadas",
+        "Pilotos Yasira - Minecraft: \"Esperando respuestas Posibles ponentes\" notas editadas",
+        "Pilotos Yasira - Minecraft: nueva tarea \"Confirmar con el cole Minecraft instalado en los Chromebooks y licencias\"",
+        "Pilotos Yasira - Minecraft: nueva tarea \"Recibir presupuesto de Aranzazu\""
+      ]
+    },
     {
       "fecha": "2026-11-30T10:49:55.732Z",
       "autor": "Esther",
@@ -6363,6 +6404,6 @@
       ]
     }
   ],
-  "actualizado": "2026-11-30T10:49:55.732Z",
+  "actualizado": "2026-11-30T11:11:56.460Z",
   "actualizadoPor": "Esther"
 }
