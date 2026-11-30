@@ -2915,7 +2915,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "Propone por Teams a las 17:30: lun 30/11, mar 1/12 o jue 3/12.",
-          "hito": "h-mwwc69vdb78o"
+          "hito": "h-mwwc69vdb78o",
+          "url": ""
         },
         {
           "id": "t-mx3hcr7jn1kz",
@@ -2925,7 +2926,8 @@
           "estado": "hecha",
           "fecha": "2026-11-30",
           "notas": "Hecho en Excel (col. H) del W4 al W15. Falta en W16-W18 cuando tengan descripción.",
-          "hito": ""
+          "hito": "",
+          "url": ""
         }
       ]
     },
@@ -4520,8 +4522,19 @@
           "owner": "Esther",
           "prioridad": "alta",
           "estado": "en curso",
+          "fecha": "2026-12-01",
+          "notas": "30/11 Elisenda Tello (dir. pedagógica ESO) llama y escribe: quieren participar, solo ESO. 17:21 enviado correo con el formulario y la explicación del piloto. 17:28 responde: habla con Miquel y completan el formulario mañana 01/12. Correo: secundaria.santandreu@jesus-maria.net. Fechas sin concretar.",
+          "hito": "h-mwkk2zmu4nqs",
+          "url": ""
+        },
+        {
+          "id": "t-mx3i1dtjd1uz",
+          "titulo": "Informar a Eider de que Sant Andreu retoma el piloto",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "en curso",
           "fecha": "2026-11-30",
-          "notas": "30/11 Elisenda Tello (dir. pedagógica ESO) llama y escribe: quieren participar. Borrador de respuesta con formulario y explicación del piloto en Gmail (sin enviar). Correo: secundaria.santandreu@jesus-maria.net. Fechas sin concretar (antes de Navidad va justo).",
+          "notas": "30/11 borrador en Gmail para Eider (Cc Andrea, Cco Elisenda), sin enviar. Elisenda preguntó quién avisaba a Eider.",
           "hito": "h-mwkk2zmu4nqs"
         }
       ]
@@ -4759,6 +4772,15 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-11-30T16:45:31.004Z",
+      "autor": "Esther",
+      "cambios": [
+        "Pilotos Yasira - Minecraft: \"Recibir el formulario de coordinación YASIRA (Elisenda, ESO)\" fecha lun, 30 nov → mar, 1 dic",
+        "Pilotos Yasira - Minecraft: \"Recibir el formulario de coordinación YASIRA (Elisenda, ESO)\" notas editadas",
+        "Pilotos Yasira - Minecraft: nueva tarea \"Informar a Eider de que Sant Andreu retoma el piloto\""
+      ]
+    },
     {
       "fecha": "2026-11-30T16:26:18.675Z",
       "autor": "Esther",
@@ -6579,6 +6601,6 @@
       ]
     }
   ],
-  "actualizado": "2026-11-30T16:26:18.675Z",
+  "actualizado": "2026-11-30T16:45:31.004Z",
   "actualizadoPor": "Esther"
 }
