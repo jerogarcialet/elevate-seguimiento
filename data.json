@@ -3035,9 +3035,9 @@
           "titulo": "Recordatorio de la convocatoria Expert y Showcase School",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "2026-11-25",
-          "notas": "",
+          "notas": "30/11 hecho",
           "hito": "h-mwjbe12dp0b5",
           "url": ""
         },
@@ -3046,9 +3046,9 @@
           "titulo": "Bienvenida a los nuevos miembros y respuesta a las dudas",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "2026-11-23",
-          "notas": "",
+          "notas": "30/11 hecho",
           "hito": "h-mwjbe12dp0b5",
           "url": ""
         },
@@ -4480,7 +4480,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "Preguntado a Guiomar 30/11. Ofrecida ayuda (llamada o Teams) para instalarlo",
-          "hito": "h-mwkgbm3yw7k3"
+          "hito": "h-mwkgbm3yw7k3",
+          "url": ""
         },
         {
           "id": "t-mx364fk79om9",
@@ -4490,7 +4491,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "Pedido 30/11",
-          "hito": "h-mwkgbm3yw7k3"
+          "hito": "h-mwkgbm3yw7k3",
+          "url": ""
         }
       ]
     },
@@ -4687,6 +4689,16 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-11-30T11:30:09.889Z",
+      "autor": "Esther",
+      "cambios": [
+        "Dinamización grupo de LinkedIn: \"Recordatorio de la convocatoria Expert y Showcase School\" en curso → hecha",
+        "Dinamización grupo de LinkedIn: \"Recordatorio de la convocatoria Expert y Showcase School\" notas editadas",
+        "Dinamización grupo de LinkedIn: \"Bienvenida a los nuevos miembros y respuesta a las dudas\" en curso → hecha",
+        "Dinamización grupo de LinkedIn: \"Bienvenida a los nuevos miembros y respuesta a las dudas\" notas editadas"
+      ]
+    },
     {
       "fecha": "2026-11-30T11:11:56.460Z",
       "autor": "Esther",
@@ -6404,6 +6416,6 @@
       ]
     }
   ],
-  "actualizado": "2026-11-30T11:11:56.460Z",
+  "actualizado": "2026-11-30T11:30:09.889Z",
   "actualizadoPor": "Esther"
 }
