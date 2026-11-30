@@ -4532,10 +4532,11 @@
           "titulo": "Informar a Eider de que Sant Andreu retoma el piloto",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "2026-11-30",
-          "notas": "30/11 borrador en Gmail para Eider (Cc Andrea, Cco Elisenda), sin enviar. Elisenda preguntó quién avisaba a Eider.",
-          "hito": "h-mwkk2zmu4nqs"
+          "notas": "30/11 enviado correo a Eider (Cc Andrea, Cco Elisenda) avisando de que Sant Andreu retoma el piloto, solo ESO.",
+          "hito": "h-mwkk2zmu4nqs",
+          "url": ""
         }
       ]
     },
@@ -4772,6 +4773,14 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-11-30T16:47:13.850Z",
+      "autor": "Esther",
+      "cambios": [
+        "Pilotos Yasira - Minecraft: \"Informar a Eider de que Sant Andreu retoma el piloto\" en curso → hecha",
+        "Pilotos Yasira - Minecraft: \"Informar a Eider de que Sant Andreu retoma el piloto\" notas editadas"
+      ]
+    },
     {
       "fecha": "2026-11-30T16:45:31.004Z",
       "autor": "Esther",
@@ -6601,6 +6610,6 @@
       ]
     }
   ],
-  "actualizado": "2026-11-30T16:45:31.004Z",
+  "actualizado": "2026-11-30T16:47:13.850Z",
   "actualizadoPor": "Esther"
 }
