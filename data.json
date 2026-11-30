@@ -382,7 +382,7 @@
           "titulo": "Enviar al ponente la plantilla PPT de la carpeta Externos.",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "",
           "notas": "",
           "hito": "h-mwjb7unrg2rr",
@@ -459,9 +459,9 @@
           "titulo": "Revisar el PPT del ponente.",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "2026-12-02",
-          "notas": "",
+          "notas": "Revisado por Esther (30/11)",
           "hito": "h-mwjb7unrg2rr",
           "url": ""
         },
@@ -2913,8 +2913,8 @@
           "owner": "Esther",
           "prioridad": "media",
           "estado": "pendiente",
-          "fecha": "",
-          "notas": "Propone por Teams a las 17:30: lun 30/11, mar 1/12 o jue 3/12.",
+          "fecha": "2027-01-30",
+          "notas": "30/11 se pospone la reunión a dentro de 2 meses (finales de enero). Antes había propuesto 30/11, 1/12 o 3/12 a las 17:30 por Teams.",
           "hito": "h-mwwc69vdb78o",
           "url": ""
         },
@@ -2928,6 +2928,16 @@
           "notas": "Hecho en Excel (col. H) del W4 al W15. Falta en W16-W18 cuando tengan descripción.",
           "hito": "",
           "url": ""
+        },
+        {
+          "id": "t-mx3ih4fm3s83",
+          "titulo": "Reunión con Yasmina antes del webinar",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "2026-12-01",
+          "notas": "Por confirmar: mañana 01/12 si encaja.",
+          "hito": "h-mwjb7unrg2rr"
         }
       ]
     },
@@ -3575,7 +3585,7 @@
           "titulo": "1 dic : Mail con info exclusiva del curso y de regalo un dossier de como elaborar situaciones de aprendizaje.",
           "owner": "Esther",
           "prioridad": "alta",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "2026-12-01",
           "notas": "",
           "hito": "h-mwjbazx485bo",
@@ -4773,6 +4783,19 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-11-30T16:57:39.280Z",
+      "autor": "Esther",
+      "cambios": [
+        "Webinars para la comunidad docente: \"Enviar al ponente la plantilla PPT de la carpeta Externos.\" pendiente → hecha",
+        "Webinars para la comunidad docente: \"Revisar el PPT del ponente.\" pendiente → hecha",
+        "Webinars para la comunidad docente: \"Revisar el PPT del ponente.\" notas editadas",
+        "Webinars para la comunidad docente: \"Cerrar reunión con Ignacio para concretar la sesión\" fecha sin fecha → sáb, 30 ene",
+        "Webinars para la comunidad docente: \"Cerrar reunión con Ignacio para concretar la sesión\" notas editadas",
+        "Webinars para la comunidad docente: nueva tarea \"Reunión con Yasmina antes del webinar\"",
+        "Campaña de comunicación del curso Microsoft gratuito (paid media): \"1 dic : Mail con info exclusiva del curso y de regalo un dossier de como elaborar situaciones de aprendizaje.\" pendiente → hecha"
+      ]
+    },
     {
       "fecha": "2026-11-30T16:47:13.850Z",
       "autor": "Esther",
@@ -6610,6 +6633,6 @@
       ]
     }
   ],
-  "actualizado": "2026-11-30T16:47:13.850Z",
+  "actualizado": "2026-11-30T16:57:39.280Z",
   "actualizadoPor": "Esther"
 }
