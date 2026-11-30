@@ -4622,11 +4622,12 @@
           "id": "t-mx3bn0odu5ei",
           "titulo": "Actualizar los vídeos de Articulate",
           "owner": "Esther",
-          "prioridad": "media",
+          "prioridad": "alta",
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": ""
+          "hito": "",
+          "url": ""
         }
       ]
     },
@@ -4728,6 +4729,13 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-11-30T13:46:49.711Z",
+      "autor": "Esther",
+      "cambios": [
+        "Articulate M365: \"Actualizar los vídeos de Articulate\" prioridad media → alta"
+      ]
+    },
     {
       "fecha": "2026-11-30T13:46:17.250Z",
       "autor": "Esther",
@@ -6513,6 +6521,6 @@
       ]
     }
   ],
-  "actualizado": "2026-11-30T13:46:17.250Z",
+  "actualizado": "2026-11-30T13:46:49.711Z",
   "actualizadoPor": "Esther"
 }
