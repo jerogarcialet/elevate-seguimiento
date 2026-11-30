@@ -4313,7 +4313,7 @@
     },
     {
       "id": "b-mwwcss3g5bw5",
-      "nombre": "Microsoft IMPORTANTE",
+      "nombre": "Otros - IMPORTANTE",
       "descripcion": "",
       "color": "#4F6BED",
       "owner": "Esther",
@@ -4361,13 +4361,21 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": ""
+          "hito": "",
+          "url": ""
         }
       ]
     }
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-11-30T09:32:39.451Z",
+      "autor": "Esther",
+      "cambios": [
+        "Bloque \"Microsoft IMPORTANTE\" renombrado a \"Otros - IMPORTANTE\""
+      ]
+    },
     {
       "fecha": "2026-11-30T09:32:24.330Z",
       "autor": "Esther",
@@ -6006,6 +6014,6 @@
       ]
     }
   ],
-  "actualizado": "2026-11-30T09:32:24.330Z",
+  "actualizado": "2026-11-30T09:32:39.451Z",
   "actualizadoPor": "Esther"
 }
