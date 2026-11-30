@@ -4683,16 +4683,6 @@
           "notas": "",
           "hito": "",
           "url": ""
-        },
-        {
-          "id": "t-mx39kxuno0o2",
-          "titulo": "Decidir y poner la fecha límite de respuesta en el Forms de proyectos con IA",
-          "owner": "Esther",
-          "prioridad": "alta",
-          "estado": "pendiente",
-          "fecha": "2026-12-04",
-          "notas": "Límite esta semana",
-          "hito": ""
         }
       ]
     },
@@ -4709,6 +4699,13 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-11-30T12:52:40.830Z",
+      "autor": "Esther",
+      "cambios": [
+        "Otros - IMPORTANTE: tarea eliminada \"Decidir y poner la fecha límite de respuesta en el Forms de proyectos con IA\""
+      ]
+    },
     {
       "fecha": "2026-11-30T12:48:41.143Z",
       "autor": "Esther",
@@ -6450,6 +6447,6 @@
       ]
     }
   ],
-  "actualizado": "2026-11-30T12:48:41.143Z",
+  "actualizado": "2026-11-30T12:52:40.830Z",
   "actualizadoPor": "Esther"
 }
