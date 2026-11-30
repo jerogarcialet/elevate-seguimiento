@@ -4352,12 +4352,29 @@
           "notas": "Estilo Elevate: fondo degradado oscuro, foto de profe con alumnado, título «Proyectos con IA en el aula» y logos. 1600×400 px, texto centrado-izquierda, PNG/JPG < 1 MB. Subir en Forms: Estilo > Personalizado.",
           "hito": "",
           "url": ""
+        },
+        {
+          "id": "t-mx32kivodzxe",
+          "titulo": "Propuesta curso Otto e impresión 3D",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": ""
         }
       ]
     }
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-11-30T09:32:24.330Z",
+      "autor": "Esther",
+      "cambios": [
+        "Microsoft IMPORTANTE: nueva tarea \"Propuesta curso Otto e impresión 3D\""
+      ]
+    },
     {
       "fecha": "2026-11-30T09:30:07.224Z",
       "autor": "Esther",
@@ -5989,6 +6006,6 @@
       ]
     }
   ],
-  "actualizado": "2026-11-30T09:30:07.224Z",
+  "actualizado": "2026-11-30T09:32:24.330Z",
   "actualizadoPor": "Esther"
 }
