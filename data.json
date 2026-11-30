@@ -2706,7 +2706,8 @@
           "estado": "en curso",
           "fecha": "",
           "notas": "30/11 enviada invitación por correo (alejandro.matesanz@outlook.es). Esperando respuesta.",
-          "hito": "h-mx3342xrkeo6"
+          "hito": "h-mx3342xrkeo6",
+          "url": ""
         },
         {
           "id": "t-mx3349t4m7di",
@@ -2716,7 +2717,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": "h-mx3342xrkeo6"
+          "hito": "h-mx3342xrkeo6",
+          "url": ""
         },
         {
           "id": "t-mx334a73paen",
@@ -2726,7 +2728,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": "h-mx3342xrkeo6"
+          "hito": "h-mx3342xrkeo6",
+          "url": ""
         },
         {
           "id": "t-mx334alcobqd",
@@ -2736,7 +2739,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": "h-mx3342xrkeo6"
+          "hito": "h-mx3342xrkeo6",
+          "url": ""
         },
         {
           "id": "t-mx334azldxn9",
@@ -2746,7 +2750,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": "h-mx3342xrkeo6"
+          "hito": "h-mx3342xrkeo6",
+          "url": ""
         },
         {
           "id": "t-mx334be9f0fe",
@@ -2756,7 +2761,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": "h-mx3342xrkeo6"
+          "hito": "h-mx3342xrkeo6",
+          "url": ""
         },
         {
           "id": "t-mx334bsoh8t5",
@@ -2766,7 +2772,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": "h-mx3342xrkeo6"
+          "hito": "h-mx3342xrkeo6",
+          "url": ""
         },
         {
           "id": "t-mx334c78hlnc",
@@ -2776,7 +2783,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": "h-mx3342xrkeo6"
+          "hito": "h-mx3342xrkeo6",
+          "url": ""
         },
         {
           "id": "t-mx334clnp2qa",
@@ -2786,7 +2794,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": "h-mx3342xrkeo6"
+          "hito": "h-mx3342xrkeo6",
+          "url": ""
         },
         {
           "id": "t-mx334czrlii5",
@@ -2796,7 +2805,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": "h-mx3342xrkeo6"
+          "hito": "h-mx3342xrkeo6",
+          "url": ""
         },
         {
           "id": "t-mx334ddv04gs",
@@ -2806,7 +2816,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": "h-mx3342xrkeo6"
+          "hito": "h-mx3342xrkeo6",
+          "url": ""
         },
         {
           "id": "t-mx334dsibzyi",
@@ -2816,7 +2827,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": "h-mx3342xrkeo6"
+          "hito": "h-mx3342xrkeo6",
+          "url": ""
         },
         {
           "id": "t-mx334e6uoxzd",
@@ -2826,7 +2838,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": "h-mx3342xrkeo6"
+          "hito": "h-mx3342xrkeo6",
+          "url": ""
         },
         {
           "id": "t-mx334eleli35",
@@ -2836,7 +2849,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": "h-mx3342xrkeo6"
+          "hito": "h-mx3342xrkeo6",
+          "url": ""
         },
         {
           "id": "t-mx334ezrkb8s",
@@ -2846,7 +2860,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": "h-mx3342xrkeo6"
+          "hito": "h-mx3342xrkeo6",
+          "url": ""
         },
         {
           "id": "t-mx334ffig6uq",
@@ -2856,7 +2871,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": "h-mx3342xrkeo6"
+          "hito": "h-mx3342xrkeo6",
+          "url": ""
         },
         {
           "id": "t-mx334ftlyhdu",
@@ -2866,7 +2882,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": "h-mx3342xrkeo6"
+          "hito": "h-mx3342xrkeo6",
+          "url": ""
         },
         {
           "id": "t-mx334g80y2wu",
@@ -2876,7 +2893,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": "h-mx3342xrkeo6"
+          "hito": "h-mx3342xrkeo6",
+          "url": ""
         },
         {
           "id": "t-mx334gmh2eq8",
@@ -2886,7 +2904,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": "h-mx3342xrkeo6"
+          "hito": "h-mx3342xrkeo6",
+          "url": ""
         }
       ]
     },
@@ -3670,9 +3689,9 @@
         },
         {
           "id": "h-mwkk2zmu4nqs",
-          "titulo": "Colegio Jesús María Sant Andreu -  BARCELONA ( T. buscando)",
+          "titulo": "Colegio Jesús María Sant Andreu - BARCELONA · NO PARTICIPA",
           "fecha": "",
-          "hecho": false
+          "hecho": true
         },
         {
           "id": "h-mwnf818ad4uv",
@@ -3683,6 +3702,12 @@
         {
           "id": "h-mwt0gt2hmtuf",
           "titulo": "Talleristas",
+          "fecha": "",
+          "hecho": false
+        },
+        {
+          "id": "h-mx35c137exrj",
+          "titulo": "Escola El Turonet - SANT QUIRZE DEL VALLÈS, BARCELONA (T. buscando)",
           "fecha": "",
           "hecho": false
         }
@@ -4122,9 +4147,9 @@
           "titulo": "Confirmar cursos de ESO",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "2026-12-04",
-          "notas": "Esperando respuesta al ultimátum del 26/11 (plazo 4/12)",
+          "notas": "Esperando respuesta al ultimátum del 26/11 (plazo 4/12). 30/11 cancelada: el centro no participa en el piloto",
           "hito": "h-mwkk2zmu4nqs",
           "url": ""
         },
@@ -4133,9 +4158,9 @@
           "titulo": "Revisar formulario AEPAE",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "2026-12-04",
-          "notas": "Esperando respuesta al ultimátum del 26/11 (plazo 4/12)",
+          "notas": "Esperando respuesta al ultimátum del 26/11 (plazo 4/12). 30/11 cancelada: el centro no participa en el piloto",
           "hito": "h-mwkk2zmu4nqs",
           "url": ""
         },
@@ -4144,9 +4169,9 @@
           "titulo": "Confirmar instalación de Minecraft",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "",
-          "notas": "",
+          "notas": "30/11 cancelada: el centro no participa en el piloto",
           "hito": "h-mwkk2zmu4nqs",
           "url": ""
         },
@@ -4155,9 +4180,9 @@
           "titulo": "Enviar guías del profesorado y acceso minecraft",
           "owner": "",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "",
-          "notas": "",
+          "notas": "30/11 cancelada: el centro no participa en el piloto",
           "hito": "h-mwkk2zmu4nqs",
           "url": ""
         },
@@ -4166,9 +4191,9 @@
           "titulo": "Concretar licencias",
           "owner": "",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "",
-          "notas": "Las llevamos nosotros",
+          "notas": "Las llevamos nosotros. 30/11 cancelada: el centro no participa en el piloto",
           "hito": "h-mwkk2zmu4nqs",
           "url": ""
         },
@@ -4177,9 +4202,9 @@
           "titulo": "Asignar tallerista",
           "owner": "",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "",
-          "notas": "",
+          "notas": "30/11 cancelada: el centro no participa en el piloto",
           "hito": "h-mwkk2zmu4nqs",
           "url": ""
         },
@@ -4188,9 +4213,9 @@
           "titulo": "Concretar día del taller Minecraft",
           "owner": "",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "",
-          "notas": "",
+          "notas": "30/11 cancelada: el centro no participa en el piloto",
           "hito": "h-mwkk2zmu4nqs",
           "url": ""
         },
@@ -4221,9 +4246,9 @@
           "titulo": "Pasar contacto tallerista AEPAE al centro y viceversa",
           "owner": "Andrea",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "2026-11-23",
-          "notas": "",
+          "notas": "30/11 cancelada: el centro no participa en el piloto",
           "hito": "h-mwkk2zmu4nqs",
           "url": ""
         },
@@ -4369,6 +4394,76 @@
           "notas": "Enviado a Paola 27/11 (CC Andrea). Deben confirmar instalación antes del 10/12; ofrecida reunión de ayuda",
           "hito": "h-mwkgq6503g1w",
           "url": ""
+        },
+        {
+          "id": "t-mx35c1w4rhm0",
+          "titulo": "Enviar correo al centro",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "hecha",
+          "fecha": "2026-11-30",
+          "notas": "Enviado 30/11 a Iñaki Ibargoyen (iiv.docente@gmail.com), CC Andrea, Ismael y AEPAE, con el formulario. Cole solo de Infantil y Primaria, línea 1: piloto con 5.º y 6.º de Primaria",
+          "hito": "h-mx35c137exrj"
+        },
+        {
+          "id": "t-mx35c2kuylfx",
+          "titulo": "Revisar formulario",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-mx35c137exrj"
+        },
+        {
+          "id": "t-mx35c361y6p1",
+          "titulo": "Ver disponibilidad psicóloga AEPAE",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-mx35c137exrj"
+        },
+        {
+          "id": "t-mx35c3rxc0s1",
+          "titulo": "Pasar contacto de la psicóloga al centro y viceversa",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-mx35c137exrj"
+        },
+        {
+          "id": "t-mx35c4d6nalu",
+          "titulo": "Concretar cita charla AEPAE",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-mx35c137exrj"
+        },
+        {
+          "id": "t-mx35c4ye4qi9",
+          "titulo": "Concretar día del taller Minecraft",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-mx35c137exrj"
+        },
+        {
+          "id": "t-mx35c5imt3xx",
+          "titulo": "Asignar tallerista",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-mx35c137exrj"
         }
       ]
     },
@@ -4565,6 +4660,38 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-11-30T10:49:55.732Z",
+      "autor": "Esther",
+      "cambios": [
+        "Pilotos Yasira - Minecraft: hito \"Colegio Jesús María Sant Andreu -  BARCELONA ( T. buscando)\" renombrado a \"Colegio Jesús María Sant Andreu - BARCELONA · NO PARTICIPA\"",
+        "Pilotos Yasira - Minecraft: hito \"Colegio Jesús María Sant Andreu - BARCELONA · NO PARTICIPA\" cumplido ✓",
+        "Pilotos Yasira - Minecraft: nuevo hito \"Escola El Turonet - SANT QUIRZE DEL VALLÈS, BARCELONA (T. buscando)\"",
+        "Pilotos Yasira - Minecraft: \"Confirmar cursos de ESO\" pendiente → hecha",
+        "Pilotos Yasira - Minecraft: \"Confirmar cursos de ESO\" notas editadas",
+        "Pilotos Yasira - Minecraft: \"Revisar formulario AEPAE\" pendiente → hecha",
+        "Pilotos Yasira - Minecraft: \"Revisar formulario AEPAE\" notas editadas",
+        "Pilotos Yasira - Minecraft: \"Confirmar instalación de Minecraft\" pendiente → hecha",
+        "Pilotos Yasira - Minecraft: \"Confirmar instalación de Minecraft\" notas editadas",
+        "Pilotos Yasira - Minecraft: \"Enviar guías del profesorado y acceso minecraft\" pendiente → hecha",
+        "Pilotos Yasira - Minecraft: \"Enviar guías del profesorado y acceso minecraft\" notas editadas",
+        "Pilotos Yasira - Minecraft: \"Concretar licencias\" pendiente → hecha",
+        "Pilotos Yasira - Minecraft: \"Concretar licencias\" notas editadas",
+        "Pilotos Yasira - Minecraft: \"Asignar tallerista\" pendiente → hecha",
+        "Pilotos Yasira - Minecraft: \"Asignar tallerista\" notas editadas",
+        "Pilotos Yasira - Minecraft: \"Concretar día del taller Minecraft\" pendiente → hecha",
+        "Pilotos Yasira - Minecraft: \"Concretar día del taller Minecraft\" notas editadas",
+        "Pilotos Yasira - Minecraft: \"Pasar contacto tallerista AEPAE al centro y viceversa\" pendiente → hecha",
+        "Pilotos Yasira - Minecraft: \"Pasar contacto tallerista AEPAE al centro y viceversa\" notas editadas",
+        "Pilotos Yasira - Minecraft: nueva tarea \"Enviar correo al centro\"",
+        "Pilotos Yasira - Minecraft: nueva tarea \"Revisar formulario\"",
+        "Pilotos Yasira - Minecraft: nueva tarea \"Ver disponibilidad psicóloga AEPAE\"",
+        "Pilotos Yasira - Minecraft: nueva tarea \"Pasar contacto de la psicóloga al centro y viceversa\"",
+        "Pilotos Yasira - Minecraft: nueva tarea \"Concretar cita charla AEPAE\"",
+        "Pilotos Yasira - Minecraft: nueva tarea \"Concretar día del taller Minecraft\"",
+        "Pilotos Yasira - Minecraft: nueva tarea \"Asignar tallerista\""
+      ]
+    },
     {
       "fecha": "2026-11-30T09:47:57.298Z",
       "autor": "Esther",
@@ -6236,6 +6363,6 @@
       ]
     }
   ],
-  "actualizado": "2026-11-30T09:47:57.298Z",
+  "actualizado": "2026-11-30T10:49:55.732Z",
   "actualizadoPor": "Esther"
 }
