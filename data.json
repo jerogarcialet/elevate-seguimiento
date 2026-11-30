@@ -4685,10 +4685,27 @@
           "url": ""
         }
       ]
+    },
+    {
+      "id": "b-mx3991pqua28",
+      "nombre": "Eventos Tour del Talento FPDG",
+      "descripcion": "",
+      "color": "#D13438",
+      "owner": "",
+      "prioridad": "media",
+      "hitos": [],
+      "tareas": []
     }
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-11-30T12:39:24.398Z",
+      "autor": "Jero",
+      "cambios": [
+        "Nuevo bloque \"Eventos Tour del Talento FPDG\""
+      ]
+    },
     {
       "fecha": "2026-11-30T11:30:09.889Z",
       "autor": "Esther",
@@ -6416,6 +6433,6 @@
       ]
     }
   ],
-  "actualizado": "2026-11-30T11:30:09.889Z",
-  "actualizadoPor": "Esther"
+  "actualizado": "2026-11-30T12:39:24.398Z",
+  "actualizadoPor": "Jero"
 }
