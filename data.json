@@ -89,7 +89,7 @@
         },
         {
           "id": "h-mwwcabb682ns",
-          "titulo": "Webinar sin ponente · Learning Activities de Microsoft",
+          "titulo": "Webinar Remedios Gómez · Evaluar desde una tarea de Teams con rúbrica y feedback personalizados",
           "fecha": "2027-05-20",
           "hecho": false
         },
@@ -2939,6 +2939,196 @@
           "notas": "01/12 a las 11:00 por Teams para repasar el webinar.",
           "hito": "h-mwjb7unrg2rr",
           "url": ""
+        },
+        {
+          "id": "t-mx4u25b2u720",
+          "titulo": "Contactar con el ponente.",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "hecha",
+          "fecha": "",
+          "notas": "1/12 Reme acepta el webinar del 20/5",
+          "hito": "h-mwwcabb682ns"
+        },
+        {
+          "id": "t-mx4u25xcu39m",
+          "titulo": "Definir el día.",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "hecha",
+          "fecha": "",
+          "notas": "Jueves 20 de mayo, 18:00-19:00",
+          "hito": "h-mwwcabb682ns"
+        },
+        {
+          "id": "t-mx4u26kboisf",
+          "titulo": "Definir el tema.",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "hecha",
+          "fecha": "",
+          "notas": "Evaluar desde una tarea de Teams con rúbrica y feedback personalizados",
+          "hito": "h-mwwcabb682ns"
+        },
+        {
+          "id": "t-mx4u2750g6im",
+          "titulo": "Pedir al ponente su cargo, teléfono y dirección de envío.",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "hecha",
+          "fecha": "",
+          "notas": "1/12 Reme manda foto, cargo, dirección (IES Fernando de Rojas, Salamanca), teléfono y talla. Ya en el Excel",
+          "hito": "h-mwwcabb682ns"
+        },
+        {
+          "id": "t-mx4u27qtes7e",
+          "titulo": "Enviar al ponente la plantilla PPT de la carpeta Externos.",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "hecha",
+          "fecha": "",
+          "notas": "1/12 enviada la carpeta «15 - 20. may REME GÓMEZ»",
+          "hito": "h-mwwcabb682ns"
+        },
+        {
+          "id": "t-mx4u28enwy80",
+          "titulo": "Redactar la descripción del webinar.",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "hecha",
+          "fecha": "",
+          "notas": "1/12 descripción y descripción de registro en el Excel",
+          "hito": "h-mwwcabb682ns"
+        },
+        {
+          "id": "t-mx4u28z8l2q1",
+          "titulo": "Preparar las creatividades.",
+          "owner": "",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-mwwcabb682ns"
+        },
+        {
+          "id": "t-mx4u29dg694z",
+          "titulo": "Configurar el registro en Teams.",
+          "owner": "",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-mwwcabb682ns"
+        },
+        {
+          "id": "t-mx4u29ry2gr3",
+          "titulo": "Acortar el enlace de registro con Bitly.",
+          "owner": "",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-mwwcabb682ns"
+        },
+        {
+          "id": "t-mx4u2a6ntkfg",
+          "titulo": "Anunciar el webinar en redes sociales.",
+          "owner": "",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-mwwcabb682ns"
+        },
+        {
+          "id": "t-mx4u2alg51jj",
+          "titulo": "Vincular Teams con YouTube.",
+          "owner": "",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-mwwcabb682ns"
+        },
+        {
+          "id": "t-mx4u2b0a3lq6",
+          "titulo": "Revisar el PPT del ponente.",
+          "owner": "",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-mwwcabb682ns"
+        },
+        {
+          "id": "t-mx4u2bftwu2c",
+          "titulo": "Publicar un recordatorio en redes antes del webinar.",
+          "owner": "",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-mwwcabb682ns"
+        },
+        {
+          "id": "t-mx4u2buitnfl",
+          "titulo": "Hacer la prueba técnica y emitir el webinar.",
+          "owner": "",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-mwwcabb682ns"
+        },
+        {
+          "id": "t-mx4u2c9ayn8r",
+          "titulo": "Publicar la grabación en YouTube.",
+          "owner": "",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-mwwcabb682ns"
+        },
+        {
+          "id": "t-mx4u2co5anw1",
+          "titulo": "Compartir el enlace de la grabación con Andrea.",
+          "owner": "",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-mwwcabb682ns"
+        },
+        {
+          "id": "t-mx4u2d36ej48",
+          "titulo": "Gestionar el pago de 100 € al ponente.",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "en curso",
+          "fecha": "",
+          "notas": "1/12 no es autónoma y no puede facturar; pedido el correo de PayPal para pagarle por ahí",
+          "hito": "h-mwwcabb682ns"
+        },
+        {
+          "id": "t-mx4u2dpc9rin",
+          "titulo": "Enviar el kit al ponente.",
+          "owner": "",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-mwwcabb682ns"
+        },
+        {
+          "id": "t-mx4u2e3s1hcw",
+          "titulo": "Actualizar el Excel de Founderz con Andrea.",
+          "owner": "",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-mwwcabb682ns"
         }
       ]
     },
@@ -3499,7 +3689,8 @@
           "estado": "pendiente",
           "fecha": "2026-12-08",
           "notas": "",
-          "hito": "h-mx1s2zozn3wt"
+          "hito": "h-mx1s2zozn3wt",
+          "url": ""
         }
       ]
     },
@@ -4826,6 +5017,32 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-01T15:09:55.969Z",
+      "autor": "Esther",
+      "cambios": [
+        "Webinars para la comunidad docente: hito \"Webinar sin ponente · Learning Activities de Microsoft\" renombrado a \"Webinar Remedios Gómez · Evaluar desde una tarea de Teams con rúbrica y feedback personalizados\"",
+        "Webinars para la comunidad docente: nueva tarea \"Contactar con el ponente.\"",
+        "Webinars para la comunidad docente: nueva tarea \"Definir el día.\"",
+        "Webinars para la comunidad docente: nueva tarea \"Definir el tema.\"",
+        "Webinars para la comunidad docente: nueva tarea \"Pedir al ponente su cargo, teléfono y dirección de envío.\"",
+        "Webinars para la comunidad docente: nueva tarea \"Enviar al ponente la plantilla PPT de la carpeta Externos.\"",
+        "Webinars para la comunidad docente: nueva tarea \"Redactar la descripción del webinar.\"",
+        "Webinars para la comunidad docente: nueva tarea \"Preparar las creatividades.\"",
+        "Webinars para la comunidad docente: nueva tarea \"Configurar el registro en Teams.\"",
+        "Webinars para la comunidad docente: nueva tarea \"Acortar el enlace de registro con Bitly.\"",
+        "Webinars para la comunidad docente: nueva tarea \"Anunciar el webinar en redes sociales.\"",
+        "Webinars para la comunidad docente: nueva tarea \"Vincular Teams con YouTube.\"",
+        "Webinars para la comunidad docente: nueva tarea \"Revisar el PPT del ponente.\"",
+        "Webinars para la comunidad docente: nueva tarea \"Publicar un recordatorio en redes antes del webinar.\"",
+        "Webinars para la comunidad docente: nueva tarea \"Hacer la prueba técnica y emitir el webinar.\"",
+        "Webinars para la comunidad docente: nueva tarea \"Publicar la grabación en YouTube.\"",
+        "Webinars para la comunidad docente: nueva tarea \"Compartir el enlace de la grabación con Andrea.\"",
+        "Webinars para la comunidad docente: nueva tarea \"Gestionar el pago de 100 € al ponente.\"",
+        "Webinars para la comunidad docente: nueva tarea \"Enviar el kit al ponente.\"",
+        "Webinars para la comunidad docente: nueva tarea \"Actualizar el Excel de Founderz con Andrea.\""
+      ]
+    },
     {
       "fecha": "2026-12-01T14:18:30.910Z",
       "autor": "Andrea",
@@ -6733,6 +6950,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-01T14:18:30.910Z",
-  "actualizadoPor": "Andrea"
+  "actualizado": "2026-12-01T15:09:55.969Z",
+  "actualizadoPor": "Esther"
 }
