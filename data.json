@@ -3485,11 +3485,21 @@
           "titulo": "Contactar 2 contactos para ver si quieren hacer algo de formación específica IA Copilot para profesorado",
           "owner": "Andrea",
           "prioridad": "media",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "2026-12-01",
           "notas": "",
           "hito": "h-mx1s2zozn3wt",
           "url": ""
+        },
+        {
+          "id": "t-mx4s7w3vmr1x",
+          "titulo": "Seguimiento respuesta Diego y César Castilla y la Mancha",
+          "owner": "Andrea",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "2026-12-08",
+          "notas": "",
+          "hito": "h-mx1s2zozn3wt"
         }
       ]
     },
@@ -4779,7 +4789,8 @@
           "estado": "en curso",
           "fecha": "2027-03-04",
           "notas": "01/12 David García Pacheco (Dirección Provincial de Educación de Salamanca, JCyL) nos invita a dar un taller (220 asistentes, salón de actos ESAUM). Respondido: encantados, que nos concreten qué taller quieren. Reenviado a Jero y Andrea.",
-          "hito": ""
+          "hito": "",
+          "url": ""
         }
       ]
     },
@@ -4815,6 +4826,14 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-01T14:18:30.910Z",
+      "autor": "Andrea",
+      "cambios": [
+        "Formaciones MOOC Microsoft 365 para consejerías: \"Contactar 2 contactos para ver si quieren hacer algo de formación específica IA Copilot para profesorado\" en curso → hecha",
+        "Formaciones MOOC Microsoft 365 para consejerías: nueva tarea \"Seguimiento respuesta Diego y César Castilla y la Mancha\""
+      ]
+    },
     {
       "fecha": "2026-12-01T13:25:09.638Z",
       "autor": "Esther",
@@ -6714,6 +6733,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-01T13:25:09.638Z",
-  "actualizadoPor": "Esther"
+  "actualizado": "2026-12-01T14:18:30.910Z",
+  "actualizadoPor": "Andrea"
 }
