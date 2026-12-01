@@ -2934,9 +2934,9 @@
           "titulo": "Reunión con Yasmina antes del webinar",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "2026-12-01",
-          "notas": "Por confirmar: mañana 01/12 si encaja.",
+          "notas": "01/12 a las 11:00 por Teams para repasar el webinar.",
           "hito": "h-mwjb7unrg2rr",
           "url": ""
         }
@@ -3884,7 +3884,7 @@
           "prioridad": "alta",
           "estado": "en curso",
           "fecha": "",
-          "notas": "30/11 propuesto a Aranzazu vie 11 o vie 18/12 por la mañana (Colegio Jesús-María, C/ Doctor Fleming 1). Pedido presupuesto y que confirme experiencia con Minecraft Education",
+          "notas": "30/11 propuesto a Aranzazu vie 11 o vie 18/12 por la mañana (Colegio Jesús-María, C/ Doctor Fleming 1). Pedido presupuesto y que confirme experiencia con Minecraft Education 30/11 Arancha prefiere el vie 11/12 y pide orientación de precio. 01/12 borrador de respuesta: 80 €/h + 0,26 €/km (unos 320 € por 4 talleres), sin enviar.",
           "hito": "h-mwkgbm3yw7k3",
           "url": ""
         },
@@ -4558,6 +4558,16 @@
           "notas": "30/11 enviado correo a Eider (Cc Andrea, Cco Elisenda) avisando de que Sant Andreu retoma el piloto, solo ESO.",
           "hito": "h-mwkk2zmu4nqs",
           "url": ""
+        },
+        {
+          "id": "t-mx4l9oyndlo3",
+          "titulo": "Reunión con Macarena (Techmakers) para repasar el taller",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "en curso",
+          "fecha": "2026-12-01",
+          "notas": "01/12 propuesta reunión por Teams hoy (14:00 o desde las 16:00) y enviado enlace de Teams a las 11:53.",
+          "hito": "h-mwkgq6503g1w"
         }
       ]
     },
@@ -4723,7 +4733,7 @@
           "prioridad": "alta",
           "estado": "hecha",
           "fecha": "2026-11-27",
-          "notas": "27/11 Forms creado en Microsoft Forms («Proyectos con IA en el aula · Microsoft Elevate for Educators», 18 preguntas). Falta la cabecera. Luego enviarlo a la BBDD manual de Experts filtrando por Madrid. Pedido por Andrea en Discord 26/11 (Sonia, Microsoft).",
+          "notas": "27/11 Forms creado en Microsoft Forms («Proyectos con IA en el aula · Microsoft Elevate for Educators», 18 preguntas). Falta la cabecera. Luego enviarlo a la BBDD manual de Experts filtrando por Madrid. Pedido por Andrea en Discord 26/11 (Sonia, Microsoft). 01/12 ENVIADO el correo con el Forms a los profes de Madrid (Cco). Rebotó ceciliagonzale@sasr.es.",
           "hito": "",
           "url": "https://forms.cloud.microsoft/Pages/DesignPageV2.aspx?subpage=design&FormId=m3CwvOGXfEepjYC9PWdVGxLiZEeSiopLhfxZRjkcf3VUNTlVU1BHNEs0OUVOU1RSRDlGQUFLN05CRy4u&Token=9d5e7e93b0864d15ab04e8c1f7160205"
         },
@@ -4794,6 +4804,17 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-01T11:03:39.909Z",
+      "autor": "Esther",
+      "cambios": [
+        "Webinars para la comunidad docente: \"Reunión con Yasmina antes del webinar\" pendiente → hecha",
+        "Webinars para la comunidad docente: \"Reunión con Yasmina antes del webinar\" notas editadas",
+        "Pilotos Yasira - Minecraft: \"Asignar tallerista\" notas editadas",
+        "Pilotos Yasira - Minecraft: nueva tarea \"Reunión con Macarena (Techmakers) para repasar el taller\"",
+        "Otros - IMPORTANTE: \"Forms para que los profes presenten proyectos con IA (vídeo Microsoft, cole referente) y enviarlo a la BBDD de Experts filtrando por Madrid\" notas editadas"
+      ]
+    },
     {
       "fecha": "2026-12-01T09:37:39.352Z",
       "autor": "Jero",
@@ -6658,6 +6679,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-01T09:37:39.352Z",
-  "actualizadoPor": "Jero"
+  "actualizado": "2026-12-01T11:03:39.909Z",
+  "actualizadoPor": "Esther"
 }
