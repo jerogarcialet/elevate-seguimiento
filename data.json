@@ -3494,6 +3494,16 @@
       ]
     },
     {
+      "id": "b-mx4i75zs0g58",
+      "nombre": "Formaciones MOOC Microsoft 365 para instituciones privadas",
+      "descripcion": "",
+      "color": "#0099BC",
+      "owner": "",
+      "prioridad": "media",
+      "hitos": [],
+      "tareas": []
+    },
+    {
       "id": "difusion",
       "nombre": "Campaña de comunicación del curso Microsoft gratuito (paid media)",
       "descripcion": "Difusión y comunicación con acciones de pago del curso de formación gratuito de Microsoft.",
@@ -4784,6 +4794,13 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-01T09:37:39.352Z",
+      "autor": "Jero",
+      "cambios": [
+        "Nuevo bloque \"Formaciones MOOC Microsoft 365 para instituciones privadas\""
+      ]
+    },
     {
       "fecha": "2026-12-01T08:58:39.372Z",
       "autor": "Esther",
@@ -6641,6 +6658,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-01T08:58:39.372Z",
-  "actualizadoPor": "Esther"
+  "actualizado": "2026-12-01T09:37:39.352Z",
+  "actualizadoPor": "Jero"
 }
