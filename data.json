@@ -2547,11 +2547,11 @@
         {
           "id": "t-mwxl3rhk2myz",
           "titulo": "Preparar las creatividades.",
-          "owner": "",
+          "owner": "Esther",
           "prioridad": "alta",
-          "estado": "pendiente",
+          "estado": "en curso",
           "fecha": "",
-          "notas": "",
+          "notas": "30/11 Figma: sección «W14 - Francisco Tejeira» con título «Comprender la IA con Minecraft Education» y fecha martes 4 mayo en cabecera, TW, IG y YT. Falta cambiar la foto (sigue la de Yolanda, del W11), iconos e imagen de ejemplo.",
           "hito": "h-mwwca8nunfwb",
           "url": ""
         },
@@ -3009,11 +3009,11 @@
         {
           "id": "t-mx4u28z8l2q1",
           "titulo": "Preparar las creatividades.",
-          "owner": "",
+          "owner": "Esther",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "en curso",
           "fecha": "",
-          "notas": "",
+          "notas": "1/12 Figma: sección «W15 - Remedios Gomez»; título cambiado a «Evaluar desde una tarea de Teams con rúbrica y feedback personalizados» en cabecera, TW, IG y YT. Fecha ya correcta (jueves 20 mayo). Falta foto, iconos e imagen de ejemplo.",
           "hito": "h-mwwcabb682ns",
           "url": ""
         },
@@ -3157,7 +3157,8 @@
           "estado": "en curso",
           "fecha": "",
           "notas": "30/11 borrador en Gmail («¡Gracias por venir al webinar! Te dejamos un regalo 🎁») con 139 profes en CCO, grabaciones W1-W3 y registro W4. Falta adjuntar «Regalo Webinar.pdf» y enviar.",
-          "hito": "h-web-3"
+          "hito": "h-web-3",
+          "url": ""
         },
         {
           "id": "t-mx4yoccgdxc7",
@@ -3167,7 +3168,8 @@
           "estado": "hecha",
           "fecha": "",
           "notas": "30/11 rellenada del W4 al W18, menos el W17 (sin ponente todavía).",
-          "hito": ""
+          "hito": "",
+          "url": ""
         },
         {
           "id": "t-mx4yodjq4ym5",
@@ -3177,7 +3179,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "30/11 revisado el Excel: del W8 al W18 no hay enlace de registro en la col. T.",
-          "hito": ""
+          "hito": "",
+          "url": ""
         },
         {
           "id": "t-mx4yoeqwuuwq",
@@ -3187,7 +3190,8 @@
           "estado": "en curso",
           "fecha": "",
           "notas": "30/11 borradores en Gmail sin enviar: Roberto (8 abril), Fran (4 mayo) y Esther Miguélez (solo recordatorio de datos).",
-          "hito": ""
+          "hito": "",
+          "url": ""
         }
       ]
     },
@@ -5145,6 +5149,18 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-01T17:20:36.011Z",
+      "autor": "Esther",
+      "cambios": [
+        "Webinars para la comunidad docente: \"Preparar las creatividades.\" pendiente → en curso",
+        "Webinars para la comunidad docente: \"Preparar las creatividades.\" owner sin asignar → Esther",
+        "Webinars para la comunidad docente: \"Preparar las creatividades.\" notas editadas",
+        "Webinars para la comunidad docente: \"Preparar las creatividades.\" pendiente → en curso",
+        "Webinars para la comunidad docente: \"Preparar las creatividades.\" owner sin asignar → Esther",
+        "Webinars para la comunidad docente: \"Preparar las creatividades.\" notas editadas"
+      ]
+    },
     {
       "fecha": "2026-12-01T17:19:03.143Z",
       "autor": "Esther",
@@ -7129,6 +7145,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-01T17:19:03.143Z",
+  "actualizado": "2026-12-01T17:20:36.011Z",
   "actualizadoPor": "Esther"
 }
