@@ -4564,10 +4564,11 @@
           "titulo": "Reunión con Macarena (Techmakers) para repasar el taller",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "2026-12-01",
-          "notas": "01/12 propuesta reunión por Teams hoy (14:00 o desde las 16:00) y enviado enlace de Teams a las 11:53.",
-          "hito": "h-mwkgq6503g1w"
+          "notas": "01/12 reunión por Teams con Macarena (Techmakers) para repasar el taller YASIRA del 15/12.",
+          "hito": "h-mwkgq6503g1w",
+          "url": ""
         }
       ]
     },
@@ -4804,6 +4805,14 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-01T11:32:47.468Z",
+      "autor": "Esther",
+      "cambios": [
+        "Pilotos Yasira - Minecraft: \"Reunión con Macarena (Techmakers) para repasar el taller\" en curso → hecha",
+        "Pilotos Yasira - Minecraft: \"Reunión con Macarena (Techmakers) para repasar el taller\" notas editadas"
+      ]
+    },
     {
       "fecha": "2026-12-01T11:03:39.909Z",
       "autor": "Esther",
@@ -6679,6 +6688,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-01T11:03:39.909Z",
+  "actualizado": "2026-12-01T11:32:47.468Z",
   "actualizadoPor": "Esther"
 }
