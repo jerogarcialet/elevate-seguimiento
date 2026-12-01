@@ -2937,7 +2937,8 @@
           "estado": "pendiente",
           "fecha": "2026-12-01",
           "notas": "Por confirmar: mañana 01/12 si encaja.",
-          "hito": "h-mwjb7unrg2rr"
+          "hito": "h-mwjb7unrg2rr",
+          "url": ""
         }
       ]
     },
@@ -4678,7 +4679,7 @@
           "owner": "Esther",
           "prioridad": "alta",
           "estado": "pendiente",
-          "fecha": "",
+          "fecha": "2026-12-01",
           "notas": "",
           "hito": "",
           "url": ""
@@ -4783,6 +4784,13 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-01T08:58:39.372Z",
+      "autor": "Esther",
+      "cambios": [
+        "Articulate M365: \"Actualizar los vídeos de Articulate\" fecha sin fecha → mar, 1 dic"
+      ]
+    },
     {
       "fecha": "2026-11-30T16:57:39.280Z",
       "autor": "Esther",
@@ -6633,6 +6641,6 @@
       ]
     }
   ],
-  "actualizado": "2026-11-30T16:57:39.280Z",
+  "actualizado": "2026-12-01T08:58:39.372Z",
   "actualizadoPor": "Esther"
 }
