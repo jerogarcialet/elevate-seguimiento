@@ -3148,6 +3148,46 @@
           "notas": "",
           "hito": "h-mwwcabb682ns",
           "url": ""
+        },
+        {
+          "id": "t-mx4yob4vcvc1",
+          "titulo": "Enviar correo de agradecimiento a los asistentes con el dossier de regalo",
+          "owner": "Esther",
+          "prioridad": "alta",
+          "estado": "en curso",
+          "fecha": "",
+          "notas": "30/11 borrador en Gmail («¡Gracias por venir al webinar! Te dejamos un regalo 🎁») con 139 profes en CCO, grabaciones W1-W3 y registro W4. Falta adjuntar «Regalo Webinar.pdf» y enviar.",
+          "hito": "h-web-3"
+        },
+        {
+          "id": "t-mx4yoccgdxc7",
+          "titulo": "Rellenar la descripción de registro (col. AA) en el Excel",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "hecha",
+          "fecha": "",
+          "notas": "30/11 rellenada del W4 al W18, menos el W17 (sin ponente todavía).",
+          "hito": ""
+        },
+        {
+          "id": "t-mx4yodjq4ym5",
+          "titulo": "Crear los registros de Teams del W8 al W18",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "30/11 revisado el Excel: del W8 al W18 no hay enlace de registro en la col. T.",
+          "hito": ""
+        },
+        {
+          "id": "t-mx4yoeqwuuwq",
+          "titulo": "Recordatorio de foto y datos a Roberto, Fran y Esther Miguélez",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "en curso",
+          "fecha": "",
+          "notas": "30/11 borradores en Gmail sin enviar: Roberto (8 abril), Fran (4 mayo) y Esther Miguélez (solo recordatorio de datos).",
+          "hito": ""
         }
       ]
     },
@@ -5105,6 +5145,16 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-01T17:19:03.143Z",
+      "autor": "Esther",
+      "cambios": [
+        "Webinars para la comunidad docente: nueva tarea \"Enviar correo de agradecimiento a los asistentes con el dossier de regalo\"",
+        "Webinars para la comunidad docente: nueva tarea \"Rellenar la descripción de registro (col. AA) en el Excel\"",
+        "Webinars para la comunidad docente: nueva tarea \"Crear los registros de Teams del W8 al W18\"",
+        "Webinars para la comunidad docente: nueva tarea \"Recordatorio de foto y datos a Roberto, Fran y Esther Miguélez\""
+      ]
+    },
     {
       "fecha": "2026-12-01T17:18:28.629Z",
       "autor": "Esther",
@@ -7079,6 +7129,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-01T17:18:28.629Z",
+  "actualizado": "2026-12-01T17:19:03.143Z",
   "actualizadoPor": "Esther"
 }
