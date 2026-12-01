@@ -3726,6 +3726,12 @@
           "titulo": "Santader Open Academy",
           "fecha": "2026-12-31",
           "hecho": false
+        },
+        {
+          "id": "h-mx4vxwk4utjr",
+          "titulo": "Maristas general",
+          "fecha": "2026-12-31",
+          "hecho": false
         }
       ],
       "tareas": [
@@ -3737,17 +3743,19 @@
           "estado": "hecha",
           "fecha": "2026-12-01",
           "notas": "",
-          "hito": "h-mx4vvp5623zk"
+          "hito": "h-mx4vvp5623zk",
+          "url": ""
         },
         {
           "id": "t-mx4vw51x4r7f",
           "titulo": "Preparar propuesta aterrizada de itinerarios + masterclasses",
           "owner": "Jero y Esther",
-          "prioridad": "media",
+          "prioridad": "alta",
           "estado": "pendiente",
           "fecha": "2026-12-04",
           "notas": "Tienen que contestar para ver si quieren uno de 2h solo de IA + ver la parte de las traducciones, qué haríamos de nuestro lado.",
-          "hito": "h-mx4vvp5623zk"
+          "hito": "h-mx4vvp5623zk",
+          "url": ""
         },
         {
           "id": "t-mx4vx0de8all",
@@ -3757,7 +3765,18 @@
           "estado": "pendiente",
           "fecha": "2026-12-04",
           "notas": "",
-          "hito": "h-mx4vvp5623zk"
+          "hito": "h-mx4vvp5623zk",
+          "url": ""
+        },
+        {
+          "id": "t-mx4vy8tfr4d7",
+          "titulo": "Andrea, escribir a Isaac Pinto propuesta",
+          "owner": "Andrea",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "2026-12-01",
+          "notas": "",
+          "hito": "h-mx4vxwk4utjr"
         }
       ]
     },
@@ -5074,6 +5093,15 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-01T16:03:14.230Z",
+      "autor": "Andrea",
+      "cambios": [
+        "Formaciones MOOC Microsoft 365 para instituciones privadas: nuevo hito \"Maristas general\" (jue, 31 dic)",
+        "Formaciones MOOC Microsoft 365 para instituciones privadas: \"Preparar propuesta aterrizada de itinerarios + masterclasses\" prioridad media → alta",
+        "Formaciones MOOC Microsoft 365 para instituciones privadas: nueva tarea \"Andrea, escribir a Isaac Pinto propuesta\""
+      ]
+    },
     {
       "fecha": "2026-12-01T16:01:56.469Z",
       "autor": "Andrea",
@@ -7017,6 +7045,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-01T16:01:56.469Z",
+  "actualizado": "2026-12-01T16:03:14.230Z",
   "actualizadoPor": "Andrea"
 }
