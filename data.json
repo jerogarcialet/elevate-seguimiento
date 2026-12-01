@@ -3776,7 +3776,8 @@
           "estado": "pendiente",
           "fecha": "2026-12-01",
           "notas": "",
-          "hito": "h-mx4vxwk4utjr"
+          "hito": "h-mx4vxwk4utjr",
+          "url": ""
         }
       ]
     },
@@ -5058,6 +5059,16 @@
           "notas": "01/12 David García Pacheco (Dirección Provincial de Educación de Salamanca, JCyL) nos invita a dar un taller (220 asistentes, salón de actos ESAUM). Respondido: encantados, que nos concreten qué taller quieren. Reenviado a Jero y Andrea.",
           "hito": "",
           "url": ""
+        },
+        {
+          "id": "t-mx4yjdg98ka5",
+          "titulo": "Propuesta Santander Open Academy · itinerarios Microsoft para docentes (2 h) + talleres",
+          "owner": "Esther",
+          "prioridad": "alta",
+          "estado": "en curso",
+          "fecha": "",
+          "notas": "1/12 reunión con Amalia y Cristina (Santander Open Academy). Redactando el documento: itinerario asíncrono de 2 h (Forms, Teams + Aceleradores, Outlook/OneDrive/Office, Accesibilidad) y 8 talleres con ejemplos de aula (Forms, Teams, colaborativo, accesibilidad, gamificación, STEAM, pensamiento computacional, ABP). Pendiente: ponentes, preguntar a Andrea por itinerario de Copilot, traducción al inglés. Documento: https://claude.ai/artifact/4dZqxLycvPaghxXTJHVFGc",
+          "hito": ""
         }
       ]
     },
@@ -5093,6 +5104,13 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-01T17:15:16.623Z",
+      "autor": "Esther",
+      "cambios": [
+        "Otros - IMPORTANTE: nueva tarea \"Propuesta Santander Open Academy · itinerarios Microsoft para docentes (2 h) + talleres\""
+      ]
+    },
     {
       "fecha": "2026-12-01T16:03:14.230Z",
       "autor": "Andrea",
@@ -7045,6 +7063,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-01T16:03:14.230Z",
-  "actualizadoPor": "Andrea"
+  "actualizado": "2026-12-01T17:15:16.623Z",
+  "actualizadoPor": "Esther"
 }
