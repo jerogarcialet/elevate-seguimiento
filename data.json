@@ -5068,7 +5068,8 @@
           "estado": "en curso",
           "fecha": "",
           "notas": "1/12 reunión con Amalia y Cristina (Santander Open Academy). Redactando el documento: itinerario asíncrono de 2 h (Forms, Teams + Aceleradores, Outlook/OneDrive/Office, Accesibilidad) y 8 talleres con ejemplos de aula (Forms, Teams, colaborativo, accesibilidad, gamificación, STEAM, pensamiento computacional, ABP). Pendiente: ponentes, preguntar a Andrea por itinerario de Copilot, traducción al inglés. Documento: https://claude.ai/artifact/4dZqxLycvPaghxXTJHVFGc",
-          "hito": ""
+          "hito": "",
+          "url": "https://l3tcraftedu.sharepoint.com/sites/E-LearningLetcraft/_layouts/15/doc.aspx?sourcedoc={5629f738-e0c3-44ba-a858-51f566e73165}&action=edit"
         }
       ]
     },
@@ -5104,6 +5105,13 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-01T17:18:10.726Z",
+      "autor": "Esther",
+      "cambios": [
+        "Otros - IMPORTANTE: \"Propuesta Santander Open Academy · itinerarios Microsoft para docentes (2 h) + talleres\" enlace añadido"
+      ]
+    },
     {
       "fecha": "2026-12-01T17:15:16.623Z",
       "autor": "Esther",
@@ -7063,6 +7071,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-01T17:15:16.623Z",
+  "actualizado": "2026-12-01T17:18:10.726Z",
   "actualizadoPor": "Esther"
 }
