@@ -5286,6 +5286,16 @@
           "notas": "02/12 apuntado para hacer.",
           "hito": "",
           "url": "https://learn.microsoft.com/en-us/credentials/certifications/ai-transformation-leader/?practice-assessment-type=certification"
+        },
+        {
+          "id": "t-mx6feysl3i3c",
+          "titulo": "Compartir lo de la tabla periódica con el enlace y una foto del webinar de Ovi",
+          "owner": "Esther",
+          "prioridad": "alta",
+          "estado": "pendiente",
+          "fecha": "2026-12-03",
+          "notas": "02/12 apuntado. Webinar de Ovi = W2 (9 nov, Encuentro con MEEs). Falta añadir el enlace de la tabla periódica.",
+          "hito": ""
         }
       ]
     },
@@ -5321,6 +5331,13 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-02T17:55:18.005Z",
+      "autor": "Esther",
+      "cambios": [
+        "Otros - IMPORTANTE: nueva tarea \"Compartir lo de la tabla periódica con el enlace y una foto del webinar de Ovi\""
+      ]
+    },
     {
       "fecha": "2026-12-02T17:53:52.844Z",
       "autor": "Esther",
@@ -7440,6 +7457,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-02T17:53:52.844Z",
+  "actualizado": "2026-12-02T17:55:18.005Z",
   "actualizadoPor": "Esther"
 }
