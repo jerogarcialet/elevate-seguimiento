@@ -3419,9 +3419,9 @@
         },
         {
           "id": "h-mx1s2zozn3wt",
-          "titulo": "Castilla la Mancha",
+          "titulo": "Castilla la Mancha (DESCARTADA)",
           "fecha": "",
-          "hecho": false
+          "hecho": true
         }
       ],
       "tareas": [
@@ -3771,11 +3771,21 @@
           "titulo": "Seguimiento respuesta Diego y César Castilla y la Mancha",
           "owner": "Andrea",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "2026-12-08",
           "notas": "",
           "hito": "h-mx1s2zozn3wt",
           "url": ""
+        },
+        {
+          "id": "t-mx6454w51bl0",
+          "titulo": "Descartada, ya están haciendo cosas ",
+          "owner": "",
+          "prioridad": "media",
+          "estado": "hecha",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-mx1s2zozn3wt"
         }
       ]
     },
@@ -5057,7 +5067,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "Comprobar antes que pone «Copilot Chat (Básico)». Borrar el agente de prueba al terminar.",
-          "hito": ""
+          "hito": "",
+          "url": ""
         },
         {
           "id": "t-mx61yhnj3ryx",
@@ -5067,7 +5078,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "Filmora. Guion en la guía de Jero.",
-          "hito": ""
+          "hito": "",
+          "url": ""
         },
         {
           "id": "t-mx61yios7sgw",
@@ -5077,7 +5089,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "V4: 03:10–final. V5: 00:00–01:45 aprox. Filmora, exportar MP4 1080p.",
-          "hito": ""
+          "hito": "",
+          "url": ""
         },
         {
           "id": "t-mx61yjnkm5p4",
@@ -5087,7 +5100,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "El enlace no cambia y se actualiza solo en los cursos.",
-          "hito": ""
+          "hito": "",
+          "url": ""
         },
         {
           "id": "t-mx61ykn942aa",
@@ -5097,7 +5111,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "Lápiz → Replace → Upload image, con «Preserve file quality».",
-          "hito": ""
+          "hito": "",
+          "url": ""
         },
         {
           "id": "t-mx61ylosgno1",
@@ -5107,7 +5122,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "Cursos 99, 100, 106 y 98/136.",
-          "hito": ""
+          "hito": "",
+          "url": ""
         },
         {
           "id": "t-mx61ymmnkccb",
@@ -5117,7 +5133,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "Usar las capturas de los pasos 2, 4 y 7. Revisar que los cursores siguen en su sitio.",
-          "hito": ""
+          "hito": "",
+          "url": ""
         },
         {
           "id": "t-mx61ynmsk176",
@@ -5127,7 +5144,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": ""
+          "hito": "",
+          "url": ""
         }
       ]
     },
@@ -5251,6 +5269,16 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-02T12:41:08.292Z",
+      "autor": "Andrea",
+      "cambios": [
+        "Formaciones MOOC Microsoft 365 para consejerías: hito \"Castilla la Mancha\" renombrado a \"Castilla la Mancha (DESCARTADA)\"",
+        "Formaciones MOOC Microsoft 365 para consejerías: hito \"Castilla la Mancha (DESCARTADA)\" cumplido ✓",
+        "Formaciones MOOC Microsoft 365 para consejerías: \"Seguimiento respuesta Diego y César Castilla y la Mancha\" pendiente → hecha",
+        "Formaciones MOOC Microsoft 365 para consejerías: nueva tarea \"Descartada, ya están haciendo cosas \""
+      ]
+    },
     {
       "fecha": "2026-12-02T11:38:47.635Z",
       "autor": "Esther",
@@ -7317,6 +7345,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-02T11:38:47.635Z",
-  "actualizadoPor": "Esther"
+  "actualizado": "2026-12-02T12:41:08.292Z",
+  "actualizadoPor": "Andrea"
 }
