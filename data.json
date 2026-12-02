@@ -5294,8 +5294,9 @@
           "prioridad": "alta",
           "estado": "pendiente",
           "fecha": "2026-12-03",
-          "notas": "02/12 apuntado. Webinar de Ovi = W2 (9 nov, Encuentro con MEEs). Falta añadir el enlace de la tabla periódica.",
-          "hito": ""
+          "notas": "02/12 apuntado. Webinar de Ovi = W2 (9 nov, Encuentro con MEEs). Enlace de la tabla periódica: https://solageo.github.io/periodictable_agent/",
+          "hito": "",
+          "url": "https://solageo.github.io/periodictable_agent/"
         }
       ]
     },
@@ -5331,6 +5332,14 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-02T18:04:09.921Z",
+      "autor": "Esther",
+      "cambios": [
+        "Otros - IMPORTANTE: \"Compartir lo de la tabla periódica con el enlace y una foto del webinar de Ovi\" notas editadas",
+        "Otros - IMPORTANTE: \"Compartir lo de la tabla periódica con el enlace y una foto del webinar de Ovi\" enlace añadido"
+      ]
+    },
     {
       "fecha": "2026-12-02T17:55:18.005Z",
       "autor": "Esther",
@@ -7457,6 +7466,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-02T17:55:18.005Z",
+  "actualizado": "2026-12-02T18:04:09.921Z",
   "actualizadoPor": "Esther"
 }
