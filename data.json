@@ -4587,11 +4587,11 @@
         {
           "id": "t-mwkk58b1xk9o",
           "titulo": "Enviar guías del profesorado y acceso minecraft",
-          "owner": "",
+          "owner": "Esther",
           "prioridad": "media",
-          "estado": "pendiente",
-          "fecha": "",
-          "notas": "30/11 reactivada: Elisenda (dir. ESO) quiere participar, solo ESO",
+          "estado": "hecha",
+          "fecha": "2026-12-01",
+          "notas": "01/12 enviados el mundo YASIRA, las guías del profesorado y 2 licencias de prueba.",
           "hito": "h-mwkk2zmu4nqs",
           "url": ""
         },
@@ -4935,6 +4935,16 @@
           "notas": "01/12 reunión por Teams con Macarena (Techmakers) para repasar el taller YASIRA del 15/12.",
           "hito": "h-mwkgq6503g1w",
           "url": ""
+        },
+        {
+          "id": "t-mx6f4b64vjy1",
+          "titulo": "Llamada de Elisenda (Sant Andreu) para resolver dudas",
+          "owner": "Esther",
+          "prioridad": "alta",
+          "estado": "pendiente",
+          "fecha": "2026-12-14",
+          "notas": "02/12 Elisenda escribe: estudian el material enviado y llaman el lunes 14/12 para dejarlo todo controlado antes de vacaciones. Esther responde que espera la llamada.",
+          "hito": "h-mwkk2zmu4nqs"
         }
       ]
     },
@@ -5299,6 +5309,17 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-02T17:47:04.426Z",
+      "autor": "Esther",
+      "cambios": [
+        "Pilotos Yasira - Minecraft: \"Enviar guías del profesorado y acceso minecraft\" pendiente → hecha",
+        "Pilotos Yasira - Minecraft: \"Enviar guías del profesorado y acceso minecraft\" owner sin asignar → Esther",
+        "Pilotos Yasira - Minecraft: \"Enviar guías del profesorado y acceso minecraft\" fecha sin fecha → mar, 1 dic",
+        "Pilotos Yasira - Minecraft: \"Enviar guías del profesorado y acceso minecraft\" notas editadas",
+        "Pilotos Yasira - Minecraft: nueva tarea \"Llamada de Elisenda (Sant Andreu) para resolver dudas\""
+      ]
+    },
     {
       "fecha": "2026-12-02T16:49:10.057Z",
       "autor": "Andrea",
@@ -7400,6 +7421,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-02T16:49:10.057Z",
-  "actualizadoPor": "Andrea"
+  "actualizado": "2026-12-02T17:47:04.426Z",
+  "actualizadoPor": "Esther"
 }
