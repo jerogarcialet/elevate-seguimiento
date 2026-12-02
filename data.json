@@ -4031,7 +4031,7 @@
         {
           "id": "h-mwkgbm3yw7k3",
           "titulo": "Colegio Jesús-María  -  BURGOS (T. posible Aranzazu)",
-          "fecha": "2026-11-27",
+          "fecha": "2026-12-11",
           "hecho": false
         },
         {
@@ -4193,9 +4193,9 @@
           "titulo": "Concretar día del taller Minecraft",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "2026-12-11",
-          "notas": "30/11 escrito a Guiomar (CC Andrea, Jesús Garoz y Ricardo Quintanilla, responsables del taller): jueves o viernes por la mañana, todo en una mañana (4 grupos de 5.º y 6.º, 1 h cada uno), que nos digan la franja de inicio. Opciones: vie 11 o vie 18/12 01/12 enviado correo a Guiomar pidiendo confirmar el vie 11/12 por la mañana (Arancha prefiere el 11).",
+          "notas": "30/11 escrito a Guiomar (CC Andrea, Jesús Garoz y Ricardo Quintanilla, responsables del taller): jueves o viernes por la mañana, todo en una mañana (4 grupos de 5.º y 6.º, 1 h cada uno), que nos digan la franja de inicio. Opciones: vie 11 o vie 18/12 01/12 enviado correo a Guiomar pidiendo confirmar el vie 11/12 por la mañana (Arancha prefiere el 11). 02/12 Guiomar CONFIRMA el viernes 11/12.",
           "hito": "h-mwkgbm3yw7k3",
           "url": ""
         },
@@ -4842,9 +4842,9 @@
           "titulo": "Confirmar con el cole Minecraft instalado en los Chromebooks y licencias",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "pendiente",
-          "fecha": "",
-          "notas": "Preguntado a Guiomar 30/11. Ofrecida ayuda (llamada o Teams) para instalarlo",
+          "estado": "en curso",
+          "fecha": "2026-12-11",
+          "notas": "Preguntado a Guiomar 30/11. Ofrecida ayuda (llamada o Teams) para instalarlo. 02/12 Guiomar: lo están instalando en 23 ordenadores (no Chromebooks) para tenerlo antes del 11. 02/12 enviado al cole el mundo, las guías y la página de recursos; ofrecida reunión para instalar y licencias si les faltan.",
           "hito": "h-mwkgbm3yw7k3",
           "url": ""
         },
@@ -5149,6 +5149,18 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-02T09:27:21.591Z",
+      "autor": "Esther",
+      "cambios": [
+        "Pilotos Yasira - Minecraft: fecha del hito \"Colegio Jesús-María  -  BURGOS (T. posible Aranzazu)\" vie, 27 nov → vie, 11 dic",
+        "Pilotos Yasira - Minecraft: \"Concretar día del taller Minecraft\" en curso → hecha",
+        "Pilotos Yasira - Minecraft: \"Concretar día del taller Minecraft\" notas editadas",
+        "Pilotos Yasira - Minecraft: \"Confirmar con el cole Minecraft instalado en los Chromebooks y licencias\" pendiente → en curso",
+        "Pilotos Yasira - Minecraft: \"Confirmar con el cole Minecraft instalado en los Chromebooks y licencias\" fecha sin fecha → vie, 11 dic",
+        "Pilotos Yasira - Minecraft: \"Confirmar con el cole Minecraft instalado en los Chromebooks y licencias\" notas editadas"
+      ]
+    },
     {
       "fecha": "2026-12-01T17:20:36.011Z",
       "autor": "Esther",
@@ -7145,6 +7157,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-01T17:20:36.011Z",
+  "actualizado": "2026-12-02T09:27:21.591Z",
   "actualizadoPor": "Esther"
 }
