@@ -3201,7 +3201,8 @@
           "estado": "pendiente",
           "fecha": "2026-12-03",
           "notas": "Al acabar el webinar. MUY IMPORTANTE: añadir que la convocatoria se acaba el 11 de diciembre. Recordatorio en Calendar jue 3/12 19:00.",
-          "hito": "h-mwjb7unrg2rr"
+          "hito": "h-mwjb7unrg2rr",
+          "url": ""
         }
       ]
     },
@@ -3367,7 +3368,8 @@
           "estado": "pendiente",
           "fecha": "2026-12-09",
           "notas": "Recordatorio en Calendar mié 9/12 10:00.",
-          "hito": "h-mwjbe12dp0b5"
+          "hito": "h-mwjbe12dp0b5",
+          "url": ""
         }
       ]
     },
@@ -4864,7 +4866,7 @@
           "prioridad": "media",
           "estado": "en curso",
           "fecha": "2026-12-11",
-          "notas": "Preguntado a Guiomar 30/11. Ofrecida ayuda (llamada o Teams) para instalarlo. 02/12 Guiomar: lo están instalando en 23 ordenadores (no Chromebooks) para tenerlo antes del 11. 02/12 enviado al cole el mundo, las guías y la página de recursos; ofrecida reunión para instalar y licencias si les faltan.",
+          "notas": "Preguntado a Guiomar 30/11. Ofrecida ayuda (llamada o Teams) para instalarlo. 02/12 Guiomar: lo están instalando en 23 ordenadores (no Chromebooks) para tenerlo antes del 11. 02/12 enviado al cole el mundo, las guías y la página de recursos; ofrecida reunión para instalar y licencias si les faltan. 02/12 enviadas a Guiomar 3 licencias (yasirademo33, 34 y 35); le pedimos que confirme que han instalado el mundo y lo han abierto para comprobar que funciona con su versión.",
           "hito": "h-mwkgbm3yw7k3",
           "url": ""
         },
@@ -5169,6 +5171,13 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-02T11:16:45.878Z",
+      "autor": "Esther",
+      "cambios": [
+        "Pilotos Yasira - Minecraft: \"Confirmar con el cole Minecraft instalado en los Chromebooks y licencias\" notas editadas"
+      ]
+    },
     {
       "fecha": "2026-12-02T10:53:44.577Z",
       "autor": "Esther",
@@ -7204,6 +7213,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-02T10:53:44.577Z",
+  "actualizado": "2026-12-02T11:16:45.878Z",
   "actualizadoPor": "Esther"
 }
