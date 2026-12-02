@@ -4204,9 +4204,9 @@
           "titulo": "Asignar tallerista",
           "owner": "Esther",
           "prioridad": "alta",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "",
-          "notas": "30/11 propuesto a Aranzazu vie 11 o vie 18/12 por la mañana (Colegio Jesús-María, C/ Doctor Fleming 1). Pedido presupuesto y que confirme experiencia con Minecraft Education 30/11 Arancha prefiere el vie 11/12 y pide orientación de precio. 01/12 borrador de respuesta: 80 €/h + 0,26 €/km (unos 320 € por 4 talleres), sin enviar.",
+          "notas": "30/11 propuesto a Aranzazu vie 11 o vie 18/12 por la mañana (Colegio Jesús-María, C/ Doctor Fleming 1). Pedido presupuesto y que confirme experiencia con Minecraft Education 30/11 Arancha prefiere el vie 11/12 y pide orientación de precio. 02/12 ENVIADO a Arancha: confirmado vie 11/12 por la mañana; tarifa 80 €/h + 0,26 €/km (unos 320 € por 4 talleres). Pendiente pasarle el horario exacto.",
           "hito": "h-mwkgbm3yw7k3",
           "url": ""
         },
@@ -4853,9 +4853,9 @@
           "titulo": "Recibir presupuesto de Aranzazu",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "",
-          "notas": "Pedido 30/11",
+          "notas": "Pedido 30/11. Arancha no sabía qué cobrar; 02/12 le pasamos la tarifa: 80 €/h + 0,26 €/km.",
           "hito": "h-mwkgbm3yw7k3",
           "url": ""
         },
@@ -5149,6 +5149,16 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-02T09:29:21.332Z",
+      "autor": "Esther",
+      "cambios": [
+        "Pilotos Yasira - Minecraft: \"Asignar tallerista\" en curso → hecha",
+        "Pilotos Yasira - Minecraft: \"Asignar tallerista\" notas editadas",
+        "Pilotos Yasira - Minecraft: \"Recibir presupuesto de Aranzazu\" pendiente → hecha",
+        "Pilotos Yasira - Minecraft: \"Recibir presupuesto de Aranzazu\" notas editadas"
+      ]
+    },
     {
       "fecha": "2026-12-02T09:27:21.591Z",
       "autor": "Esther",
@@ -7157,6 +7167,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-02T09:27:21.591Z",
+  "actualizado": "2026-12-02T09:29:21.332Z",
   "actualizadoPor": "Esther"
 }
