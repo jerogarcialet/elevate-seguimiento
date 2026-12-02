@@ -4944,7 +4944,8 @@
           "estado": "pendiente",
           "fecha": "2026-12-14",
           "notas": "02/12 Elisenda escribe: estudian el material enviado y llaman el lunes 14/12 para dejarlo todo controlado antes de vacaciones. Esther responde que espera la llamada.",
-          "hito": "h-mwkk2zmu4nqs"
+          "hito": "h-mwkk2zmu4nqs",
+          "url": ""
         }
       ]
     },
@@ -5274,6 +5275,17 @@
           "notas": "",
           "hito": "h-mx69moyk7unj",
           "url": "https://l3tcraftedu.sharepoint.com/:w:/s/E-LearningLetcraft/IQCZcxWzMLWEQ62fezR6FR31ATo_yjIuEjFemaKV_dzV39I?e=kxbzzd"
+        },
+        {
+          "id": "t-mx6fd56hw87y",
+          "titulo": "Hacer el curso/certificación AI Transformation Leader (Microsoft Learn)",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "02/12 apuntado para hacer.",
+          "hito": "",
+          "url": "https://learn.microsoft.com/en-us/credentials/certifications/ai-transformation-leader/?practice-assessment-type=certification"
         }
       ]
     },
@@ -5309,6 +5321,13 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-02T17:53:52.844Z",
+      "autor": "Esther",
+      "cambios": [
+        "Otros - IMPORTANTE: nueva tarea \"Hacer el curso/certificación AI Transformation Leader (Microsoft Learn)\""
+      ]
+    },
     {
       "fecha": "2026-12-02T17:47:04.426Z",
       "autor": "Esther",
@@ -7421,6 +7440,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-02T17:47:04.426Z",
+  "actualizado": "2026-12-02T17:53:52.844Z",
   "actualizadoPor": "Esther"
 }
