@@ -3370,16 +3370,6 @@
           "notas": "Recordatorio en Calendar mié 9/12 10:00.",
           "hito": "h-mwjbe12dp0b5",
           "url": ""
-        },
-        {
-          "id": "t-mx61wh36p94x",
-          "titulo": "",
-          "owner": "",
-          "prioridad": "media",
-          "estado": "pendiente",
-          "fecha": "",
-          "notas": "",
-          "hito": ""
         }
       ]
     },
@@ -5058,6 +5048,86 @@
           "notas": "Guía de Jero (26/11): «Guía para Esther regrabar vídeos y capturas de Copilot con Profe2». Grabar siempre con Profe2 (licencia A1), nunca con la cuenta de Jero. Subtareas 1–8 en este bloque.",
           "hito": "",
           "url": ""
+        },
+        {
+          "id": "t-mx61y703q7jc",
+          "titulo": "1. Hacer las 7 capturas de «¿Cómo crear un agente?» con Profe2 (que se lea «Agent Builder»)",
+          "owner": "Esther",
+          "prioridad": "alta",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "Comprobar antes que pone «Copilot Chat (Básico)». Borrar el agente de prueba al terminar.",
+          "hito": ""
+        },
+        {
+          "id": "t-mx61yhnj3ryx",
+          "titulo": "2. Vídeo V2_M2: difuminar «Copilot Studio» (01:25–02:10) o regrabar con Profe2",
+          "owner": "Esther",
+          "prioridad": "alta",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "Filmora. Guion en la guía de Jero.",
+          "hito": ""
+        },
+        {
+          "id": "t-mx61yios7sgw",
+          "titulo": "3. Vídeos V4_M2 y V5_M2: difuminar la barra lateral («Analista» e «Investigador»)",
+          "owner": "Esther",
+          "prioridad": "alta",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "V4: 03:10–final. V5: 00:00–01:45 aprox. Filmora, exportar MP4 1080p.",
+          "hito": ""
+        },
+        {
+          "id": "t-mx61yjnkm5p4",
+          "titulo": "4. Reemplazar los 3 vídeos en Vimeo («Reemplazar vídeo», no subir nuevo)",
+          "owner": "Esther",
+          "prioridad": "alta",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "El enlace no cambia y se actualiza solo en los cursos.",
+          "hito": ""
+        },
+        {
+          "id": "t-mx61ykn942aa",
+          "titulo": "5. Cambiar las 7 capturas en los Rise 99, 100, 106 (bloque 10) y 98/136 (lección 3.1, bloque 14)",
+          "owner": "Esther",
+          "prioridad": "alta",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "Lápiz → Replace → Upload image, con «Preserve file quality».",
+          "hito": ""
+        },
+        {
+          "id": "t-mx61ylosgno1",
+          "titulo": "6. Comprobar vídeos nuevos y publicar cada Rise (Publish → View updates → Update now)",
+          "owner": "Esther",
+          "prioridad": "alta",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "Cursos 99, 100, 106 y 98/136.",
+          "hito": ""
+        },
+        {
+          "id": "t-mx61ymmnkccb",
+          "titulo": "7. Genially «Agentes con Copilot»: cambiar las 3 pantallas con «Copilot Studio»",
+          "owner": "Esther",
+          "prioridad": "alta",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "Usar las capturas de los pasos 2, 4 y 7. Revisar que los cursores siguen en su sitio.",
+          "hito": ""
+        },
+        {
+          "id": "t-mx61ynmsk176",
+          "titulo": "8. Avisar a Jero para quitar la nota provisional del paso 2",
+          "owner": "Esther",
+          "prioridad": "alta",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": ""
         }
       ]
     },
@@ -5181,6 +5251,21 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-02T11:38:47.635Z",
+      "autor": "Esther",
+      "cambios": [
+        "Dinamización grupo de LinkedIn: tarea eliminada \"(sin título)\"",
+        "Articulate M365: nueva tarea \"1. Hacer las 7 capturas de «¿Cómo crear un agente?» con Profe2 (que se lea «Agent Builder»)\"",
+        "Articulate M365: nueva tarea \"2. Vídeo V2_M2: difuminar «Copilot Studio» (01:25–02:10) o regrabar con Profe2\"",
+        "Articulate M365: nueva tarea \"3. Vídeos V4_M2 y V5_M2: difuminar la barra lateral («Analista» e «Investigador»)\"",
+        "Articulate M365: nueva tarea \"4. Reemplazar los 3 vídeos en Vimeo («Reemplazar vídeo», no subir nuevo)\"",
+        "Articulate M365: nueva tarea \"5. Cambiar las 7 capturas en los Rise 99, 100, 106 (bloque 10) y 98/136 (lección 3.1, bloque 14)\"",
+        "Articulate M365: nueva tarea \"6. Comprobar vídeos nuevos y publicar cada Rise (Publish → View updates → Update now)\"",
+        "Articulate M365: nueva tarea \"7. Genially «Agentes con Copilot»: cambiar las 3 pantallas con «Copilot Studio»\"",
+        "Articulate M365: nueva tarea \"8. Avisar a Jero para quitar la nota provisional del paso 2\""
+      ]
+    },
     {
       "fecha": "2026-12-02T11:37:04.502Z",
       "autor": "Esther",
@@ -7232,6 +7317,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-02T11:37:04.502Z",
+  "actualizado": "2026-12-02T11:38:47.635Z",
   "actualizadoPor": "Esther"
 }
