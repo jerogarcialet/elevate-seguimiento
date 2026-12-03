@@ -3694,7 +3694,7 @@
           "titulo": "Esperar contacto mailing de Sara con Catedu ",
           "owner": "Andrea y Jero",
           "prioridad": "media",
-          "estado": "en curso",
+          "estado": "bloqueada",
           "fecha": "2026-12-03",
           "notas": "",
           "hito": "h-mx1rxqov1l3h",
@@ -3797,6 +3797,17 @@
           "fecha": "2026-12-09",
           "notas": "",
           "hito": "h-mwjdlk60qxpl",
+          "url": ""
+        },
+        {
+          "id": "t-mx7j56s6vcmu",
+          "titulo": "Reunión con Gobierno de Aragón",
+          "owner": "Andrea",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "2026-12-16",
+          "notas": "Ver repartir el curso en los 7 CPRs distintos, B1 CDD",
+          "hito": "h-mx1rxqov1l3h",
           "url": ""
         }
       ]
@@ -5354,6 +5365,14 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-03T17:02:07.662Z",
+      "autor": "Andrea",
+      "cambios": [
+        "Formaciones MOOC Microsoft 365 para consejerías: \"Esperar contacto mailing de Sara con Catedu \" en curso → bloqueada",
+        "Formaciones MOOC Microsoft 365 para consejerías: nueva tarea \"Reunión con Gobierno de Aragón\""
+      ]
+    },
     {
       "fecha": "2026-12-03T15:49:04.416Z",
       "autor": "Jero",
@@ -7496,6 +7515,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-03T15:49:04.416Z",
-  "actualizadoPor": "Jero"
+  "actualizado": "2026-12-03T17:02:07.662Z",
+  "actualizadoPor": "Andrea"
 }
