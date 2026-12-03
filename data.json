@@ -5328,10 +5328,40 @@
           "url": ""
         }
       ]
+    },
+    {
+      "id": "b-mx7qcilcm28o",
+      "nombre": "Universidades",
+      "descripcion": "",
+      "color": "#5C2E91",
+      "owner": "",
+      "prioridad": "media",
+      "hitos": [],
+      "tareas": [
+        {
+          "id": "t-mx7qcilcfi40",
+          "titulo": "UNIR: escribir a la persona de contacto (Elisabet Chorro)",
+          "owner": "",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "Persona de contacto en la UNIR a la que podemos escribir: Elisabet Chorro",
+          "url": "",
+          "hito": ""
+        }
+      ]
     }
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-03T15:49:04.416Z",
+      "autor": "Jero",
+      "cambios": [
+        "Nuevo bloque \"Universidades\"",
+        "Universidades: nueva tarea \"UNIR: escribir a la persona de contacto (Elisabet Chorro)\""
+      ]
+    },
     {
       "fecha": "2026-12-02T18:04:09.921Z",
       "autor": "Esther",
@@ -7466,6 +7496,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-02T18:04:09.921Z",
-  "actualizadoPor": "Esther"
+  "actualizado": "2026-12-03T15:49:04.416Z",
+  "actualizadoPor": "Jero"
 }
