@@ -525,7 +525,7 @@
           "titulo": "Enviar el kit al ponente.",
           "owner": "Andrea y Esther",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "",
           "notas": "",
           "hito": "h-mwjb7unrg2rr",
@@ -646,7 +646,7 @@
           "titulo": "Vincular Teams con YouTube.",
           "owner": "Jero y Esther",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "",
           "notas": "",
           "hito": "h-mwjcq5jsqjrw",
@@ -657,7 +657,7 @@
           "titulo": "Revisar el PPT del ponente.",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "en curso",
           "fecha": "",
           "notas": "",
           "hito": "h-mwjcq5jsqjrw",
@@ -3154,7 +3154,7 @@
           "titulo": "Enviar correo de agradecimiento a los asistentes con el dossier de regalo",
           "owner": "Esther",
           "prioridad": "alta",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "",
           "notas": "30/11 borrador en Gmail («¡Gracias por venir al webinar! Te dejamos un regalo 🎁») con 139 profes en CCO, grabaciones W1-W3 y registro W4. Falta adjuntar «Regalo Webinar.pdf» y enviar.",
           "hito": "h-web-3",
@@ -3198,7 +3198,7 @@
           "titulo": "Enviar el regalo (dossier de Yasmina) a todos los registrados + aviso: la convocatoria cierra el 11/12",
           "owner": "Esther",
           "prioridad": "alta",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "2026-12-03",
           "notas": "Al acabar el webinar. MUY IMPORTANTE: añadir que la convocatoria se acaba el 11 de diciembre. Recordatorio en Calendar jue 3/12 19:00.",
           "hito": "h-mwjb7unrg2rr",
@@ -3244,7 +3244,7 @@
           "titulo": "Anuncios de webinar día 17 de sara",
           "owner": "Esther",
           "prioridad": "alta",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "2026-12-09",
           "notas": "programar",
           "hito": "h-mwjbe12dp0b5",
@@ -4080,7 +4080,7 @@
         {
           "id": "h-mwjfn2mo71xg",
           "titulo": "Colegio SEK   - MADRID (T. Andrea..)",
-          "fecha": "2026-11-30",
+          "fecha": "",
           "hecho": false
         },
         {
@@ -5081,105 +5081,6 @@
           "notas": "",
           "hito": "h-mwt8tt8klpr6",
           "url": ""
-        },
-        {
-          "id": "t-mx3bn0odu5ei",
-          "titulo": "Actualizar los vídeos de Articulate",
-          "owner": "Esther",
-          "prioridad": "alta",
-          "estado": "en curso",
-          "fecha": "2026-12-01",
-          "notas": "Guía de Jero (26/11): «Guía para Esther regrabar vídeos y capturas de Copilot con Profe2». Grabar siempre con Profe2 (licencia A1), nunca con la cuenta de Jero. Subtareas 1–8 en este bloque.",
-          "hito": "",
-          "url": ""
-        },
-        {
-          "id": "t-mx61y703q7jc",
-          "titulo": "1. Hacer las 7 capturas de «¿Cómo crear un agente?» con Profe2 (que se lea «Agent Builder»)",
-          "owner": "Esther",
-          "prioridad": "alta",
-          "estado": "pendiente",
-          "fecha": "",
-          "notas": "Comprobar antes que pone «Copilot Chat (Básico)». Borrar el agente de prueba al terminar.",
-          "hito": "",
-          "url": ""
-        },
-        {
-          "id": "t-mx61yhnj3ryx",
-          "titulo": "2. Vídeo V2_M2: difuminar «Copilot Studio» (01:25–02:10) o regrabar con Profe2",
-          "owner": "Esther",
-          "prioridad": "alta",
-          "estado": "pendiente",
-          "fecha": "",
-          "notas": "Filmora. Guion en la guía de Jero.",
-          "hito": "",
-          "url": ""
-        },
-        {
-          "id": "t-mx61yios7sgw",
-          "titulo": "3. Vídeos V4_M2 y V5_M2: difuminar la barra lateral («Analista» e «Investigador»)",
-          "owner": "Esther",
-          "prioridad": "alta",
-          "estado": "pendiente",
-          "fecha": "",
-          "notas": "V4: 03:10–final. V5: 00:00–01:45 aprox. Filmora, exportar MP4 1080p.",
-          "hito": "",
-          "url": ""
-        },
-        {
-          "id": "t-mx61yjnkm5p4",
-          "titulo": "4. Reemplazar los 3 vídeos en Vimeo («Reemplazar vídeo», no subir nuevo)",
-          "owner": "Esther",
-          "prioridad": "alta",
-          "estado": "pendiente",
-          "fecha": "",
-          "notas": "El enlace no cambia y se actualiza solo en los cursos.",
-          "hito": "",
-          "url": ""
-        },
-        {
-          "id": "t-mx61ykn942aa",
-          "titulo": "5. Cambiar las 7 capturas en los Rise 99, 100, 106 (bloque 10) y 98/136 (lección 3.1, bloque 14)",
-          "owner": "Esther",
-          "prioridad": "alta",
-          "estado": "pendiente",
-          "fecha": "",
-          "notas": "Lápiz → Replace → Upload image, con «Preserve file quality».",
-          "hito": "",
-          "url": ""
-        },
-        {
-          "id": "t-mx61ylosgno1",
-          "titulo": "6. Comprobar vídeos nuevos y publicar cada Rise (Publish → View updates → Update now)",
-          "owner": "Esther",
-          "prioridad": "alta",
-          "estado": "pendiente",
-          "fecha": "",
-          "notas": "Cursos 99, 100, 106 y 98/136.",
-          "hito": "",
-          "url": ""
-        },
-        {
-          "id": "t-mx61ymmnkccb",
-          "titulo": "7. Genially «Agentes con Copilot»: cambiar las 3 pantallas con «Copilot Studio»",
-          "owner": "Esther",
-          "prioridad": "alta",
-          "estado": "pendiente",
-          "fecha": "",
-          "notas": "Usar las capturas de los pasos 2, 4 y 7. Revisar que los cursores siguen en su sitio.",
-          "hito": "",
-          "url": ""
-        },
-        {
-          "id": "t-mx61ynmsk176",
-          "titulo": "8. Avisar a Jero para quitar la nota provisional del paso 2",
-          "owner": "Esther",
-          "prioridad": "alta",
-          "estado": "pendiente",
-          "fecha": "",
-          "notas": "",
-          "hito": "",
-          "url": ""
         }
       ]
     },
@@ -5237,7 +5138,7 @@
           "titulo": "Mandar mail FEC para vídeo corp con IA",
           "owner": "Andrea",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "en curso",
           "fecha": "2026-11-30",
           "notas": "",
           "hito": "",
@@ -5270,7 +5171,7 @@
           "titulo": "Propuesta Santander Open Academy · itinerarios Microsoft para docentes (2 h) + talleres",
           "owner": "Esther",
           "prioridad": "alta",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "2026-12-01",
           "notas": "1/12 reunión con Amalia y Cristina (Santander Open Academy). Redactando el documento: itinerario asíncrono de 2 h (Forms, Teams + Aceleradores, Outlook/OneDrive/Office, Accesibilidad) y 8 talleres con ejemplos de aula (Forms, Teams, colaborativo, accesibilidad, gamificación, STEAM, pensamiento computacional, ABP). Pendiente: ponentes, preguntar a Andrea por itinerario de Copilot, traducción al inglés. Documento: https://claude.ai/artifact/4dZqxLycvPaghxXTJHVFGc",
           "hito": "",
@@ -5291,7 +5192,7 @@
           "id": "t-mx6fd56hw87y",
           "titulo": "Hacer el curso/certificación AI Transformation Leader (Microsoft Learn)",
           "owner": "Esther",
-          "prioridad": "media",
+          "prioridad": "baja",
           "estado": "pendiente",
           "fecha": "",
           "notas": "02/12 apuntado para hacer.",
@@ -5303,7 +5204,7 @@
           "titulo": "Compartir lo de la tabla periódica con el enlace y una foto del webinar de Ovi",
           "owner": "Esther",
           "prioridad": "alta",
-          "estado": "pendiente",
+          "estado": "en curso",
           "fecha": "2026-12-03",
           "notas": "02/12 apuntado. Webinar de Ovi = W2 (9 nov, Encuentro con MEEs). Enlace de la tabla periódica: https://solageo.github.io/periodictable_agent/",
           "hito": "",
@@ -5359,12 +5260,49 @@
           "notas": "Persona de contacto en la UNIR a la que podemos escribir: Elisabet Chorro",
           "url": "",
           "hito": ""
+        },
+        {
+          "id": "t-mxfxkwpdel0z",
+          "titulo": "UE - Reunión con Patricia",
+          "owner": "Andrea",
+          "prioridad": "alta",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "Correo que envió Esther",
+          "hito": ""
         }
       ]
     }
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-09T09:34:13.080Z",
+      "autor": "Esther",
+      "cambios": [
+        "Webinars para la comunidad docente: \"Enviar el kit al ponente.\" pendiente → hecha",
+        "Webinars para la comunidad docente: \"Vincular Teams con YouTube.\" pendiente → hecha",
+        "Webinars para la comunidad docente: \"Revisar el PPT del ponente.\" pendiente → en curso",
+        "Webinars para la comunidad docente: \"Enviar correo de agradecimiento a los asistentes con el dossier de regalo\" en curso → hecha",
+        "Webinars para la comunidad docente: \"Enviar el regalo (dossier de Yasmina) a todos los registrados + aviso: la convocatoria cierra el 11/12\" pendiente → hecha",
+        "Dinamización grupo de LinkedIn: \"Anuncios de webinar día 17 de sara\" en curso → hecha",
+        "Pilotos Yasira - Minecraft: fecha del hito \"Colegio SEK   - MADRID (T. Andrea..)\" lun, 30 nov → sin fecha",
+        "Articulate M365: tarea eliminada \"Actualizar los vídeos de Articulate\"",
+        "Articulate M365: tarea eliminada \"1. Hacer las 7 capturas de «¿Cómo crear un agente?» con Profe2 (que se lea «Agent Builder»)\"",
+        "Articulate M365: tarea eliminada \"2. Vídeo V2_M2: difuminar «Copilot Studio» (01:25–02:10) o regrabar con Profe2\"",
+        "Articulate M365: tarea eliminada \"3. Vídeos V4_M2 y V5_M2: difuminar la barra lateral («Analista» e «Investigador»)\"",
+        "Articulate M365: tarea eliminada \"4. Reemplazar los 3 vídeos en Vimeo («Reemplazar vídeo», no subir nuevo)\"",
+        "Articulate M365: tarea eliminada \"5. Cambiar las 7 capturas en los Rise 99, 100, 106 (bloque 10) y 98/136 (lección 3.1, bloque 14)\"",
+        "Articulate M365: tarea eliminada \"6. Comprobar vídeos nuevos y publicar cada Rise (Publish → View updates → Update now)\"",
+        "Articulate M365: tarea eliminada \"7. Genially «Agentes con Copilot»: cambiar las 3 pantallas con «Copilot Studio»\"",
+        "Articulate M365: tarea eliminada \"8. Avisar a Jero para quitar la nota provisional del paso 2\"",
+        "Otros - IMPORTANTE: \"Mandar mail FEC para vídeo corp con IA\" pendiente → en curso",
+        "Otros - IMPORTANTE: \"Propuesta Santander Open Academy · itinerarios Microsoft para docentes (2 h) + talleres\" en curso → hecha",
+        "Otros - IMPORTANTE: \"Hacer el curso/certificación AI Transformation Leader (Microsoft Learn)\" prioridad media → baja",
+        "Otros - IMPORTANTE: \"Compartir lo de la tabla periódica con el enlace y una foto del webinar de Ovi\" pendiente → en curso",
+        "Universidades: nueva tarea \"UE - Reunión con Patricia\""
+      ]
+    },
     {
       "fecha": "2026-12-03T17:02:07.662Z",
       "autor": "Andrea",
@@ -7515,6 +7453,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-03T17:02:07.662Z",
-  "actualizadoPor": "Andrea"
+  "actualizado": "2026-12-09T09:34:13.080Z",
+  "actualizadoPor": "Esther"
 }
