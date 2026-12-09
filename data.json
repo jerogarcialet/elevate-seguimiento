@@ -4261,7 +4261,7 @@
           "prioridad": "alta",
           "estado": "hecha",
           "fecha": "",
-          "notas": "30/11 propuesto a Aranzazu vie 11 o vie 18/12 por la mañana (Colegio Jesús-María, C/ Doctor Fleming 1). Pedido presupuesto y que confirme experiencia con Minecraft Education 30/11 Arancha prefiere el vie 11/12 y pide orientación de precio. 02/12 ENVIADO a Arancha: confirmado vie 11/12 por la mañana; tarifa 80 €/h + 0,26 €/km (unos 320 € por 4 talleres). 02/12 enviado a Arancha el mundo y las guías. Pendiente pasarle el horario exacto.",
+          "notas": "30/11 propuesto a Aranzazu vie 11 o vie 18/12 por la mañana (Colegio Jesús-María, C/ Doctor Fleming 1). Pedido presupuesto y que confirme experiencia con Minecraft Education 30/11 Arancha prefiere el vie 11/12 y pide orientación de precio. 02/12 ENVIADO a Arancha: confirmado vie 11/12 por la mañana; tarifa 80 €/h + 0,26 €/km (unos 320 € por 4 talleres). 02/12 enviado a Arancha el mundo y las guías. Pendiente pasarle el horario exacto. 09/12 enviado correo a Arancha para conectarnos antes del taller del 11.",
           "hito": "h-mwkgbm3yw7k3",
           "url": ""
         },
@@ -4899,7 +4899,7 @@
           "prioridad": "media",
           "estado": "en curso",
           "fecha": "2026-12-11",
-          "notas": "Preguntado a Guiomar 30/11. Ofrecida ayuda (llamada o Teams) para instalarlo. 02/12 Guiomar: lo están instalando en 23 ordenadores (no Chromebooks) para tenerlo antes del 11. 02/12 enviado al cole el mundo, las guías y la página de recursos; ofrecida reunión para instalar y licencias si les faltan. 02/12 enviadas a Guiomar 3 licencias (yasirademo33, 34 y 35); le pedimos que confirme que han instalado el mundo y lo han abierto para comprobar que funciona con su versión.",
+          "notas": "Preguntado a Guiomar 30/11. Ofrecida ayuda (llamada o Teams) para instalarlo. 02/12 Guiomar: lo están instalando en 23 ordenadores (no Chromebooks) para tenerlo antes del 11. 02/12 enviado al cole el mundo, las guías y la página de recursos; ofrecida reunión para instalar y licencias si les faltan. 02/12 enviadas a Guiomar 3 licencias (yasirademo33, 34 y 35); le pedimos que confirme que han instalado el mundo y lo han abierto para comprobar que funciona con su versión. 09/12 llamado al cole por la mañana sin poder hablar con ellos; correo a Guiomar pidiendo que llamen o digan a qué hora les viene mejor. 10/12 por la mañana volver a llamar.",
           "hito": "h-mwkgbm3yw7k3",
           "url": ""
         },
@@ -5081,6 +5081,17 @@
           "notas": "",
           "hito": "h-mwt8tt8klpr6",
           "url": ""
+        },
+        {
+          "id": "t-mxg7uw5ryt0q",
+          "titulo": "Repasar los contenidos del curso de Microsoft 365",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "A la espera de que Jero pase el Excel. Ver qué contenidos hay exactamente en cada módulo, qué webinars de los que hemos hecho tienen relación con algún módulo y se pueden añadir, y proponer contenidos nuevos y ejemplos prácticos. Las tarifas para los profes que aporten estos recursos están en el OneNote.",
+          "hito": "",
+          "url": ""
         }
       ]
     },
@@ -5209,6 +5220,39 @@
           "notas": "02/12 apuntado. Webinar de Ovi = W2 (9 nov, Encuentro con MEEs). Enlace de la tabla periódica: https://solageo.github.io/periodictable_agent/",
           "hito": "",
           "url": "https://solageo.github.io/periodictable_agent/"
+        },
+        {
+          "id": "t-mxg7uw5rnn0j",
+          "titulo": "Ayudar a Jero a hacer el bloque 8 del RAIS",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": "",
+          "url": ""
+        },
+        {
+          "id": "t-mxg7uw5resh6",
+          "titulo": "Actualizar lo del uso del Lesson Crafter",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": "",
+          "url": ""
+        },
+        {
+          "id": "t-mxg7uw5rx9z9",
+          "titulo": "Descargar todas las lecciones menos la 9",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": "",
+          "url": ""
         }
       ]
     },
@@ -5269,13 +5313,26 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "Correo que envió Esther",
-          "hito": ""
+          "hito": "",
+          "url": ""
         }
       ]
     }
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-09T14:21:30.491Z",
+      "autor": "Esther",
+      "cambios": [
+        "Pilotos Yasira - Minecraft: \"Asignar tallerista\" notas editadas",
+        "Pilotos Yasira - Minecraft: \"Confirmar con el cole Minecraft instalado en los Chromebooks y licencias\" notas editadas",
+        "Articulate M365: nueva tarea \"Repasar los contenidos del curso de Microsoft 365\"",
+        "Otros - IMPORTANTE: nueva tarea \"Ayudar a Jero a hacer el bloque 8 del RAIS\"",
+        "Otros - IMPORTANTE: nueva tarea \"Actualizar lo del uso del Lesson Crafter\"",
+        "Otros - IMPORTANTE: nueva tarea \"Descargar todas las lecciones menos la 9\""
+      ]
+    },
     {
       "fecha": "2026-12-09T09:34:13.080Z",
       "autor": "Esther",
@@ -7453,6 +7510,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-09T09:34:13.080Z",
+  "actualizado": "2026-12-09T14:21:30.491Z",
   "actualizadoPor": "Esther"
 }
