@@ -4966,7 +4966,8 @@
           "estado": "en curso",
           "fecha": "",
           "notas": "Mail enviado",
-          "hito": "h-mwkgbm3yw7k3"
+          "hito": "h-mwkgbm3yw7k3",
+          "url": ""
         },
         {
           "id": "t-mxniy92dxdoq",
@@ -4974,6 +4975,17 @@
           "owner": "",
           "prioridad": "media",
           "estado": "en curso",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-mwkgbm3yw7k3",
+          "url": ""
+        },
+        {
+          "id": "t-mxniyovcvg3k",
+          "titulo": "Pagar tallerista",
+          "owner": "",
+          "prioridad": "media",
+          "estado": "pendiente",
           "fecha": "",
           "notas": "",
           "hito": "h-mwkgbm3yw7k3"
@@ -5341,6 +5353,13 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-14T17:06:49.559Z",
+      "autor": "Esther",
+      "cambios": [
+        "Pilotos Yasira - Minecraft: nueva tarea \"Pagar tallerista\""
+      ]
+    },
     {
       "fecha": "2026-12-14T17:06:37.161Z",
       "autor": "Esther",
@@ -7574,6 +7593,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-14T17:06:37.161Z",
+  "actualizado": "2026-12-14T17:06:49.559Z",
   "actualizadoPor": "Esther"
 }
