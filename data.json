@@ -5173,7 +5173,7 @@
           "prioridad": "media",
           "estado": "en curso",
           "fecha": "2027-03-04",
-          "notas": "01/12 David García Pacheco (Dirección Provincial de Educación de Salamanca, JCyL) nos invita a dar un taller (220 asistentes, salón de actos ESAUM). Respondido: encantados, que nos concreten qué taller quieren. Reenviado a Jero y Andrea.",
+          "notas": "Falta concretar 100% propuesta y decidir quien va.",
           "hito": "",
           "url": ""
         },
@@ -5321,6 +5321,13 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-14T16:35:38.193Z",
+      "autor": "Esther",
+      "cambios": [
+        "Otros - IMPORTANTE: \"Jornada Provincial de Seguridad y Confianza Digital · Salamanca (4/03/2027)\" notas editadas"
+      ]
+    },
     {
       "fecha": "2026-12-14T09:59:37.833Z",
       "autor": "Esther",
@@ -7529,6 +7536,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-14T09:59:37.833Z",
+  "actualizado": "2026-12-14T16:35:38.193Z",
   "actualizadoPor": "Esther"
 }
