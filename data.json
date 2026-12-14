@@ -4325,8 +4325,8 @@
           "titulo": "Concretar día del taller Minecraft",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "hecha",
-          "fecha": "2026-11-24",
+          "estado": "pendiente",
+          "fecha": "2026-12-25",
           "notas": "Confirmado 15/12: Primaria 11-13 h y ESO 13-15 h (Paola 26/11). 4 grupos, línea 1",
           "hito": "h-mwkgq6503g1w",
           "url": ""
@@ -4743,18 +4743,18 @@
           "titulo": "Contactar con el cole. para pasarle. contacto Jose que. hará el taller del cole",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "hecha",
-          "fecha": "2026-11-25",
+          "estado": "pendiente",
+          "fecha": "2026-12-10",
           "notas": "27/11 correo a Paola: confirmada fecha y tallerista (Macarena)",
           "hito": "h-mwkgq6503g1w",
           "url": ""
         },
         {
           "id": "t-mwotkvjnk5jp",
-          "titulo": "",
-          "owner": "",
+          "titulo": "Solucionar tema chromebooks y minecraft",
+          "owner": "Esther",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "en curso",
           "fecha": "",
           "notas": "",
           "hito": "h-mwkgq6503g1w",
@@ -4809,7 +4809,7 @@
           "titulo": "Enviar al cole mundo y guías y confirmar instalación en Chromebooks",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "2026-12-10",
           "notas": "Enviado a Paola 27/11 (CC Andrea). Deben confirmar instalación antes del 10/12; ofrecida reunión de ayuda 01/12 enviado seguimiento a Paola: instalación, probar el mundo con su versión y confirmar licencias antes del 10/12.",
           "hito": "h-mwkgq6503g1w",
@@ -4988,7 +4988,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": "h-mwkgbm3yw7k3"
+          "hito": "h-mwkgbm3yw7k3",
+          "url": ""
         }
       ]
     },
@@ -5353,6 +5354,20 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-14T17:08:30.599Z",
+      "autor": "Esther",
+      "cambios": [
+        "Pilotos Yasira - Minecraft: \"Concretar día del taller Minecraft\" hecha → pendiente",
+        "Pilotos Yasira - Minecraft: \"Concretar día del taller Minecraft\" fecha mar, 24 nov → vie, 25 dic",
+        "Pilotos Yasira - Minecraft: \"Contactar con el cole. para pasarle. contacto Jose que. hará el taller del cole\" hecha → pendiente",
+        "Pilotos Yasira - Minecraft: \"Contactar con el cole. para pasarle. contacto Jose que. hará el taller del cole\" fecha mié, 25 nov → jue, 10 dic",
+        "Pilotos Yasira - Minecraft: tarea \"(sin título)\" renombrada a \"Solucionar tema chromebooks y minecraft\"",
+        "Pilotos Yasira - Minecraft: \"Solucionar tema chromebooks y minecraft\" pendiente → en curso",
+        "Pilotos Yasira - Minecraft: \"Solucionar tema chromebooks y minecraft\" owner sin asignar → Esther",
+        "Pilotos Yasira - Minecraft: \"Enviar al cole mundo y guías y confirmar instalación en Chromebooks\" en curso → hecha"
+      ]
+    },
     {
       "fecha": "2026-12-14T17:06:49.559Z",
       "autor": "Esther",
@@ -7593,6 +7608,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-14T17:06:49.559Z",
+  "actualizado": "2026-12-14T17:08:30.599Z",
   "actualizadoPor": "Esther"
 }
