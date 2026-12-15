@@ -13,13 +13,13 @@
           "id": "h-web-3",
           "titulo": "Webinar 3 con Mar Monfort · Copilot y la IA de Microsoft para la creación de SdAs",
           "fecha": "2026-11-26",
-          "hecho": false
+          "hecho": true
         },
         {
           "id": "h-mwjb7unrg2rr",
           "titulo": "Webinar 4 con Yasmina Moscardó · Evaluar en tiempos de IA: nuevas ideas para una evaluación más práctica y significativa",
           "fecha": "2026-12-03",
-          "hecho": false
+          "hecho": true
         },
         {
           "id": "h-mwjcq5jsqjrw",
@@ -184,7 +184,7 @@
           "titulo": "Actualizar el Excel de Founderz ",
           "owner": "Andrea",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "2026-11-30",
           "notas": "Copiado tal cual de la hoja de Andrea: concretar",
           "hito": "h-web-3",
@@ -536,7 +536,7 @@
           "titulo": "Actualizar el Excel de Founderz con Andrea.",
           "owner": "Andrea",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "2026-12-07",
           "notas": "",
           "hito": "h-mwjb7unrg2rr",
@@ -3496,7 +3496,7 @@
           "titulo": "Seguimiento propuesta Cantabria",
           "owner": "Jero",
           "prioridad": "media",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "",
           "notas": "",
           "hito": "h-mwjdfjq85hb3",
@@ -3551,7 +3551,7 @@
           "titulo": "Capturas de pantalla para la POE",
           "owner": "Andrea y Jero",
           "prioridad": "alta",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "2026-12-31",
           "notas": "",
           "hito": "h-mwjdfjq85hb3",
@@ -3818,7 +3818,8 @@
           "estado": "hecha",
           "fecha": "",
           "notas": "",
-          "hito": "h-mwjdjwnu4s5b"
+          "hito": "h-mwjdjwnu4s5b",
+          "url": ""
         },
         {
           "id": "t-mxop9i4gc6er",
@@ -3828,7 +3829,8 @@
           "estado": "pendiente",
           "fecha": "2027-01-29",
           "notas": "",
-          "hito": "h-mwjdjwnu4s5b"
+          "hito": "h-mwjdjwnu4s5b",
+          "url": ""
         },
         {
           "id": "t-mxop9nq1bv0z",
@@ -3838,7 +3840,8 @@
           "estado": "pendiente",
           "fecha": "2027-01-29",
           "notas": "",
-          "hito": "h-mwjdjwnu4s5b"
+          "hito": "h-mwjdjwnu4s5b",
+          "url": ""
         }
       ]
     },
@@ -5267,7 +5270,7 @@
           "titulo": "Mandar mail FEC para vídeo corp con IA",
           "owner": "Andrea",
           "prioridad": "media",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "2026-11-30",
           "notas": "",
           "hito": "",
@@ -5385,7 +5388,7 @@
         {
           "id": "h-mx39t2my98fe",
           "titulo": "Coordinación con FPDGi",
-          "fecha": "2026-12-31",
+          "fecha": "2027-06-30",
           "hecho": false
         }
       ],
@@ -5395,11 +5398,41 @@
           "titulo": "Reunión Jero y Andrea",
           "owner": "Andrea y Jero",
           "prioridad": "media",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "2026-12-15",
           "notas": "",
           "hito": "h-mx39t2my98fe",
           "url": ""
+        },
+        {
+          "id": "t-mxopi4dwnvuc",
+          "titulo": "Mandar información general de nuestros talleres",
+          "owner": "Andrea",
+          "prioridad": "media",
+          "estado": "en curso",
+          "fecha": "2026-12-16",
+          "notas": "",
+          "hito": "h-mx39t2my98fe"
+        },
+        {
+          "id": "t-mxopietqujj7",
+          "titulo": "Preparar contenido y PPT taller",
+          "owner": "Jero y Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "2027-01-29",
+          "notas": "",
+          "hito": "h-mx39t2my98fe"
+        },
+        {
+          "id": "t-mxopjkev8hry",
+          "titulo": "Coordinar talleristas",
+          "owner": "Jero y Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-mx39t2my98fe"
         }
       ]
     },
@@ -5439,6 +5472,24 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-15T13:00:18.145Z",
+      "autor": "Andrea",
+      "cambios": [
+        "Webinars para la comunidad docente: hito \"Webinar 3 con Mar Monfort · Copilot y la IA de Microsoft para la creación de SdAs\" cumplido ✓",
+        "Webinars para la comunidad docente: hito \"Webinar 4 con Yasmina Moscardó · Evaluar en tiempos de IA: nuevas ideas para una evaluación más práctica y significativa\" cumplido ✓",
+        "Webinars para la comunidad docente: \"Actualizar el Excel de Founderz \" pendiente → hecha",
+        "Webinars para la comunidad docente: \"Actualizar el Excel de Founderz con Andrea.\" pendiente → hecha",
+        "Formaciones MOOC Microsoft 365 para consejerías: \"Seguimiento propuesta Cantabria\" en curso → hecha",
+        "Formaciones MOOC Microsoft 365 para consejerías: \"Capturas de pantalla para la POE\" en curso → hecha",
+        "Otros - IMPORTANTE: \"Mandar mail FEC para vídeo corp con IA\" en curso → hecha",
+        "Eventos Tour del Talento FPDGi: fecha del hito \"Coordinación con FPDGi\" jue, 31 dic → mié, 30 jun",
+        "Eventos Tour del Talento FPDGi: \"Reunión Jero y Andrea\" en curso → hecha",
+        "Eventos Tour del Talento FPDGi: nueva tarea \"Mandar información general de nuestros talleres\"",
+        "Eventos Tour del Talento FPDGi: nueva tarea \"Preparar contenido y PPT taller\"",
+        "Eventos Tour del Talento FPDGi: nueva tarea \"Coordinar talleristas\""
+      ]
+    },
     {
       "fecha": "2026-12-15T12:55:12.457Z",
       "autor": "Andrea",
@@ -7726,6 +7777,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-15T12:55:12.457Z",
+  "actualizado": "2026-12-15T13:00:18.145Z",
   "actualizadoPor": "Andrea"
 }
