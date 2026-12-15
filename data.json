@@ -3861,7 +3861,7 @@
           "titulo": "Mandar propuesta Andrea a SOA",
           "owner": "",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "2026-12-04",
           "notas": "",
           "hito": "h-mx4vvp5623zk",
@@ -3877,6 +3877,56 @@
           "notas": "",
           "hito": "h-mx4vxwk4utjr",
           "url": ""
+        },
+        {
+          "id": "t-mxop1s9tdn1q",
+          "titulo": "Andrea, pedir accesos a su plataforma para saber bien los formatos de los contenidos del curso",
+          "owner": "Andrea",
+          "prioridad": "media",
+          "estado": "en curso",
+          "fecha": "2026-12-17",
+          "notas": "",
+          "hito": "h-mx4vvp5623zk"
+        },
+        {
+          "id": "t-mxop2cstn6mt",
+          "titulo": "Preparar estructura de contenidos y localizar lo que tenemos y lo que faltaría",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "2027-01-11",
+          "notas": "",
+          "hito": "h-mx4vvp5623zk"
+        },
+        {
+          "id": "t-mxop4cjsfo4o",
+          "titulo": "Montar contenido en su plataforma",
+          "owner": "Jero y Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "2027-01-29",
+          "notas": "",
+          "hito": "h-mx4vvp5623zk"
+        },
+        {
+          "id": "t-mxop4oh5r73q",
+          "titulo": "Contratar contenido extra necesario",
+          "owner": "Jero y Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "2027-01-29",
+          "notas": "",
+          "hito": "h-mx4vvp5623zk"
+        },
+        {
+          "id": "t-mxop4zmx22z5",
+          "titulo": "Lanzamiento y comunicación",
+          "owner": "Andrea y Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "2027-02-26",
+          "notas": "",
+          "hito": "h-mx4vvp5623zk"
         }
       ]
     },
@@ -5354,6 +5404,18 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-15T12:48:17.030Z",
+      "autor": "Andrea",
+      "cambios": [
+        "Formaciones MOOC Microsoft 365 para instituciones privadas: \"Mandar propuesta Andrea a SOA\" pendiente → hecha",
+        "Formaciones MOOC Microsoft 365 para instituciones privadas: nueva tarea \"Andrea, pedir accesos a su plataforma para saber bien los formatos de los contenidos del curso\"",
+        "Formaciones MOOC Microsoft 365 para instituciones privadas: nueva tarea \"Preparar estructura de contenidos y localizar lo que tenemos y lo que faltaría\"",
+        "Formaciones MOOC Microsoft 365 para instituciones privadas: nueva tarea \"Montar contenido en su plataforma\"",
+        "Formaciones MOOC Microsoft 365 para instituciones privadas: nueva tarea \"Contratar contenido extra necesario\"",
+        "Formaciones MOOC Microsoft 365 para instituciones privadas: nueva tarea \"Lanzamiento y comunicación\""
+      ]
+    },
     {
       "fecha": "2026-12-14T17:08:30.599Z",
       "autor": "Esther",
@@ -7608,6 +7670,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-14T17:08:30.599Z",
-  "actualizadoPor": "Esther"
+  "actualizado": "2026-12-15T12:48:17.030Z",
+  "actualizadoPor": "Andrea"
 }
