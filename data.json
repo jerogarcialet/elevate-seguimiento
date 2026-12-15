@@ -3727,7 +3727,7 @@
           "titulo": "Sonia tiene que poner reunión interna para alinear",
           "owner": "",
           "prioridad": "media",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "2026-12-01",
           "notas": "",
           "hito": "h-mwjdjwnu4s5b",
@@ -3738,8 +3738,8 @@
           "titulo": "Reunión con equipo formación (Merche) para que tenga escalabilidad a miles de docentes la formación general",
           "owner": "",
           "prioridad": "media",
-          "estado": "pendiente",
-          "fecha": "2026-12-04",
+          "estado": "hecha",
+          "fecha": "2026-12-15",
           "notas": "",
           "hito": "h-mwjdjwnu4s5b",
           "url": ""
@@ -3809,6 +3809,36 @@
           "notas": "Ver repartir el curso en los 7 CPRs distintos, B1 CDD",
           "hito": "h-mx1rxqov1l3h",
           "url": ""
+        },
+        {
+          "id": "t-mxop93jcej2f",
+          "titulo": "Enviar datos de acceso a Moodle para que revisen contenidos",
+          "owner": "Andrea",
+          "prioridad": "media",
+          "estado": "hecha",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-mwjdjwnu4s5b"
+        },
+        {
+          "id": "t-mxop9i4gc6er",
+          "titulo": "Montaje de curso en su AULES",
+          "owner": "Jero y Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "2027-01-29",
+          "notas": "",
+          "hito": "h-mwjdjwnu4s5b"
+        },
+        {
+          "id": "t-mxop9nq1bv0z",
+          "titulo": "Traducción al valenciano materiales AULES contenidos",
+          "owner": "Jero y Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "2027-01-29",
+          "notas": "",
+          "hito": "h-mwjdjwnu4s5b"
         }
       ]
     },
@@ -3823,14 +3853,14 @@
         {
           "id": "h-mx4vvp5623zk",
           "titulo": "Santader Open Academy",
-          "fecha": "2026-12-31",
+          "fecha": "2027-01-29",
           "hecho": false
         },
         {
           "id": "h-mx4vxwk4utjr",
           "titulo": "Maristas general",
           "fecha": "2026-12-31",
-          "hecho": false
+          "hecho": true
         }
       ],
       "tareas": [
@@ -3872,7 +3902,7 @@
           "titulo": "Andrea, escribir a Isaac Pinto propuesta",
           "owner": "Andrea",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "2026-12-01",
           "notas": "",
           "hito": "h-mx4vxwk4utjr",
@@ -3886,7 +3916,8 @@
           "estado": "en curso",
           "fecha": "2026-12-17",
           "notas": "",
-          "hito": "h-mx4vvp5623zk"
+          "hito": "h-mx4vvp5623zk",
+          "url": ""
         },
         {
           "id": "t-mxop2cstn6mt",
@@ -3896,7 +3927,8 @@
           "estado": "pendiente",
           "fecha": "2027-01-11",
           "notas": "",
-          "hito": "h-mx4vvp5623zk"
+          "hito": "h-mx4vvp5623zk",
+          "url": ""
         },
         {
           "id": "t-mxop4cjsfo4o",
@@ -3906,7 +3938,8 @@
           "estado": "pendiente",
           "fecha": "2027-01-29",
           "notas": "",
-          "hito": "h-mx4vvp5623zk"
+          "hito": "h-mx4vvp5623zk",
+          "url": ""
         },
         {
           "id": "t-mxop4oh5r73q",
@@ -3916,7 +3949,8 @@
           "estado": "pendiente",
           "fecha": "2027-01-29",
           "notas": "",
-          "hito": "h-mx4vvp5623zk"
+          "hito": "h-mx4vvp5623zk",
+          "url": ""
         },
         {
           "id": "t-mxop4zmx22z5",
@@ -3926,7 +3960,8 @@
           "estado": "pendiente",
           "fecha": "2027-02-26",
           "notas": "",
-          "hito": "h-mx4vvp5623zk"
+          "hito": "h-mx4vvp5623zk",
+          "url": ""
         }
       ]
     },
@@ -3936,13 +3971,13 @@
       "descripcion": "Difusión y comunicación con acciones de pago del curso de formación gratuito de Microsoft.",
       "color": "#CA5010",
       "owner": "Jero y Esther",
-      "prioridad": "media",
+      "prioridad": "baja",
       "hitos": [
         {
           "id": "h-mwjbazx485bo",
           "titulo": "Curso gratuito Microsoft 365 - Explorer",
           "fecha": "2026-12-31",
-          "hecho": false
+          "hecho": true
         },
         {
           "id": "h-mwt8jh8v2wv0",
@@ -4034,7 +4069,7 @@
           "titulo": "26: Se promociona en el  webinar",
           "owner": "Jero y Esther",
           "prioridad": "media",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "2026-11-26",
           "notas": "",
           "hito": "h-mwjbazx485bo",
@@ -4056,7 +4091,7 @@
           "titulo": "4 dic: Demo 1 material, 3 niveles ( tutorial)",
           "owner": "Esther",
           "prioridad": "alta",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "2026-12-04",
           "notas": "",
           "hito": "h-mwjbazx485bo",
@@ -4067,7 +4102,7 @@
           "titulo": "7 dic: Rúbrica evaluación en 2 minutos",
           "owner": "Esther",
           "prioridad": "alta",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "2026-12-07",
           "notas": "",
           "hito": "h-mwjbazx485bo",
@@ -4078,7 +4113,7 @@
           "titulo": "Revisar pay media impactos y ver si meter 250€ más",
           "owner": "Jero y Esther",
           "prioridad": "media",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "2026-12-07",
           "notas": "",
           "hito": "h-mwjbazx485bo",
@@ -5404,6 +5439,27 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-15T12:55:12.457Z",
+      "autor": "Andrea",
+      "cambios": [
+        "Formaciones MOOC Microsoft 365 para consejerías: \"Sonia tiene que poner reunión interna para alinear\" en curso → hecha",
+        "Formaciones MOOC Microsoft 365 para consejerías: \"Reunión con equipo formación (Merche) para que tenga escalabilidad a miles de docentes la formación general\" pendiente → hecha",
+        "Formaciones MOOC Microsoft 365 para consejerías: \"Reunión con equipo formación (Merche) para que tenga escalabilidad a miles de docentes la formación general\" fecha vie, 4 dic → mar, 15 dic",
+        "Formaciones MOOC Microsoft 365 para consejerías: nueva tarea \"Enviar datos de acceso a Moodle para que revisen contenidos\"",
+        "Formaciones MOOC Microsoft 365 para consejerías: nueva tarea \"Montaje de curso en su AULES\"",
+        "Formaciones MOOC Microsoft 365 para consejerías: nueva tarea \"Traducción al valenciano materiales AULES contenidos\"",
+        "Formaciones MOOC Microsoft 365 para instituciones privadas: fecha del hito \"Santader Open Academy\" jue, 31 dic → vie, 29 ene",
+        "Formaciones MOOC Microsoft 365 para instituciones privadas: hito \"Maristas general\" cumplido ✓",
+        "Formaciones MOOC Microsoft 365 para instituciones privadas: \"Andrea, escribir a Isaac Pinto propuesta\" pendiente → hecha",
+        "Campaña de comunicación del curso Microsoft gratuito (paid media): prioridad del bloque media → baja",
+        "Campaña de comunicación del curso Microsoft gratuito (paid media): hito \"Curso gratuito Microsoft 365 - Explorer\" cumplido ✓",
+        "Campaña de comunicación del curso Microsoft gratuito (paid media): \"26: Se promociona en el  webinar\" en curso → hecha",
+        "Campaña de comunicación del curso Microsoft gratuito (paid media): \"4 dic: Demo 1 material, 3 niveles ( tutorial)\" pendiente → hecha",
+        "Campaña de comunicación del curso Microsoft gratuito (paid media): \"7 dic: Rúbrica evaluación en 2 minutos\" pendiente → hecha",
+        "Campaña de comunicación del curso Microsoft gratuito (paid media): \"Revisar pay media impactos y ver si meter 250€ más\" en curso → hecha"
+      ]
+    },
     {
       "fecha": "2026-12-15T12:48:17.030Z",
       "autor": "Andrea",
@@ -7670,6 +7726,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-15T12:48:17.030Z",
+  "actualizado": "2026-12-15T12:55:12.457Z",
   "actualizadoPor": "Andrea"
 }
