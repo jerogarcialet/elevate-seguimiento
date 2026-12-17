@@ -3390,7 +3390,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": "h-mwjbe12dp0b5"
+          "hito": "h-mwjbe12dp0b5",
+          "url": ""
         }
       ]
     },
@@ -5494,6 +5495,16 @@
           "notas": "Rise: Programación STEAM docente › Cantabria 2026. Renovar si hace falta. Disciplinas STEAM LOMLOE (teórico). Añadir agente de Minecraft (¿inicial?), mochila y plan de unidad. Vídeos: añadir intro y outro y cambiar el texto enfocado a Minecraft. Ejercicio extra solo si es indispensable.",
           "hito": "",
           "url": ""
+        },
+        {
+          "id": "t-mxrmz3jvgkr3",
+          "titulo": "Añadir carrusel de eventos del año",
+          "owner": "Jero y Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": ""
         }
       ]
     },
@@ -5630,6 +5641,13 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-17T14:10:05.043Z",
+      "autor": "Esther",
+      "cambios": [
+        "Otros - IMPORTANTE: nueva tarea \"Añadir carrusel de eventos del año\""
+      ]
+    },
     {
       "fecha": "2026-12-17T14:09:47.722Z",
       "autor": "Esther",
@@ -8029,6 +8047,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-17T14:09:47.722Z",
+  "actualizado": "2026-12-17T14:10:05.043Z",
   "actualizadoPor": "Esther"
 }
