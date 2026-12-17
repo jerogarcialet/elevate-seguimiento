@@ -3908,6 +3908,16 @@
           "notas": "",
           "hito": "h-mwuiw1784wlo",
           "url": ""
+        },
+        {
+          "id": "t-mxrfxcm3d9yk",
+          "titulo": "Elaborar díptico",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "hecha",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-mx1rxqov1l3h"
         }
       ]
     },
@@ -5449,7 +5459,8 @@
           "estado": "en curso",
           "fecha": "",
           "notas": "",
-          "hito": ""
+          "hito": "",
+          "url": ""
         }
       ]
     },
@@ -5564,6 +5575,13 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-17T10:52:51.295Z",
+      "autor": "Esther",
+      "cambios": [
+        "Formaciones MOOC Microsoft 365 para consejerías: nueva tarea \"Elaborar díptico\""
+      ]
+    },
     {
       "fecha": "2026-12-17T10:50:40.003Z",
       "autor": "Esther",
@@ -7913,6 +7931,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-17T10:50:40.003Z",
+  "actualizado": "2026-12-17T10:52:51.295Z",
   "actualizadoPor": "Esther"
 }
