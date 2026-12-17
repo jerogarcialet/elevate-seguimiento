@@ -3381,6 +3381,16 @@
           "notas": "",
           "hito": "h-mwjbe12dp0b5",
           "url": ""
+        },
+        {
+          "id": "t-mxrmyq65djn4",
+          "titulo": "Enviar el mail de recap de Microsoft",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-mwjbe12dp0b5"
         }
       ]
     },
@@ -5620,6 +5630,13 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-17T14:09:47.722Z",
+      "autor": "Esther",
+      "cambios": [
+        "Dinamización grupo de LinkedIn: nueva tarea \"Enviar el mail de recap de Microsoft\""
+      ]
+    },
     {
       "fecha": "2026-12-17T13:54:47.584Z",
       "autor": "Esther",
@@ -8012,6 +8029,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-17T13:54:47.584Z",
+  "actualizado": "2026-12-17T14:09:47.722Z",
   "actualizadoPor": "Esther"
 }
