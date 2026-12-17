@@ -3917,7 +3917,8 @@
           "estado": "hecha",
           "fecha": "",
           "notas": "",
-          "hito": "h-mx1rxqov1l3h"
+          "hito": "h-mx1rxqov1l3h",
+          "url": ""
         }
       ]
     },
@@ -4005,7 +4006,7 @@
           "prioridad": "media",
           "estado": "pendiente",
           "fecha": "2027-01-11",
-          "notas": "",
+          "notas": "Dan el OK. Usan la plataforma Open edX. Revisar qué falta.",
           "hito": "h-mx4vvp5623zk",
           "url": ""
         },
@@ -4041,6 +4042,26 @@
           "notas": "",
           "hito": "h-mx4vvp5623zk",
           "url": ""
+        },
+        {
+          "id": "t-mxrg3vef1y4e",
+          "titulo": "Revisar las propuestas 1, 2 y 3 (2 h cada una) y proponer",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "2027-02-26",
+          "notas": "",
+          "hito": "h-mx4vvp5623zk"
+        },
+        {
+          "id": "t-mxrg3wr4deyl",
+          "titulo": "Módulo 5, metodologías activas (ABP, APR): decidir quién lo hace",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "¿Quique? ¿Yasmina?",
+          "hito": "h-mx4vvp5623zk"
         }
       ]
     },
@@ -5457,8 +5478,8 @@
           "owner": "Esther",
           "prioridad": "media",
           "estado": "en curso",
-          "fecha": "",
-          "notas": "",
+          "fecha": "2027-01-25",
+          "notas": "Rise: Programación STEAM docente › Cantabria 2026. Renovar si hace falta. Disciplinas STEAM LOMLOE (teórico). Añadir agente de Minecraft (¿inicial?), mochila y plan de unidad. Vídeos: añadir intro y outro y cambiar el texto enfocado a Minecraft. Ejercicio extra solo si es indispensable.",
           "hito": "",
           "url": ""
         }
@@ -5509,7 +5530,7 @@
           "prioridad": "media",
           "estado": "pendiente",
           "fecha": "2027-01-29",
-          "notas": "",
+          "notas": "Taller de 1 h con ponentes que compartan experiencias y una pequeña práctica. Mirar el OneNote de Tour del Talento.",
           "hito": "h-mx39t2my98fe",
           "url": ""
         },
@@ -5520,9 +5541,29 @@
           "prioridad": "media",
           "estado": "pendiente",
           "fecha": "",
-          "notas": "",
+          "notas": "Comunicación: avisar a los asistentes de que lleven su PC y darles usuario.",
           "hito": "h-mx39t2my98fe",
           "url": ""
+        },
+        {
+          "id": "t-mxrg3xyzhqnu",
+          "titulo": "Ciudad Real: hablar con Juan José Pagán",
+          "owner": "",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-mx39t2my98fe"
+        },
+        {
+          "id": "t-mxrg3yomvyf8",
+          "titulo": "Las Rozas: comprobar disponibilidad",
+          "owner": "Andrea",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-mx39t2my98fe"
         }
       ]
     },
@@ -5575,6 +5616,21 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-17T10:57:59.602Z",
+      "autor": "Esther",
+      "cambios": [
+        "Formaciones MOOC Microsoft 365 para instituciones privadas: \"Preparar estructura de contenidos y localizar lo que tenemos y lo que faltaría\" notas editadas",
+        "Formaciones MOOC Microsoft 365 para instituciones privadas: nueva tarea \"Revisar las propuestas 1, 2 y 3 (2 h cada una) y proponer\"",
+        "Formaciones MOOC Microsoft 365 para instituciones privadas: nueva tarea \"Módulo 5, metodologías activas (ABP, APR): decidir quién lo hace\"",
+        "Otros - IMPORTANTE: \"Revisar curso Minecraft y actualizar\" fecha sin fecha → lun, 25 ene",
+        "Otros - IMPORTANTE: \"Revisar curso Minecraft y actualizar\" notas editadas",
+        "Eventos Tour del Talento FPDGi: \"Preparar contenido y PPT taller\" notas editadas",
+        "Eventos Tour del Talento FPDGi: \"Coordinar talleristas\" notas editadas",
+        "Eventos Tour del Talento FPDGi: nueva tarea \"Ciudad Real: hablar con Juan José Pagán\"",
+        "Eventos Tour del Talento FPDGi: nueva tarea \"Las Rozas: comprobar disponibilidad\""
+      ]
+    },
     {
       "fecha": "2026-12-17T10:52:51.295Z",
       "autor": "Esther",
@@ -7931,6 +7987,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-17T10:52:51.295Z",
+  "actualizado": "2026-12-17T10:57:59.602Z",
   "actualizadoPor": "Esther"
 }
