@@ -3203,6 +3203,16 @@
           "notas": "Al acabar el webinar. MUY IMPORTANTE: añadir que la convocatoria se acaba el 11 de diciembre. Recordatorio en Calendar jue 3/12 19:00.",
           "hito": "h-mwjb7unrg2rr",
           "url": ""
+        },
+        {
+          "id": "t-mxrnjr9wj9ak",
+          "titulo": "Dejar programados los mails del regalo (dossier de Sara)",
+          "owner": "Esther",
+          "prioridad": "alta",
+          "estado": "pendiente",
+          "fecha": "2026-12-17",
+          "notas": "OBLIGATORIO hoy por la tarde.",
+          "hito": "h-mwjcq5jsqjrw"
         }
       ]
     },
@@ -3939,7 +3949,8 @@
           "estado": "en curso",
           "fecha": "2027-01-07",
           "notas": "",
-          "hito": "h-mwjdlk60qxpl"
+          "hito": "h-mwjdlk60qxpl",
+          "url": ""
         },
         {
           "id": "t-mxrng5ugt2iz",
@@ -3949,7 +3960,8 @@
           "estado": "pendiente",
           "fecha": "2027-01-07",
           "notas": "",
-          "hito": "h-mwjdlk60qxpl"
+          "hito": "h-mwjdlk60qxpl",
+          "url": ""
         }
       ]
     },
@@ -5662,6 +5674,13 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-17T14:26:10.293Z",
+      "autor": "Esther",
+      "cambios": [
+        "Webinars para la comunidad docente: nueva tarea \"Dejar programados los mails del regalo (dossier de Sara)\""
+      ]
+    },
     {
       "fecha": "2026-12-17T14:23:42.145Z",
       "autor": "Andrea",
@@ -8077,6 +8096,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-17T14:23:42.145Z",
-  "actualizadoPor": "Andrea"
+  "actualizado": "2026-12-17T14:26:10.293Z",
+  "actualizadoPor": "Esther"
 }
