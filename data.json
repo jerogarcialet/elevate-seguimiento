@@ -4279,7 +4279,7 @@
         {
           "id": "h-mwkgq6503g1w",
           "titulo": "Colegio Salesianos Palma del Río - CÓRDOBA (T. Macarena · Techmakers)",
-          "fecha": "2026-12-15",
+          "fecha": "2027-01-11",
           "hecho": false
         },
         {
@@ -4513,8 +4513,8 @@
           "owner": "Esther",
           "prioridad": "media",
           "estado": "pendiente",
-          "fecha": "",
-          "notas": "APLAZADO (no se hizo el 15/12). Propuestos el 25 de enero o el 8 de febrero. Horario que había para el 15/12: Primaria 11-13 h y ESO 13-15 h. 4 grupos, línea 1",
+          "fecha": "2027-01-11",
+          "notas": "Semana del 11 de enero: contactar con el centro (Esther). APLAZADO (no se hizo el 15/12). Propuestos el 25 de enero o el 8 de febrero. Horario que había para el 15/12: Primaria 11-13 h y ESO 13-15 h. 4 grupos, línea 1",
           "hito": "h-mwkgq6503g1w",
           "url": ""
         },
@@ -5620,6 +5620,15 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-17T13:54:47.584Z",
+      "autor": "Esther",
+      "cambios": [
+        "Pilotos Yasira - Minecraft: fecha del hito \"Colegio Salesianos Palma del Río - CÓRDOBA (T. Macarena · Techmakers)\" mar, 15 dic → lun, 11 ene",
+        "Pilotos Yasira - Minecraft: \"Concretar día del taller Minecraft\" fecha sin fecha → lun, 11 ene",
+        "Pilotos Yasira - Minecraft: \"Concretar día del taller Minecraft\" notas editadas"
+      ]
+    },
     {
       "fecha": "2026-12-17T13:51:33.654Z",
       "autor": "Esther",
@@ -8003,6 +8012,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-17T13:51:33.654Z",
+  "actualizado": "2026-12-17T13:54:47.584Z",
   "actualizadoPor": "Esther"
 }
