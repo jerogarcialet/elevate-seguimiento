@@ -3234,7 +3234,7 @@
           "owner": "Jero y Esther",
           "prioridad": "media",
           "estado": "pendiente",
-          "fecha": "",
+          "fecha": "2027-01-29",
           "notas": "",
           "hito": "h-mwjbe12dp0b5",
           "url": ""
@@ -3264,10 +3264,10 @@
         {
           "id": "t-lin-4",
           "titulo": "Dinamizadores: profes en activo",
-          "owner": "",
+          "owner": "Esther",
           "prioridad": "media",
           "estado": "bloqueada",
-          "fecha": "",
+          "fecha": "2027-01-29",
           "notas": "Estado: parado",
           "hito": "h-mwjbe12dp0b5",
           "url": ""
@@ -3365,11 +3365,21 @@
           "titulo": "Post en todas las redes (Instagram, LinkedIn…): la convocatoria está a punto de acabar (cierra el 11/12)",
           "owner": "Esther",
           "prioridad": "alta",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "2026-12-09",
           "notas": "Recordatorio en Calendar mié 9/12 10:00.",
           "hito": "h-mwjbe12dp0b5",
           "url": ""
+        },
+        {
+          "id": "t-mxrcjnsinqox",
+          "titulo": "Valorar el panel de discussiones de la web de Elevate para migrar las dinamizaciones allí",
+          "owner": "Andrea y Esther",
+          "prioridad": "media",
+          "estado": "en curso",
+          "fecha": "2027-01-29",
+          "notas": "",
+          "hito": "h-mwjbe12dp0b5"
         }
       ]
     },
@@ -3391,7 +3401,7 @@
           "id": "h-mwjdfjq85hb3",
           "titulo": "Cantabria",
           "fecha": "2026-12-31",
-          "hecho": false
+          "hecho": true
         },
         {
           "id": "h-mwjdjwnu4s5b",
@@ -3414,7 +3424,7 @@
         {
           "id": "h-mx1rxqov1l3h",
           "titulo": "Aragón",
-          "fecha": "2026-12-31",
+          "fecha": "2027-04-30",
           "hecho": false
         },
         {
@@ -3628,7 +3638,7 @@
           "titulo": "Definir programa de webinars de formación",
           "owner": "Andrea",
           "prioridad": "media",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "2026-12-07",
           "notas": "",
           "hito": "h-mwuiw1784wlo",
@@ -3639,7 +3649,7 @@
           "titulo": "Programar webinar de bienvenida comunidad",
           "owner": "Andrea",
           "prioridad": "media",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "2027-01-11",
           "notas": "",
           "hito": "h-mwuiw1784wlo",
@@ -3694,7 +3704,7 @@
           "titulo": "Esperar contacto mailing de Sara con Catedu ",
           "owner": "Andrea y Jero",
           "prioridad": "media",
-          "estado": "bloqueada",
+          "estado": "hecha",
           "fecha": "2026-12-03",
           "notas": "",
           "hito": "h-mx1rxqov1l3h",
@@ -3749,7 +3759,7 @@
           "titulo": "Mandar enlaces de los registros de Teams de cada sesión de webinars (enero - mayo)",
           "owner": "Andrea",
           "prioridad": "media",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "2026-12-03",
           "notas": "",
           "hito": "h-mwuiw1784wlo",
@@ -3804,7 +3814,7 @@
           "titulo": "Reunión con Gobierno de Aragón",
           "owner": "Andrea",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "2026-12-16",
           "notas": "Ver repartir el curso en los 7 CPRs distintos, B1 CDD",
           "hito": "h-mx1rxqov1l3h",
@@ -3842,6 +3852,56 @@
           "notas": "",
           "hito": "h-mwjdjwnu4s5b",
           "url": ""
+        },
+        {
+          "id": "t-mxrckn470wb3",
+          "titulo": "Montaje curso en su plataforma",
+          "owner": "Jero",
+          "prioridad": "media",
+          "estado": "hecha",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-mx1rxqov1l3h"
+        },
+        {
+          "id": "t-mxrckvixumho",
+          "titulo": "Infografía explicativa del curso",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "hecha",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-mx1rxqov1l3h"
+        },
+        {
+          "id": "t-mxrcl6u07fff",
+          "titulo": "Enero, pendientes de OK para lanzar convocatoria",
+          "owner": "",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-mx1rxqov1l3h"
+        },
+        {
+          "id": "t-mxrcleig5yc6",
+          "titulo": "Tutorizar primera convocatoria febrero-abril",
+          "owner": "Jero y Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "2027-04-30",
+          "notas": "",
+          "hito": "h-mx1rxqov1l3h"
+        },
+        {
+          "id": "t-mxrcovcekgqe",
+          "titulo": "Primer webinar de bienvenida 11 enero para ellos",
+          "owner": "Andrea y Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "2027-01-11",
+          "notas": "",
+          "hito": "h-mwuiw1784wlo"
         }
       ]
     },
@@ -3916,7 +3976,7 @@
           "titulo": "Andrea, pedir accesos a su plataforma para saber bien los formatos de los contenidos del curso",
           "owner": "Andrea",
           "prioridad": "media",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "2026-12-17",
           "notas": "",
           "hito": "h-mx4vvp5623zk",
@@ -4205,7 +4265,7 @@
           "id": "h-mwnf818ad4uv",
           "titulo": "PPT Yasira para los ponentes",
           "fecha": "2026-11-25",
-          "hecho": false
+          "hecho": true
         },
         {
           "id": "h-mwt0gt2hmtuf",
@@ -5153,7 +5213,7 @@
           "titulo": "Conoce a otros elevate expert - píldoras founderz",
           "owner": "Andrea",
           "prioridad": "media",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "",
           "notas": "",
           "hito": "h-mwt8tt8klpr6",
@@ -5211,7 +5271,7 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "A la espera de que Jero pase el Excel. Ver qué contenidos hay exactamente en cada módulo, qué webinars de los que hemos hecho tienen relación con algún módulo y se pueden añadir, y proponer contenidos nuevos y ejemplos prácticos. Las tarifas para los profes que aporten estos recursos están en el OneNote.",
-          "hito": "",
+          "hito": "h-mwt8tt8klpr6",
           "url": ""
         }
       ]
@@ -5284,7 +5344,7 @@
           "estado": "en curso",
           "fecha": "2026-11-30",
           "notas": "Encargo de Sonia: encuentro presencial o premios en feb-mar, Museo Reina Sofía, unas 50 personas, evento de reconocimiento para la Comunidad Microsoft. Jornada con microformaciones: 4 bloques de taller simultáneos (duración, contenidos y planteamiento). Ver con INTEF talleres y certificación de horas para garantizar la asistencia de profes. Catering lo paga Microsoft. Presupuesto de Founderz para la parte audiovisual. Nosotros: kit de dinamizadores y merchan (mejor bolsas MS, no mochilas). Contar con MEE Experts para contar experiencias. Buscar ediciones pasadas de los Microsoft Edu Days como referencia.",
-          "hito": "",
+          "hito": "h-mx69moyk7unj",
           "url": ""
         },
         {
@@ -5295,7 +5355,7 @@
           "estado": "en curso",
           "fecha": "2027-03-04",
           "notas": "Falta concretar 100% propuesta y decidir quien va.",
-          "hito": "",
+          "hito": "h-mx69moyk7unj",
           "url": ""
         },
         {
@@ -5328,7 +5388,7 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "02/12 apuntado para hacer.",
-          "hito": "",
+          "hito": "h-mx69moyk7unj",
           "url": "https://learn.microsoft.com/en-us/credentials/certifications/ai-transformation-leader/?practice-assessment-type=certification"
         },
         {
@@ -5409,10 +5469,11 @@
           "titulo": "Mandar información general de nuestros talleres",
           "owner": "Andrea",
           "prioridad": "media",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "2026-12-16",
           "notas": "",
-          "hito": "h-mx39t2my98fe"
+          "hito": "h-mx39t2my98fe",
+          "url": ""
         },
         {
           "id": "t-mxopietqujj7",
@@ -5422,7 +5483,8 @@
           "estado": "pendiente",
           "fecha": "2027-01-29",
           "notas": "",
-          "hito": "h-mx39t2my98fe"
+          "hito": "h-mx39t2my98fe",
+          "url": ""
         },
         {
           "id": "t-mxopjkev8hry",
@@ -5432,7 +5494,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": "h-mx39t2my98fe"
+          "hito": "h-mx39t2my98fe",
+          "url": ""
         }
       ]
     },
@@ -5441,20 +5504,33 @@
       "nombre": "Universidades",
       "descripcion": "",
       "color": "#5C2E91",
-      "owner": "",
+      "owner": "Andrea y Esther",
       "prioridad": "media",
-      "hitos": [],
+      "hitos": [
+        {
+          "id": "h-mxrcqswgcy7g",
+          "titulo": "Universidad Europea",
+          "fecha": "",
+          "hecho": false
+        },
+        {
+          "id": "h-mxrcr3e7tmn3",
+          "titulo": "UNIR",
+          "fecha": "",
+          "hecho": false
+        }
+      ],
       "tareas": [
         {
           "id": "t-mx7qcilcfi40",
           "titulo": "UNIR: escribir a la persona de contacto (Elisabet Chorro)",
           "owner": "",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "bloqueada",
           "fecha": "",
           "notas": "Persona de contacto en la UNIR a la que podemos escribir: Elisabet Chorro",
           "url": "",
-          "hito": ""
+          "hito": "h-mxrcr3e7tmn3"
         },
         {
           "id": "t-mxfxkwpdel0z",
@@ -5464,7 +5540,7 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "Correo que envió Esther",
-          "hito": "",
+          "hito": "h-mxrcqswgcy7g",
           "url": ""
         }
       ]
@@ -5472,6 +5548,43 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-17T09:24:16.632Z",
+      "autor": "Andrea",
+      "cambios": [
+        "Dinamización grupo de LinkedIn: \"Comunicaciones periódicas de novedades\" fecha sin fecha → vie, 29 ene",
+        "Dinamización grupo de LinkedIn: \"Dinamizadores: profes en activo\" owner sin asignar → Esther",
+        "Dinamización grupo de LinkedIn: \"Dinamizadores: profes en activo\" fecha sin fecha → vie, 29 ene",
+        "Dinamización grupo de LinkedIn: \"Post en todas las redes (Instagram, LinkedIn…): la convocatoria está a punto de acabar (cierra el 11/12)\" pendiente → hecha",
+        "Dinamización grupo de LinkedIn: nueva tarea \"Valorar el panel de discussiones de la web de Elevate para migrar las dinamizaciones allí\"",
+        "Formaciones MOOC Microsoft 365 para consejerías: hito \"Cantabria\" cumplido ✓",
+        "Formaciones MOOC Microsoft 365 para consejerías: fecha del hito \"Aragón\" jue, 31 dic → vie, 30 abr",
+        "Formaciones MOOC Microsoft 365 para consejerías: \"Definir programa de webinars de formación\" en curso → hecha",
+        "Formaciones MOOC Microsoft 365 para consejerías: \"Programar webinar de bienvenida comunidad\" en curso → hecha",
+        "Formaciones MOOC Microsoft 365 para consejerías: \"Esperar contacto mailing de Sara con Catedu \" bloqueada → hecha",
+        "Formaciones MOOC Microsoft 365 para consejerías: \"Mandar enlaces de los registros de Teams de cada sesión de webinars (enero - mayo)\" en curso → hecha",
+        "Formaciones MOOC Microsoft 365 para consejerías: \"Reunión con Gobierno de Aragón\" pendiente → hecha",
+        "Formaciones MOOC Microsoft 365 para consejerías: nueva tarea \"Montaje curso en su plataforma\"",
+        "Formaciones MOOC Microsoft 365 para consejerías: nueva tarea \"Infografía explicativa del curso\"",
+        "Formaciones MOOC Microsoft 365 para consejerías: nueva tarea \"Enero, pendientes de OK para lanzar convocatoria\"",
+        "Formaciones MOOC Microsoft 365 para consejerías: nueva tarea \"Tutorizar primera convocatoria febrero-abril\"",
+        "Formaciones MOOC Microsoft 365 para consejerías: nueva tarea \"Primer webinar de bienvenida 11 enero para ellos\"",
+        "Formaciones MOOC Microsoft 365 para instituciones privadas: \"Andrea, pedir accesos a su plataforma para saber bien los formatos de los contenidos del curso\" en curso → hecha",
+        "Pilotos Yasira - Minecraft: hito \"PPT Yasira para los ponentes\" cumplido ✓",
+        "Articulate M365: \"Conoce a otros elevate expert - píldoras founderz\" en curso → hecha",
+        "Articulate M365: \"Repasar los contenidos del curso de Microsoft 365\" movida a hito \"Curso \"",
+        "Otros - IMPORTANTE: \"Borrador propuesta «Microsoft Elevate Educators Days» (evento presencial feb-mar, Museo Reina Sofía)\" movida a hito \"POE Microsoft\"",
+        "Otros - IMPORTANTE: \"Jornada Provincial de Seguridad y Confianza Digital · Salamanca (4/03/2027)\" movida a hito \"POE Microsoft\"",
+        "Otros - IMPORTANTE: \"Hacer el curso/certificación AI Transformation Leader (Microsoft Learn)\" movida a hito \"POE Microsoft\"",
+        "Eventos Tour del Talento FPDGi: \"Mandar información general de nuestros talleres\" en curso → hecha",
+        "Universidades: owner del bloque sin asignar → Andrea y Esther",
+        "Universidades: nuevo hito \"Universidad Europea\"",
+        "Universidades: nuevo hito \"UNIR\"",
+        "Universidades: \"UNIR: escribir a la persona de contacto (Elisabet Chorro)\" pendiente → bloqueada",
+        "Universidades: \"UNIR: escribir a la persona de contacto (Elisabet Chorro)\" movida a hito \"UNIR\"",
+        "Universidades: \"UE - Reunión con Patricia\" movida a hito \"Universidad Europea\""
+      ]
+    },
     {
       "fecha": "2026-12-15T13:00:18.145Z",
       "autor": "Andrea",
@@ -7777,6 +7890,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-15T13:00:18.145Z",
+  "actualizado": "2026-12-17T09:24:16.632Z",
   "actualizadoPor": "Andrea"
 }
