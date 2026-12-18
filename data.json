@@ -5568,9 +5568,10 @@
           "owner": "Esther",
           "prioridad": "alta",
           "estado": "pendiente",
-          "fecha": "",
-          "notas": "Documento compartido en la tarea «POE» de este mismo hito.",
-          "hito": "h-mx69moyk7unj"
+          "fecha": "2026-12-18",
+          "notas": "Tenerla al día HOY (18/12). Documento compartido en la tarea «POE» de este mismo hito.",
+          "hito": "h-mx69moyk7unj",
+          "url": ""
         }
       ]
     },
@@ -5707,6 +5708,14 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-18T11:40:59.328Z",
+      "autor": "Esther",
+      "cambios": [
+        "Otros - IMPORTANTE: \"Hacer la POE de Microsoft (IMPORTANTÍSIMO)\" fecha sin fecha → vie, 18 dic",
+        "Otros - IMPORTANTE: \"Hacer la POE de Microsoft (IMPORTANTÍSIMO)\" notas editadas"
+      ]
+    },
     {
       "fecha": "2026-12-18T11:39:39.382Z",
       "autor": "Esther",
@@ -8158,6 +8167,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-18T11:39:39.382Z",
+  "actualizado": "2026-12-18T11:40:59.328Z",
   "actualizadoPor": "Esther"
 }
