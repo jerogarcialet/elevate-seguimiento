@@ -5559,7 +5559,18 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "12 docentes. Según el correo de Jero del 16/12, 4 h online en 2 sesiones de 2 h. Faltan las fechas del centro.",
-          "hito": ""
+          "hito": "",
+          "url": ""
+        },
+        {
+          "id": "t-mxsx1ha3wq7f",
+          "titulo": "Hacer la POE de Microsoft (IMPORTANTÍSIMO)",
+          "owner": "Esther",
+          "prioridad": "alta",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "Documento compartido en la tarea «POE» de este mismo hito.",
+          "hito": "h-mx69moyk7unj"
         }
       ]
     },
@@ -5696,6 +5707,13 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-18T11:39:39.382Z",
+      "autor": "Esther",
+      "cambios": [
+        "Otros - IMPORTANTE: nueva tarea \"Hacer la POE de Microsoft (IMPORTANTÍSIMO)\""
+      ]
+    },
     {
       "fecha": "2026-12-18T11:21:35.995Z",
       "autor": "Esther",
@@ -8140,6 +8158,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-18T11:21:35.995Z",
+  "actualizado": "2026-12-18T11:39:39.382Z",
   "actualizadoPor": "Esther"
 }
