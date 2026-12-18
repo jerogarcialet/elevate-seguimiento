@@ -5567,9 +5567,9 @@
           "titulo": "Hacer la POE de Microsoft (IMPORTANTÍSIMO)",
           "owner": "Esther",
           "prioridad": "alta",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "2026-12-18",
-          "notas": "Tenerla al día HOY (18/12). Documento compartido en la tarea «POE» de este mismo hito.",
+          "notas": "Al día el 18/12. Documento compartido en la tarea «POE» de este mismo hito.",
           "hito": "h-mx69moyk7unj",
           "url": ""
         }
@@ -5708,6 +5708,14 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-18T12:12:33.374Z",
+      "autor": "Esther",
+      "cambios": [
+        "Otros - IMPORTANTE: \"Hacer la POE de Microsoft (IMPORTANTÍSIMO)\" pendiente → hecha",
+        "Otros - IMPORTANTE: \"Hacer la POE de Microsoft (IMPORTANTÍSIMO)\" notas editadas"
+      ]
+    },
     {
       "fecha": "2026-12-18T11:40:59.328Z",
       "autor": "Esther",
@@ -8167,6 +8175,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-18T11:40:59.328Z",
+  "actualizado": "2026-12-18T12:12:33.374Z",
   "actualizadoPor": "Esther"
 }
