@@ -4117,7 +4117,8 @@
           "estado": "pendiente",
           "fecha": "",
           "notas": "",
-          "hito": "h-mx4vvp5623zk"
+          "hito": "h-mx4vvp5623zk",
+          "url": ""
         }
       ]
     },
@@ -5549,6 +5550,16 @@
           "notas": "",
           "hito": "",
           "url": ""
+        },
+        {
+          "id": "t-mxswe9lnwlup",
+          "titulo": "Impartir la formación de Otto para 12 docentes",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "12 docentes. Según el correo de Jero del 16/12, 4 h online en 2 sesiones de 2 h. Faltan las fechas del centro.",
+          "hito": ""
         }
       ]
     },
@@ -5685,6 +5696,13 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-18T11:21:35.995Z",
+      "autor": "Esther",
+      "cambios": [
+        "Otros - IMPORTANTE: nueva tarea \"Impartir la formación de Otto para 12 docentes\""
+      ]
+    },
     {
       "fecha": "2026-12-18T09:25:38.317Z",
       "autor": "Esther",
@@ -8122,6 +8140,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-18T09:25:38.317Z",
+  "actualizado": "2026-12-18T11:21:35.995Z",
   "actualizadoPor": "Esther"
 }
