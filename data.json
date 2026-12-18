@@ -4108,6 +4108,16 @@
           "notas": "¿Quique? ¿Yasmina?",
           "hito": "h-mx4vvp5623zk",
           "url": ""
+        },
+        {
+          "id": "t-mxss95b6n947",
+          "titulo": "Hacer unos Excel comprobando la información",
+          "owner": "Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "",
+          "notas": "",
+          "hito": "h-mx4vvp5623zk"
         }
       ]
     },
@@ -5675,6 +5685,13 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-18T09:25:38.317Z",
+      "autor": "Esther",
+      "cambios": [
+        "Formaciones MOOC Microsoft 365 para instituciones privadas: nueva tarea \"Hacer unos Excel comprobando la información\""
+      ]
+    },
     {
       "fecha": "2026-12-18T08:46:47.584Z",
       "autor": "Esther",
@@ -8105,6 +8122,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-18T08:46:47.584Z",
+  "actualizado": "2026-12-18T09:25:38.317Z",
   "actualizadoPor": "Esther"
 }
