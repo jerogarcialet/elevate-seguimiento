@@ -657,7 +657,7 @@
           "titulo": "Revisar el PPT del ponente.",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "",
           "notas": "",
           "hito": "h-mwjcq5jsqjrw",
@@ -668,7 +668,7 @@
           "titulo": "Publicar un recordatorio en redes antes del webinar.",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "",
           "notas": "",
           "hito": "h-mwjcq5jsqjrw",
@@ -679,7 +679,7 @@
           "titulo": "Hacer la prueba técnica y emitir el webinar.",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "",
           "notas": "",
           "hito": "h-mwjcq5jsqjrw",
@@ -690,7 +690,7 @@
           "titulo": "Publicar la grabación en YouTube.",
           "owner": "Andrea y Esther",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "",
           "notas": "",
           "hito": "h-mwjcq5jsqjrw",
@@ -701,7 +701,7 @@
           "titulo": "Compartir el enlace de la grabación con Andrea.",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "",
           "notas": "",
           "hito": "h-mwjcq5jsqjrw",
@@ -712,7 +712,7 @@
           "titulo": "Gestionar el pago de 100 € al ponente.",
           "owner": "Andrea y Esther",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "",
           "notas": "",
           "hito": "h-mwjcq5jsqjrw",
@@ -724,8 +724,8 @@
           "owner": "Andrea y Esther",
           "prioridad": "media",
           "estado": "pendiente",
-          "fecha": "",
-          "notas": "",
+          "fecha": "2027-01-04",
+          "notas": "¿Tiene kit o tiene de SIMO?",
           "hito": "h-mwjcq5jsqjrw",
           "url": ""
         },
@@ -734,7 +734,7 @@
           "titulo": "Actualizar el Excel de Founderz con Andrea.",
           "owner": "Andrea",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "",
           "notas": "",
           "hito": "h-mwjcq5jsqjrw",
@@ -1810,9 +1810,9 @@
         {
           "id": "t-mwwbqego1izt",
           "titulo": "Anunciar el webinar en redes sociales.",
-          "owner": "",
+          "owner": "Esther",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "",
           "notas": "",
           "hito": "h-mwjcq5jsqjrw",
@@ -5737,6 +5737,23 @@
   "notas": [],
   "historial": [
     {
+      "fecha": "2026-12-22T17:51:06.289Z",
+      "autor": "Andrea",
+      "cambios": [
+        "Webinars para la comunidad docente: \"Revisar el PPT del ponente.\" en curso → hecha",
+        "Webinars para la comunidad docente: \"Publicar un recordatorio en redes antes del webinar.\" pendiente → hecha",
+        "Webinars para la comunidad docente: \"Hacer la prueba técnica y emitir el webinar.\" pendiente → hecha",
+        "Webinars para la comunidad docente: \"Publicar la grabación en YouTube.\" pendiente → hecha",
+        "Webinars para la comunidad docente: \"Compartir el enlace de la grabación con Andrea.\" pendiente → hecha",
+        "Webinars para la comunidad docente: \"Gestionar el pago de 100 € al ponente.\" pendiente → hecha",
+        "Webinars para la comunidad docente: \"Enviar el kit al ponente.\" fecha sin fecha → lun, 4 ene",
+        "Webinars para la comunidad docente: \"Enviar el kit al ponente.\" notas editadas",
+        "Webinars para la comunidad docente: \"Actualizar el Excel de Founderz con Andrea.\" pendiente → hecha",
+        "Webinars para la comunidad docente: \"Anunciar el webinar en redes sociales.\" pendiente → hecha",
+        "Webinars para la comunidad docente: \"Anunciar el webinar en redes sociales.\" owner sin asignar → Esther"
+      ]
+    },
+    {
       "fecha": "2026-12-22T17:50:02.913Z",
       "autor": "Andrea",
       "cambios": [
@@ -8216,6 +8233,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-22T17:50:02.913Z",
+  "actualizado": "2026-12-22T17:51:06.289Z",
   "actualizadoPor": "Andrea"
 }
