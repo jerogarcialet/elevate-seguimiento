@@ -341,6 +341,38 @@ function cfg() {
   return c;
 }
 const canApi = () => { const c = cfg(); return !!(token() && c.owner && c.repo); };
+const TOKEN_URL = "https://github.com/settings/tokens/new?scopes=repo&description=Seguimiento%20Elevate";
+/* Comprueba que un token sirve para guardar en el repo. Devuelve "" si vale o el motivo si no. */
+async function checkToken(t) {
+  const c = cfg();
+  if (!t) return "Falta la llave (token).";
+  if (/^github_pat_/i.test(t)) return "Esa llave es de tipo \"fine-grained\" (empieza por github_pat_) y no sirve para este panel. Crea una nueva con el botón de abajo: empezará por ghp_.";
+  try {
+    const r = await fetch("https://api.github.com/repos/" + encodeURIComponent(c.owner) + "/" + encodeURIComponent(c.repo), { headers: { "Accept": "application/vnd.github+json", "Authorization": "Bearer " + t }, cache: "no-store" });
+    if (r.status === 401) return "Esa llave no es válida o ha caducado. Crea una nueva con el botón de abajo.";
+    if (!r.ok) return "Esa llave no tiene acceso al panel. Crea una nueva con el botón de abajo (y comprueba que entras en GitHub con tu cuenta del equipo).";
+    const j = await r.json();
+    if (j.permissions && !j.permissions.push) return "Tu cuenta de GitHub aún no tiene permiso para editar el panel. Pide a Jero que te invite y acepta la invitación (te llega por correo).";
+    return "";
+  } catch (e) { return ""; }
+}
+/* Copia local de los cambios sin guardar: si se recarga o se cierra la pestaña, no se pierden. */
+function persistDraft() {
+  if (!S.data || !S.baseline) return;
+  try {
+    if (S.data && S.baseline && isDirty()) localStorage.setItem(LS + "draft", JSON.stringify({ at: Date.now(), base: stripHist(S.baseline), data: stripHist(S.data) }));
+    else localStorage.removeItem(LS + "draft");
+  } catch (e) {}
+}
+function restoreDraft() {
+  let d = null; try { d = JSON.parse(localStorage.getItem(LS + "draft") || "null"); } catch (e) {}
+  if (!d || !d.data || !d.base || !S.data) return;
+  if (eq(d.data, d.base)) { lsSet("draft", ""); return; }
+  const merged = normalize(merge3(d.base, d.data, stripHist(S.data)));
+  merged.historial = S.data.historial; merged.actualizado = S.data.actualizado; merged.actualizadoPor = S.data.actualizadoPor;
+  S.data = merged;
+  setTimeout(() => toast("He recuperado tus cambios sin guardar. Pulsa Guardar para conservarlos (o Descartar).", "ok"), 300);
+}
 function normalize(d) {
   d = d && typeof d === "object" ? d : {};
   d.proyecto = d.proyecto || "Microsoft Elevate for Educators";
@@ -375,8 +407,8 @@ async function api(path, opts = {}) {
 }
 async function apiErr(r) {
   let m = ""; try { m = (await r.json()).message || ""; } catch (e) {}
-  if (r.status === 401) return "El token no es válido o ha caducado. Revísalo en Configuración.";
-  if (r.status === 403) return "GitHub ha denegado el acceso (" + m + "). Comprueba que el token tiene permiso de escritura en el repositorio.";
+  if (r.status === 401) return "Tu llave de GitHub no es válida o ha caducado.";
+  if (r.status === 403) return /fine-grained|personal access token/i.test(m) || /^github_pat_/i.test(token()) ? "Tu llave es de tipo \"fine-grained\" (github_pat_) y no sirve para este panel. Hace falta una que empiece por ghp_." : "GitHub no deja guardar con tu llave (" + m + ").";
   if (r.status === 404) return "No se encuentra el repositorio o no tienes acceso. Revisa usuario/organización y nombre del repo.";
   return "GitHub respondió " + r.status + (m ? ": " + m : "");
 }
@@ -411,9 +443,10 @@ async function load() {
       } catch (e) { setData(seed(), null); S.seedFallback = "local"; }
     }
   } catch (e) {
-    if (!S.data) setData(seed(), null);
+    if (!S.data) { try { const r = await fetch(cfg().path + "?_=" + Date.now(), { cache: "no-store" }); if (!r.ok) throw new Error(); setData(normalize(await r.json()), null); } catch (e2) { setData(seed(), null); } }
     S.mode = "error"; S.loadErr = e.message;
   }
+  restoreDraft();
   resetUndo();
   renderAll();
 }
@@ -532,12 +565,13 @@ async function save(retry) {
         return save(true);
       }
     }
-    if (!r.ok) throw new Error(await apiErr(r));
+    if (!r.ok) { const er = new Error(await apiErr(r)); er.auth = r.status === 401 || r.status === 403 || r.status === 404; throw er; }
     const j = await r.json();
-    setData(out, j.content.sha); S.etag = null; S.commits = null; S.seedFallback = false;
+    setData(out, j.content.sha); lsSet("draft", ""); S.etag = null; S.commits = null; S.seedFallback = false;
     toast("Guardado. Ya lo ve todo el equipo ✓", "ok");
   } catch (e) {
-    toast("No se ha podido guardar: " + e.message, "err");
+    if (e.auth) { persistDraft(); openTokenFix(e.message); }
+    else toast("No se ha podido guardar: " + e.message, "err");
   } finally { setSaving(false); renderAll(); }
 }
 const stripHist = d => { const o = clone(d); delete o.historial; delete o.actualizado; delete o.actualizadoPor; return o; };
@@ -609,7 +643,7 @@ function renderChrome() {
 }
 function renderBanner() {
   const b = $("#banner"); let h = "";
-  if (S.mode === "error") h = "<span>⚠️ No se han podido cargar los datos de GitHub: " + esc(S.loadErr) + "</span><span class='sp'></span><button class='btn' data-act='settings'>Revisar conexión</button>";
+  if (S.mode === "error") h = "<span>⚠️ No se han podido cargar los datos de GitHub: " + esc(S.loadErr) + "</span><span class='sp'></span><button class='btn primary' data-act='tokenfix'>Arreglarlo</button>";
   else if (S.seedFallback === "nuevo") h = "<span>El repositorio está conectado pero aún no tiene datos. Pulsa <b>Guardar</b> para crear la primera versión.</span>";
   else if (S.mode === "lectura") h = "<span>👀 Estás en <b>modo lectura</b>. Para editar y guardar, conecta tu cuenta de GitHub" + (S.seedFallback === "local" ? " (ahora ves los datos de ejemplo)" : "") + ".</span><span class='sp'></span><button class='btn primary' data-act='settings'>Conectar</button>";
   b.innerHTML = h; b.classList.toggle("show", !!h);
@@ -837,6 +871,7 @@ document.addEventListener("click", async e => {
   const t = e.target.closest("[data-act]"); if (!t) return;
   const act = t.dataset.act, b = t.dataset.b ? blockById(t.dataset.b) : null;
   if (act === "settings") return openSettings();
+  if (act === "tokenfix") return openTokenFix(S.loadErr || "No se ha podido conectar con GitHub.");
   if (act === "fold") { if (e.target.closest("input,select,textarea,.del")) return; const g = t.closest(".group"); S.fold[t.dataset.id] = !g.classList.contains("collapsed"); g.classList.toggle("collapsed"); return; }
   if (act === "goto") { const el = $("#blk-" + CSS.escape(t.dataset.id)); if (el) el.scrollIntoView({ behavior: "smooth", block: "start" }); return; }
   if (act === "addTask" && b) {
@@ -888,7 +923,7 @@ document.addEventListener("click", async e => {
 document.querySelectorAll(".tab").forEach(t => t.addEventListener("click", () => { S.tab = t.dataset.tab; $("#toolbar").dataset.ready = ""; renderAll(); window.scrollTo({ top: 0 }); }));
 $("#btnSave").addEventListener("click", () => save());
 $("#btnSettings").addEventListener("click", () => openSettings());
-$("#btnDiscard").addEventListener("click", async () => { if (await ask("Descartar cambios", "Se perderán los cambios que no has guardado.", "Descartar")) { track(); S.data = clone(S.baseline); renderAll(); } });
+$("#btnDiscard").addEventListener("click", async () => { if (await ask("Descartar cambios", "Se perderán los cambios que no has guardado.", "Descartar")) { track(); S.data = clone(S.baseline); lsSet("draft", ""); renderAll(); } });
 $("#btnUndo").addEventListener("click", undo);
 document.addEventListener("keydown", e => {
   if (!(e.ctrlKey || e.metaKey) || $("#scrim").classList.contains("show")) return;
@@ -899,7 +934,9 @@ document.addEventListener("keydown", e => {
 });
 $("#who").addEventListener("change", e => { lsSet("user", e.target.value); toast(e.target.value ? "Hola, " + e.target.value : "Sin identificar"); });
 document.addEventListener("keydown", e => { if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "s") { e.preventDefault(); if (document.activeElement) document.activeElement.blur(); save(); } if (e.key === "Escape") closeModal(); });
-window.addEventListener("beforeunload", e => { if (isDirty()) { e.preventDefault(); e.returnValue = ""; } });
+setInterval(persistDraft, 2000);
+window.addEventListener("pagehide", persistDraft);
+window.addEventListener("beforeunload", e => { persistDraft(); if (isDirty()) { e.preventDefault(); e.returnValue = ""; } });
 
 async function restore(sha) {
   const c = cfg();
@@ -956,7 +993,8 @@ function openSettings(msg) {
     '<label class="f">¿Quién eres?<select id="sU"><option value="">Elige…</option>' + PERSONAS.map(p => "<option" + (p === u ? " selected" : "") + ">" + p + "</option>").join("") + "</select><small>Aparecerá en el historial de cada guardado.</small></label>" +
     '<div class="grid2"' + (/\.github\.io$/i.test(location.hostname) ? ' style="display:none"' : "") + '><label class="f">Usuario u organización de GitHub<input id="sO" value="' + esc(c.owner) + '" placeholder="letcraft-educacion"></label>' +
     '<label class="f">Repositorio<input id="sR" value="' + esc(c.repo) + '" placeholder="elevate"></label></div>' +
-    '<label class="f">Token de GitHub<input id="sT" type="password" value="' + esc(t) + '" placeholder="github_pat_…  o  ghp_…" autocomplete="off"><small>Solo lo necesitas para editar. Quien solo consulta, no.</small></label>' +
+    '<label class="f">Token de GitHub<input id="sT" type="password" value="' + esc(t) + '" placeholder="ghp_…" autocomplete="off"><small>Solo lo necesitas para editar. Quien solo consulta, no.</small></label>' +
+    '<p style="margin:4px 0 10px"><a class="btn" href="' + TOKEN_URL + '" target="_blank" rel="noopener">🔑 Crear mi llave en GitHub</a> <small style="color:var(--muted)">Se abre ya rellena: baja y pulsa <b>Generate token</b>, copia el código (empieza por ghp_) y pégalo arriba.</small></p>' +
     "<details><summary>¿Cómo consigo el token? (2 minutos)</summary><ol>" +
     "<li>Entra en GitHub con tu cuenta y abre <a href='https://github.com/settings/tokens/new?scopes=repo&description=Seguimiento%20Elevate' target='_blank' rel='noopener'>este enlace</a> (Settings › Developer settings › Tokens (classic)).</li>" +
     "<li>En <b>Expiration</b> elige la duración que quieras (por ejemplo 90 días o <i>No expiration</i>).</li>" +
@@ -969,13 +1007,36 @@ function openSettings(msg) {
   $("#sExp").onclick = () => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(S.data, null, 2)], { type: "application/json" })); a.download = "seguimiento-elevate-" + todayISO() + ".json"; a.click(); };
   if ($("#sOut")) $("#sOut").onclick = () => { lsSet("token", ""); closeModal(); toast("Token eliminado de este navegador"); load(); };
   $("#sOk").onclick = async () => {
+    const nt = $("#sT").value.trim();
+    if (nt && nt !== token()) { const why = await checkToken(nt); if (why) { lsSet("user", $("#sU").value); persistDraft(); openTokenFix(why, nt); return; } }
     lsSet("user", $("#sU").value);
-    lsSet("token", $("#sT").value.trim());
+    lsSet("token", nt);
     lsSet("cfg", JSON.stringify({ owner: $("#sO").value.trim(), repo: $("#sR").value.trim(), branch: $("#sB").value.trim() || "main", path: $("#sP").value.trim() || "data.json" }));
     closeModal();
     if (isDirty()) { toast("Configuración guardada. Tus cambios siguen sin guardar: pulsa Guardar."); S.mode = canApi() ? "edicion" : "lectura"; renderAll(); if (canApi()) { try { const r = await fetchRemote(); if (!r.missing) { S.data = normalize(merge3(stripHist(S.baseline), stripHist(S.data), stripHist(r.data))); S.data.historial = r.data.historial; S.baseline = clone(r.data); S.sha = r.sha; S.etag = r.etag; renderAll(); } } catch (e) { toast(e.message, "err"); } } return; }
     S.commits = null; await load();
     if (S.mode === "edicion") toast("Conectado con GitHub ✓", "ok");
+  };
+}
+/* Ventana sencilla para cambiar la llave sin perder los cambios */
+function openTokenFix(why, bad) {
+  openModal("<h2>Hay que renovar tu llave de GitHub</h2>" +
+    '<p style="color:var(--brand-d);font-weight:600">' + esc(why) + "</p>" +
+    "<p>Tus cambios están a salvo en este navegador: no se pierden aunque recargues.</p>" +
+    "<ol style='margin:0 0 10px 18px;padding:0'><li>Pulsa el botón azul (se abre GitHub con todo ya marcado).</li><li>Baja del todo y pulsa <b>Generate token</b>.</li><li>Copia el código que empieza por <code>ghp_</code> y pégalo aquí.</li></ol>" +
+    '<p><a class="btn primary" href="' + TOKEN_URL + '" target="_blank" rel="noopener">🔑 Crear mi llave en GitHub</a></p>' +
+    '<label class="f">Pega aquí la llave nueva<input id="fxT" type="password" placeholder="ghp_…" autocomplete="off"></label>' +
+    '<div class="acts"><button class="btn" id="fxNo">Más tarde</button><button class="btn primary" id="fxOk">Guardar con la llave nueva</button></div>');
+  $("#fxNo").onclick = () => closeModal();
+  $("#fxOk").onclick = async () => {
+    const t = $("#fxT").value.trim();
+    if (!t || t === bad) { toast("Pega la llave nueva (empieza por ghp_)", "err"); return; }
+    const b = $("#fxOk"); b.disabled = true; b.textContent = "Comprobando…";
+    const w = await checkToken(t);
+    if (w) { b.disabled = false; b.textContent = "Guardar con la llave nueva"; toast(w, "err"); return; }
+    lsSet("token", t); closeModal(); S.mode = "edicion";
+    if (isDirty()) { toast("Llave nueva lista ✓ Guardando tus cambios…", "ok"); save(); }
+    else { S.commits = null; await load(); toast("Conectado con GitHub ✓", "ok"); }
   };
 }
 function toast(msg, kind) {
