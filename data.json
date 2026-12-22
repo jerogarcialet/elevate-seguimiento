@@ -809,9 +809,9 @@
         {
           "id": "t-mwjfvn2mqwm1",
           "titulo": "Preparar las creatividades.",
-          "owner": "Andrea",
+          "owner": "Esther",
           "prioridad": "alta",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "",
           "notas": "",
           "hito": "h-mwjeysavh5b3",
@@ -822,7 +822,7 @@
           "titulo": "Configurar el registro en Teams.",
           "owner": "Andrea",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "",
           "notas": "",
           "hito": "h-mwjeysavh5b3",
@@ -833,7 +833,7 @@
           "titulo": "Acortar el enlace de registro con Bitly.",
           "owner": "Andrea",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "",
           "notas": "",
           "hito": "h-mwjeysavh5b3",
@@ -844,7 +844,7 @@
           "titulo": "Anunciar el webinar en redes sociales.",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "",
           "notas": "",
           "hito": "h-mwjeysavh5b3",
@@ -855,7 +855,7 @@
           "titulo": "Vincular Teams con YouTube.",
           "owner": "Jero y Esther",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "",
           "notas": "",
           "hito": "h-mwjeysavh5b3",
@@ -1394,9 +1394,9 @@
           "titulo": "Datos kit a Óscar",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "en curso",
+          "estado": "hecha",
           "fecha": "",
-          "notas": "",
+          "notas": "Dado kit en SIMO",
           "hito": "",
           "url": ""
         },
@@ -3176,7 +3176,7 @@
           "titulo": "Crear los registros de Teams del W8 al W18",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "",
           "notas": "30/11 revisado el Excel: del W8 al W18 no hay enlace de registro en la col. T.",
           "hito": "",
@@ -5737,6 +5737,21 @@
   "notas": [],
   "historial": [
     {
+      "fecha": "2026-12-22T17:52:11.827Z",
+      "autor": "Andrea",
+      "cambios": [
+        "Webinars para la comunidad docente: \"Preparar las creatividades.\" pendiente → hecha",
+        "Webinars para la comunidad docente: \"Preparar las creatividades.\" owner Andrea → Esther",
+        "Webinars para la comunidad docente: \"Configurar el registro en Teams.\" pendiente → hecha",
+        "Webinars para la comunidad docente: \"Acortar el enlace de registro con Bitly.\" pendiente → hecha",
+        "Webinars para la comunidad docente: \"Anunciar el webinar en redes sociales.\" pendiente → hecha",
+        "Webinars para la comunidad docente: \"Vincular Teams con YouTube.\" pendiente → hecha",
+        "Webinars para la comunidad docente: \"Datos kit a Óscar\" en curso → hecha",
+        "Webinars para la comunidad docente: \"Datos kit a Óscar\" notas editadas",
+        "Webinars para la comunidad docente: \"Crear los registros de Teams del W8 al W18\" pendiente → hecha"
+      ]
+    },
+    {
       "fecha": "2026-12-22T17:51:06.289Z",
       "autor": "Andrea",
       "cambios": [
@@ -8233,6 +8248,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-22T17:51:06.289Z",
+  "actualizado": "2026-12-22T17:52:11.827Z",
   "actualizadoPor": "Andrea"
 }
