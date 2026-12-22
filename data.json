@@ -3455,6 +3455,12 @@
           "titulo": "Castilla la Mancha (DESCARTADA)",
           "fecha": "",
           "hecho": true
+        },
+        {
+          "id": "h-mxyvrp540tmw",
+          "titulo": "Castilla la Mancha",
+          "fecha": "2027-01-29",
+          "hecho": false
         }
       ],
       "tareas": [
@@ -3904,7 +3910,7 @@
           "owner": "",
           "prioridad": "media",
           "estado": "pendiente",
-          "fecha": "",
+          "fecha": "2027-01-11",
           "notas": "",
           "hito": "h-mx1rxqov1l3h",
           "url": ""
@@ -3962,6 +3968,28 @@
           "fecha": "2027-01-07",
           "notas": "",
           "hito": "h-mwjdlk60qxpl",
+          "url": ""
+        },
+        {
+          "id": "t-mxyvr278s5vn",
+          "titulo": "Ajustar el contenido en función informe Miguel Ángel",
+          "owner": "Jero y Esther",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "2027-01-11",
+          "notas": "",
+          "hito": "h-mwjdjwnu4s5b",
+          "url": ""
+        },
+        {
+          "id": "t-mxyvrwxtvqgb",
+          "titulo": "Sonia conoció Consejero, ver si se desbloquea algo",
+          "owner": "Andrea",
+          "prioridad": "media",
+          "estado": "pendiente",
+          "fecha": "2027-01-29",
+          "notas": "",
+          "hito": "h-mxyvrp540tmw",
           "url": ""
         }
       ]
@@ -4048,7 +4076,7 @@
           "titulo": "Preparar estructura de contenidos y localizar lo que tenemos y lo que faltaría",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "2027-01-11",
           "notas": "Dan el OK. Usan la plataforma Open edX. Revisar qué falta.",
           "hito": "h-mx4vvp5623zk",
@@ -5670,7 +5698,7 @@
         {
           "id": "h-mxrcqswgcy7g",
           "titulo": "Universidad Europea",
-          "fecha": "",
+          "fecha": "2027-01-08",
           "hecho": false
         },
         {
@@ -5698,7 +5726,7 @@
           "owner": "Andrea",
           "prioridad": "alta",
           "estado": "pendiente",
-          "fecha": "",
+          "fecha": "2027-01-08",
           "notas": "Correo que envió Esther",
           "hito": "h-mxrcqswgcy7g",
           "url": ""
@@ -5708,6 +5736,19 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-22T17:50:02.913Z",
+      "autor": "Andrea",
+      "cambios": [
+        "Formaciones MOOC Microsoft 365 para consejerías: nuevo hito \"Castilla la Mancha\" (vie, 29 ene)",
+        "Formaciones MOOC Microsoft 365 para consejerías: \"Enero, pendientes de OK para lanzar convocatoria\" fecha sin fecha → lun, 11 ene",
+        "Formaciones MOOC Microsoft 365 para consejerías: nueva tarea \"Ajustar el contenido en función informe Miguel Ángel\"",
+        "Formaciones MOOC Microsoft 365 para consejerías: nueva tarea \"Sonia conoció Consejero, ver si se desbloquea algo\"",
+        "Formaciones MOOC Microsoft 365 para instituciones privadas: \"Preparar estructura de contenidos y localizar lo que tenemos y lo que faltaría\" pendiente → hecha",
+        "Universidades: fecha del hito \"Universidad Europea\" sin fecha → vie, 8 ene",
+        "Universidades: \"UE - Reunión con Patricia\" fecha sin fecha → vie, 8 ene"
+      ]
+    },
     {
       "fecha": "2026-12-18T12:12:33.374Z",
       "autor": "Esther",
@@ -8175,6 +8216,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-18T12:12:33.374Z",
-  "actualizadoPor": "Esther"
+  "actualizado": "2026-12-22T17:50:02.913Z",
+  "actualizadoPor": "Andrea"
 }
