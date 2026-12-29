@@ -5732,10 +5732,65 @@
           "url": ""
         }
       ]
+    },
+    {
+      "id": "b-my8lkaroubyg",
+      "nombre": "Nueva plataforma Elevate for Educators",
+      "descripcion": "",
+      "color": "#CA5010",
+      "owner": "Andrea y Esther",
+      "prioridad": "alta",
+      "hitos": [
+        {
+          "id": "h-my8lkmrb7t77",
+          "titulo": "Creación de eventos",
+          "fecha": "2027-01-15",
+          "hecho": false
+        }
+      ],
+      "tareas": [
+        {
+          "id": "t-my8lkunoqz5r",
+          "titulo": "Testear la nueva plataforma",
+          "owner": "Andrea y Esther",
+          "prioridad": "media",
+          "estado": "en curso",
+          "fecha": "2027-01-08",
+          "notas": "",
+          "hito": "h-my8lkmrb7t77"
+        },
+        {
+          "id": "t-my8ll57nr31l",
+          "titulo": "Crear plantilla Claude para pasar toda la info",
+          "owner": "Andrea",
+          "prioridad": "media",
+          "estado": "en curso",
+          "fecha": "2026-12-30",
+          "notas": "",
+          "hito": "h-my8lkmrb7t77"
+        },
+        {
+          "id": "t-my8llebqq9d4",
+          "titulo": "Volcar todos los webinars a la plantilla y configurar los eventos en la plataforma",
+          "owner": "Esther",
+          "prioridad": "alta",
+          "estado": "pendiente",
+          "fecha": "2027-01-15",
+          "notas": "",
+          "hito": "h-my8lkmrb7t77"
+        }
+      ]
     }
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-29T11:03:55.279Z",
+      "autor": "Andrea",
+      "cambios": [
+        "Nuevo bloque \"Nueva plataforma Elevate for Educators\""
+      ]
+    },
     {
       "fecha": "2026-12-29T10:24:23.631Z",
       "autor": "Andrea",
@@ -8265,6 +8320,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-29T10:24:23.631Z",
+  "actualizado": "2026-12-29T11:03:55.279Z",
   "actualizadoPor": "Andrea"
 }
