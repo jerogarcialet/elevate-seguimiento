@@ -4168,7 +4168,7 @@
           "id": "h-mwt8jh8v2wv0",
           "titulo": "Mailing para Corp del curso",
           "fecha": "",
-          "hecho": false
+          "hecho": true
         }
       ],
       "tareas": [
@@ -4331,7 +4331,7 @@
           "titulo": "Añadir imágenes a la POE",
           "owner": "Jero y Esther",
           "prioridad": "alta",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "",
           "notas": "",
           "hito": "h-mwt8jh8v2wv0",
@@ -5315,7 +5315,7 @@
           "id": "h-mwt8tt8klpr6",
           "titulo": "Curso ",
           "fecha": "",
-          "hecho": false
+          "hecho": true
         }
       ],
       "tareas": [
@@ -5390,7 +5390,7 @@
           "titulo": "Repasar los contenidos del curso de Microsoft 365",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "",
           "notas": "A la espera de que Jero pase el Excel. Ver qué contenidos hay exactamente en cada módulo, qué webinars de los que hemos hecho tienen relación con algún módulo y se pueden añadir, y proponer contenidos nuevos y ejemplos prácticos. Las tarifas para los profes que aporten estos recursos están en el OneNote.",
           "hito": "h-mwt8tt8klpr6",
@@ -5736,6 +5736,16 @@
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-29T10:24:23.631Z",
+      "autor": "Andrea",
+      "cambios": [
+        "Campaña de comunicación del curso Microsoft gratuito (paid media): hito \"Mailing para Corp del curso\" cumplido ✓",
+        "Campaña de comunicación del curso Microsoft gratuito (paid media): \"Añadir imágenes a la POE\" pendiente → hecha",
+        "Articulate M365: hito \"Curso \" cumplido ✓",
+        "Articulate M365: \"Repasar los contenidos del curso de Microsoft 365\" pendiente → hecha"
+      ]
+    },
     {
       "fecha": "2026-12-28T12:42:21.874Z",
       "autor": "Esther",
@@ -8255,6 +8265,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-28T12:42:21.874Z",
-  "actualizadoPor": "Esther"
+  "actualizado": "2026-12-29T10:24:23.631Z",
+  "actualizadoPor": "Andrea"
 }
