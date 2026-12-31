@@ -3244,7 +3244,7 @@
           "titulo": "Comunicaciones periódicas de novedades",
           "owner": "Jero y Esther",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "en curso",
           "fecha": "2027-01-29",
           "notas": "",
           "hito": "h-mwjbe12dp0b5",
@@ -4120,7 +4120,7 @@
           "titulo": "Revisar las propuestas 1, 2 y 3 (2 h cada una) y proponer",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "en curso",
           "fecha": "2027-02-26",
           "notas": "",
           "hito": "h-mx4vvp5623zk",
@@ -4131,7 +4131,7 @@
           "titulo": "Módulo 5, metodologías activas (ABP, APR): decidir quién lo hace",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "en curso",
           "fecha": "",
           "notas": "¿Quique? ¿Yasmina?",
           "hito": "h-mx4vvp5623zk",
@@ -4142,7 +4142,7 @@
           "titulo": "Hacer unos Excel comprobando la información",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "hecha",
           "fecha": "",
           "notas": "",
           "hito": "h-mx4vvp5623zk",
@@ -5255,9 +5255,9 @@
           "titulo": "Pagar tallerista",
           "owner": "",
           "prioridad": "media",
-          "estado": "pendiente",
+          "estado": "en curso",
           "fecha": "",
-          "notas": "",
+          "notas": "En proceso Andrea y chinche",
           "hito": "h-mwkgbm3yw7k3",
           "url": ""
         }
@@ -5390,7 +5390,7 @@
           "titulo": "Repasar los contenidos del curso de Microsoft 365",
           "owner": "Esther",
           "prioridad": "media",
-          "estado": "hecha",
+          "estado": "en curso",
           "fecha": "",
           "notas": "A la espera de que Jero pase el Excel. Ver qué contenidos hay exactamente en cada módulo, qué webinars de los que hemos hecho tienen relación con algún módulo y se pueden añadir, y proponer contenidos nuevos y ejemplos prácticos. Las tarifas para los profes que aporten estos recursos están en el OneNote.",
           "hito": "h-mwt8tt8klpr6",
@@ -5757,7 +5757,8 @@
           "estado": "en curso",
           "fecha": "2027-01-08",
           "notas": "",
-          "hito": "h-my8lkmrb7t77"
+          "hito": "h-my8lkmrb7t77",
+          "url": ""
         },
         {
           "id": "t-my8ll57nr31l",
@@ -5767,7 +5768,8 @@
           "estado": "en curso",
           "fecha": "2026-12-30",
           "notas": "",
-          "hito": "h-my8lkmrb7t77"
+          "hito": "h-my8lkmrb7t77",
+          "url": ""
         },
         {
           "id": "t-my8llebqq9d4",
@@ -5777,13 +5779,27 @@
           "estado": "pendiente",
           "fecha": "2027-01-15",
           "notas": "",
-          "hito": "h-my8lkmrb7t77"
+          "hito": "h-my8lkmrb7t77",
+          "url": ""
         }
       ]
     }
   ],
   "notas": [],
   "historial": [
+    {
+      "fecha": "2026-12-31T09:01:52.958Z",
+      "autor": "Esther",
+      "cambios": [
+        "Dinamización grupo de LinkedIn: \"Comunicaciones periódicas de novedades\" pendiente → en curso",
+        "Formaciones MOOC Microsoft 365 para instituciones privadas: \"Revisar las propuestas 1, 2 y 3 (2 h cada una) y proponer\" pendiente → en curso",
+        "Formaciones MOOC Microsoft 365 para instituciones privadas: \"Módulo 5, metodologías activas (ABP, APR): decidir quién lo hace\" pendiente → en curso",
+        "Formaciones MOOC Microsoft 365 para instituciones privadas: \"Hacer unos Excel comprobando la información\" pendiente → hecha",
+        "Pilotos Yasira - Minecraft: \"Pagar tallerista\" pendiente → en curso",
+        "Pilotos Yasira - Minecraft: \"Pagar tallerista\" notas editadas",
+        "Articulate M365: \"Repasar los contenidos del curso de Microsoft 365\" hecha → en curso"
+      ]
+    },
     {
       "fecha": "2026-12-29T11:03:55.279Z",
       "autor": "Andrea",
@@ -8320,6 +8336,6 @@
       ]
     }
   ],
-  "actualizado": "2026-12-29T11:03:55.279Z",
-  "actualizadoPor": "Andrea"
+  "actualizado": "2026-12-31T09:01:52.958Z",
+  "actualizadoPor": "Esther"
 }
